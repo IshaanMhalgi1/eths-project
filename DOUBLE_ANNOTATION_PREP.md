@@ -51,16 +51,18 @@
 
 **Design**: Explicit-year queries where the candidate pool *deliberately includes* topically relevant documents from the wrong decade. Pool construction adds 5-10 "trap" candidates per query from adjacent decades that are topically on-target but period-mismatched.
 
-| Query | Named Year | Trap Decades | Rationale |
-|-------|------------|--------------|-----------|
-| q22 | 1813 | 1830s-1840s, 1800s | British blockade: later naval histories vs. contemporary |
-| q23 | 1814 | 1830s-1840s, 1800s | Treaty of Ghent: retrospective accounts |
-| q44 | 1837 | 1850s (retrospectives), 1820s (pre-Panic) | Panic of 1837 analyzed in later financial histories |
-| q53 | 1849 | 1860s-1870s (memoirs), 1840s (pre-Gold Rush) | Gold Rush memoirs vs. contemporary reports |
-| q61 | 1850 | 1870s (Reconstruction retrospectives), 1840s (pre-Compromise) | Compromise of 1850 reinterpreted post-Civil War |
-| q24 | 1815 | 1830s-1840s, 1800s | Battle of New Orleans: later memoirs vs. contemporary reports |
+| Query | Named Year | Trap Decades | Topic | Rationale |
+|-------|------------|--------------|-------|-----------|
+| q22 | 1813 | 1830s-1840s, 1800s | War/naval | British blockade: later naval histories vs. contemporary |
+| **q36** | **1826** | **1840s-1850s, 1810s** | **Temperance (social reform)** | **Temperance movement recurs 1820s-1850s; later moral-reform retrospections vs. contemporary** |
+| q24 | 1815 | 1830s-1840s, 1800s | War/land battle | Battle of New Orleans: later memoirs vs. contemporary reports |
+| q44 | 1837 | 1850s (retrospectives), 1820s (pre-Panic) | Financial crisis | Panic of 1837 analyzed in later financial histories |
+| q53 | 1849 | 1860s-1870s (memoirs), 1840s (pre-Gold Rush) | Migration/economy | Gold Rush memoirs vs. contemporary reports |
+| q61 | 1850 | 1870s (Reconstruction retrospectives), 1840s (pre-Compromise) | Politics/slavery | Compromise of 1850 reinterpreted post-Civil War |
 
-**Note**: q31 and q42 are **removed** from date-trap list because they are in Core 10. **q21 is NOT included** — it was dropped from v2 due to prior spot-checking and chance-level agreement (κ = −0.012). Replacing it with q24 (Battle of New Orleans, 1815) avoids the contamination while keeping an 1810s war-era trap. q22 and q23 come from `qrels_expanded.json` (explicit_year, 5 refs each). q44, q53, q61, q24 also from `qrels_expanded.json` (all explicit_year, 5 refs each).
+**Note**: q31 and q42 are **removed** from date-trap list because they are in Core 10. **q21 is NOT included** — it was dropped from v2 due to prior spot-checking and chance-level agreement (κ = −0.012). **q23 (Treaty of Ghent) replaced with q36 (temperance 1826)** to diversify topics: the original set had three 1810s war queries (q22, q23, q24); q36 adds a social-reform topic recurring across 1820s-1850s in a different decade. q22, q24, q44, q53, q61, q36 all from `qrels_expanded.json` (explicit_year, 5 refs each).
+
+**Distinct topics covered (≥4)**: War/naval (q22, q24), Temperance/social reform (q36), Financial crisis (q44), Migration/economy (q53), Politics/slavery (q61) = **5 distinct topics**.
 
 **Pool construction**: For each, take union-of-top-20s from BM25/Dense/Hybrid **plus** 5-10 manually added candidates from the trap decades that are topically relevant (verified by keyword match + human spot-check). Total ~25-35 candidates/query.
 
@@ -110,7 +112,9 @@
 | **Full pool** (union top-20 + traps) | 25-35 | ~325-455 | 183 (existing) | **~508-638** | 508-638 |
 | **Trimmed pool** (top-10 per retriever) | 15-25 | ~195-325 | 183 | **~378-508** | 378-508 |
 
-**Recommendation**: **Full pool for both stages**. The trimmed pool saves ~25% effort but discards the tail where trap/date-sensitivity effects are most visible. Since the primary analyses (date-trap, no-date, period conformance) depend on seeing the full distribution of candidates including low-ranked traps, the full pool is necessary. Trimmed-pool agreement can be computed post-hoc as a sensitivity check.
+**Pool-size decision rule**: After building pools, both annotators label the **first two Stage 1 queries** (q25, q57) under the full pool. Time each query. If mean time/query ≤ 12 minutes, proceed with **full pool** for remaining 11 Stage 1 queries. If > 12 minutes, switch to **trimmed pool** (top-10 per retriever) for the remaining queries. Record the decision and timing in the annotation log. Stage 2 (core 10) uses the same pool type as chosen for Stage 1.
+
+**Recommendation if no timing data**: **Full pool for both stages**. The trimmed pool saves ~25% effort but discards the tail where trap/date-sensitivity effects are most visible. Since the primary analyses (date-trap, no-date, period conformance) depend on seeing the full distribution of candidates including low-ranked traps, the full pool is necessary. Trimmed-pool agreement can be computed post-hoc as a sensitivity check.
 
 **Judgment counts per annotator (full pool)**: ~508-638 judgments each. At ~20 sec/judgment, ~2.8-3.5 hours per annotator. Can be split across 2-3 sessions.
 
@@ -132,16 +136,21 @@
 
 | Step | Action |
 |------|--------|
+| 0 | **Calibration**: Both annotators independently label **q21** (War of 1812 navy battles, previously spot-checked, κ = −0.012 in v1) **plus one non-study query** (e.g., a held-out explicit_year query not in the 23). Compare labels, discuss disagreements, and **freeze the guideline** (no further wording changes). Calibration labels are **excluded from all κ computations and qrels**. |
 | 1 | **Review this proposal** — approve/reject queries, adjust trap decades |
 | 2 | **Build pools** for 13 Stage 1 queries (`evaluation/build_annotation_pools_v3.py`) |
 | 3 | **Serve UI** with date-hidden default: `cd data/annotation && python -m http.server 8080` (use `?dates=hidden` for labeling) |
-| 4 | **Stage 1**: Both annotators label 13 queries fresh under v3 |
-| 5 | **Export Stage 1**: `data/annotation_v3_annotator1_stage1.json`, `data/annotation_v3_annotator2_stage1.json` |
-| 6 | **Validate Stage 1**: `evaluation/validate_annotation_export_v3.py` |
-| 7 | **Stage 2**: Both annotators label 10 core queries (fresh unless A1 v2 verified reusable) |
-| 8 | **Export Stage 2**: `data/annotation_v3_annotator1_stage2.json`, `data/annotation_v3_annotator2_stage2.json` |
-| 9 | **Merge all**: `evaluation/merge_annotations_v3.py` → qrels with both grades + `period_conform` flags |
-| 10 | **Agreement**: Compute unweighted κ, linear-weighted κ, per-query, clustered bootstrap CI |
+| 4 | **Timing trial**: Both annotators label first two Stage 1 queries (q25, q57) under full pool; record time/query |
+| 5 | **Pool-size decision**: If mean ≤ 12 min/query → full pool; else → trimmed pool for remaining Stage 1 |
+| 6 | **Stage 1**: Both annotators label remaining Stage 1 queries fresh under v3 |
+| 7 | **Export Stage 1**: `data/annotation_v3_annotator1_stage1.json`, `data/annotation_v3_annotator2_stage1.json` |
+| 8 | **Validate Stage 1**: `evaluation/validate_annotation_export_v3.py` |
+| 9 | **Stage 2**: Both annotators label 10 core queries (fresh unless A1 v2 verified reusable) |
+| 10 | **Export Stage 2**: `data/annotation_v3_annotator1_stage2.json`, `data/annotation_v3_annotator2_stage2.json` |
+| 11 | **Merge all**: `evaluation/merge_annotations_v3.py` → qrels with both grades + `period_conform` flags |
+| 12 | **Agreement**: Compute unweighted κ, linear-weighted κ, per-query, clustered bootstrap CI |
+
+**Calibration rationale**: q21 is the most problematic v1 query (chance agreement). Re-labeling it under v3 with both annotators establishes a shared understanding of the topical/period separation before the study queries. The non-study query checks general alignment. Both are discarded from analysis.
 
 ---
 
