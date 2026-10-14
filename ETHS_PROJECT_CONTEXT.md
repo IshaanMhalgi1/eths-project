@@ -105,6 +105,13 @@ without needing the original conversation history.
 > Two further status corrections in §4: the human qrels are now **single-rater
 > with no reliability estimate** (`cohen_kappa: null`), and the main evaluation
 > pipeline is **confirmed clean** of the raw-score-merge bug by AST audit.
+>
+> **UPDATE (2026-10-14)**: The v3 double-annotation round is now complete
+> (22 queries, 490 judgments per annotator, κ = 0.257). Protocol deviations
+> were identified and documented in `DOUBLE_ANNOTATION_PREP.md` §0. The human
+> qrels now carry a real (weak) reliability estimate rather than κ = null,
+> but the weak agreement means all human-qrels-driven claims must carry the
+> κ = 0.257 caveat. See §0 block above and §4 in this file for details.
 
 **Done and validated**: everything in Sections 1–4 below — system architecture, the full
 ranker debugging history, corpus expansion (now correctly scoped to 1800–1869), the
@@ -123,6 +130,11 @@ selection, tooltips, result focus, mobile layout and reduced-motion support. Tim
 honesty/UI checks 35/35, backend tests 19/19, frontend build passing. Verified live by the user;
 Windows client-area animation had to be enabled for the UI to render correctly.
 
+**Also complete (2026-10-06 to 2026-10-14)**: the **v3 double-annotation round** — 23 queries
+built (22 analyzed after excluding q21), 490 judgments per annotator, κ = 0.257 (weak). Protocol
+deviations and full results are documented in `DOUBLE_ANNOTATION_PREP.md` §0 and §8. The v3 qrels
+outputs (`qrels_human_annotated_v2.json`, audit, agreement-only variants) are committed.
+
 **Claims narrowed since the last update of this file** (full detail in the linked reports):
 - The **"temporal reranking flips from net-negative on 10-year to positive on 100-year"**
   finding **does not reproduce**. Re-measured, temporal is positive on *both* corpora. The
@@ -137,32 +149,56 @@ Windows client-area animation had to be enabled for the UI to render correctly.
   identical top-50 output on 88/88 queries. The RRF sweep selected *no dense contribution*, so
   hybrid fusion is effectively **untested** on this corpus.
 
-**In progress**: the non-lexical (human-annotated) qrels task. A task spec has been written
-(`eths-task-spec-human-qrels.md`) and covers building a small (10-query, 400-judgment)
-human-annotated relevance set to check whether the project's headline findings — especially
-BM25's dominance over Dense, and the temporal corpus-span finding — hold up under ground truth
-that isn't structurally biased toward lexical matching.
+**Completed (with protocol deviations)**: the non-lexical (human-annotated)
+qrels task — **v3 double-annotation round** (2026-10-06 to 2026-10-14). Both
+annotators labeled 23 queries (22 analyzed after excluding q21; 490 judgments
+per annotator). The actual query set differs from the original 10-query proposal
+in `DOUBLE_ANNOTATION_PREP.md` — only 6 of the originally proposed 23 queries
+appear in the implemented set. Protocol deviations are documented in §0 of
+`DOUBLE_ANNOTATION_PREP.md`:
 
-- Steps that are pure engineering (query selection, candidate pool building, guideline
-  writing, qrels file construction, eval re-run, agreement reporting) can be done by an
-  assistant/agent (e.g., Antigravity) and are NOT yet started as of this update.
-  - The one step that requires human involvement — **Step 4: actually making the relevance
-    judgments** — has now been done for **one** annotator (2026-09-26): 10 queries, 183/183
-    candidates, blind UI with retriever scores hidden. **Annotator 2 is unavailable**, so the
-    agreement step cannot be completed and the v2 qrels carry **no reliability estimate**
-    (`cohen_kappa: null`, by construction — not imputed). See `HUMAN_QRELS_VALIDATION.md`
-    §6c/§6d and §4 of this file.
-    - Along the way this surfaced the **truncation** finding now stated as the headline
-      limitation: the term-overlap reference is a top-5 cut, not a complete judgment.
+- **q21 included despite being calibration-only**: The proposal designated q21 as
+  calibration-only and required a Step 0 calibration pass. Neither happened — q21
+  was included in the pool and labeled by both annotators, then excluded
+  post-hoc. All v3 analysis files have been corrected to remove it and
+  recompute metrics without it.
+- **No Step 0 calibration performed**: Both annotators entered production labeling
+  without a calibration pass to verify guideline interpretation.
+- **No-date controls are all explicit-year**: The 5 "no-date control" queries
+  (q67, q73, q75, q76, q79) all contain year strings in their query text — no
+  genuine `temporal_type: none` controls exist beyond q1 and q25.
+- **No date-trap augmentation**: The proposal described adding trap candidates
+  from adjacent decades; this was not implemented.
 
-**Query set corrected (2026-09-28)**: `q89` and `q98` — both `range`-type queries with no
-parseable year, whose qrels fell back to raw term overlap and labelled documents dated
-**1802–1867** — have been **removed** as unsatisfiable on a corpus ending at 1869.
-`data/qrels_expanded.json` is now **108 entries, 88 scored** (was 110 / 90). All metrics and
-CIs were regenerated on n=88 rather than relabelled.
+**v3 agreement results** (excluding q21; 22 queries, 490 judgments):
+- Unweighted Cohen's κ = 0.257 (weak; below the 0.60 moderate-agreement threshold)
+- Linear-weighted κ = 0.289, 95% CI [0.151, 0.398] (clustered bootstrap, 20k resamples)
+- PABAK = 0.278
+- Stuart-Maxwell χ² = 11.20, p = 0.003702 (systematic marginal bias)
+- 51.5% exact agreement, 79.9% adjacent agreement, 20.1% maximal disagreement (0↔2)
+- A2 was systematically more generous than A1
 
-**Not yet started**: the corpus rebuild to full 1800–1900 coverage, the redesigned
-vocabulary-drift experiment (depends on the human-annotated qrels infrastructure), the paper
+**v3 qrels outputs**:
+- `data/qrels_human_annotated_v2.json` — mean-merged qrels (490 judgments, κ=0.257)
+- `data/qrels_human_annotated_v2_audit.json` — per-judgment audit trail
+- `data/qrels_human_annotated_v3_agree_strict.json` — 261 judgments (strict agreement)
+- `data/qrels_human_annotated_v3_agree_adjacent.json` — 405 judgments (adjacent agreement)
+- `evaluation/annotation_history_audit_v3.json` — full audit (κ, PABAK, Stuart-Maxwell, confusion matrix)
+
+**Key implication**: With κ = 0.257, the human qrels provide a non-lexical ground truth
+with **weak reliability**. The headline ablation findings (n=88, term-overlap qrels) are
+supported by class-level significance, not by these human qrels. The human qrels serve
+as a directional check, not a confirmatory instrument. All citations should carry the
+weak-agreement caveat.
+
+**Along the way this surfaced the truncation finding now stated as the headline
+limitation**: the term-overlap reference is a top-5 cut, not a complete judgment.
+
+**Completed (2026-09-28)**: the query-set corrections below were applied and all
+metrics regenerated. The v3 double-annotation round is complete; see the
+"Completed (with protocol deviations)" block above for results and caveats.
+
+**Not yet started**: the corpus rebuild to full 1800–1900 coverage, the paper
 writeup itself, and the larger deferred items (LTR, provenance scoring, external user study).
 
 **Recommended next steps, in order**:
@@ -176,14 +212,10 @@ writeup itself, and the larger deferred items (LTR, provenance scoring, external
    from β = 0.5 through β = 1.0 — the signature of a swamped base.
 3. **Investigate dense retrieval.** Verified functional, yet Recall@10 is 0.070 against BM25's
    0.275, and at α = 0.5 it degrades the hybrid base by 0.121 MRR. Cause unestablished.
-4. **Send `eths-task-spec-human-qrels.md` to Antigravity** to complete the engineering steps
-   (query selection, candidate pools, guidelines) — can happen immediately and doesn't require
-   human annotation to be scheduled first.
-5. **Complete the human annotation step** (a second annotator, or the same annotator twice, or a
-   paid annotation service — see task spec for tradeoffs), then rebuild qrels and re-run eval.
-6. **Begin the paper writeup in parallel** — it doesn't need to wait, and it can be structured
+4. **Begin the paper writeup in parallel** — it doesn't need to wait, and it can be structured
    around what's already validated (Sections 1–4) with the qrels-bias and date-alignment
-   caveats stated as limitations.
+   caveats stated as limitations. The human qrels round is complete (κ=0.257, weak agreement;
+   see §0 above for the full audit and protocol-deviation record).
 
 ---
 
@@ -772,11 +804,16 @@ single most important thing in this file.
   so 110 generated queries become 90 evaluated. They therefore do **not** deflate the reported
   figures. Confirmed by `evaluation/check_n90_membership.py`. The 90 that remain are
   `{5: 88}` — i.e. the truncation caveat above applies to all of them.
-- **Human qrels are single-rater with no reliability estimate.** The v2 blind
-  re-annotation was completed by one annotator (183/183 candidates). Annotator 2
-  was unavailable, so `qrels_human_annotated_v2_singlerater.json` has
-  `cohen_kappa: null`. No agreement figure exists and none can be manufactured.
-  Do not cite it as validated. See `HUMAN_QRELS_VALIDATION.md` §6d.
+- **Human qrels have weak inter-annotator reliability.** The v3 double-annotation round
+  (22 queries, 490 judgments per annotator, q21 excluded) yielded Cohen's κ = 0.257
+  (unweighted), weighted κ = 0.289, PABAK = 0.278 — all in the "weak" band (< 0.60).
+  Stuart-Maxwell χ² = 11.20, p = 0.0037 indicates systematic marginal bias. Annotator 2
+  was more generous than Annotator 1. Protocol deviations (q21 inclusion, no calibration,
+  no-genuine no-date controls, no date-trap augmentation) are documented in
+  `DOUBLE_ANNOTATION_PREP.md` §0. The human qrels provide a directional check with a
+  non-lexical ground truth, **not** a confirmatory instrument. All citations must carry
+  the weak-agreement caveat. See `HUMAN_QRELS_VALIDATION.md` for the earlier n=10
+  single-rater pilot (`qrels_human_annotated_v2_singlerater.json`, κ=null).
 - **Sample sizes are small relative to the number of comparisons made**: n=19 (small corpus)
     and n=88 (expanded corpus) queries, against 90 total pairwise significance tests. Most
     individual comparisons do not survive multiple-comparisons correction.
@@ -807,9 +844,13 @@ single most important thing in this file.
 ## 5. Open / Deferred Work (Not Yet Done)
 
 From the original project roadmap:
-- **Non-lexical (human-annotated) qrels — IN PROGRESS.** Task spec written
-  (`eths-task-spec-human-qrels.md`). Engineering steps not yet started; human annotation
-  (the bottleneck step) not yet done. See Section 0 above for current status and next steps.
+- **Non-lexical (human-annotated) qrels — ✅ COMPLETED (with deviations, 2026-10-14).**
+  v3 double-annotation round complete: 22 queries (q21 excluded), 490 judgments per annotator.
+  κ = 0.257 (weak; below 0.60 moderate threshold). Protocol deviations documented in
+  `DOUBLE_ANNOTATION_PREP.md` §0: q21 included despite being calibration-only, no Step 0
+  calibration performed, no-date controls were all explicit-year, no date-trap augmentation.
+  See `HUMAN_QRELS_VALIDATION.md` for the v1 pilot (n=10) and `DOUBLE_ANNOTATION_PREP.md` §8
+  for v3 results.
 - **Learning-to-Rank (LTR)** — not started. Replacing the hand-weighted linear blend with a
   learned ranker. Larger, more open-ended than the qrels work; treated as later-phase scope.
 - **Source/provenance scoring** — not started, and not yet scoped (no design doc exists yet).
@@ -883,7 +924,20 @@ listed here for continuity if you're working from this file with an agent that h
 - Reports: `eths-project-status.md` (original), `TEMPORAL_RERANKING_FINDING_REPORT.md`
   (rewritten 2026-09-28), `VOCABULARY_DRIFT_NULL_RESULT.md`,
   `BACKLOG_VOCAB_DRIFT_GENUINE_TEST.md`, `ABLATION_MATRIX_REPORT_V3.md` (renamed from v2),
-  `CORPUS_COVERAGE_FINDINGS.md`, `AUDIT_RAW_SCORE_MERGE.md`
+  `CORPUS_COVERAGE_FINDINGS.md`, `AUDIT_RAW_SCORE_MERGE.md`, `DOUBLE_ANNOTATION_PREP.md`,
+  `ANNOTATOR_GUIDELINES_V3.md`, `HUMAN_QRELS_VALIDATION.md`, `V1_METRIC_CITATIONS_REVIEW.md`
+- Human qrels infrastructure (v3 double-annotation, 2026-10-06 to 2026-10-14):
+  `evaluation/build_annotation_pools_v3.py`, `evaluation/merge_annotations.py`,
+  `evaluation/agreement_analysis_v3.py`, `evaluation/compute_weighted_kappa_bootstrap_v3.py`,
+  `evaluation/exclude_q21_v3.py`, `evaluation/annotation_history_audit_v3.py`,
+  `evaluation/audit_annotation_history.py`, `evaluation/verify_query_set.py`,
+  `evaluation/print_query_comparison.py`
+- v3 qrels outputs: `data/qrels_human_annotated_v2.json`,
+  `data/qrels_human_annotated_v2_audit.json`,
+  `data/qrels_human_annotated_v3_agree_strict.json`,
+  `data/qrels_human_annotated_v3_agree_adjacent.json`,
+  `evaluation/annotation_history_audit_v3.json`, `data/annotation_pools_v3.json`
+- Annotation UI: `annotation_package/data/annotation/index.html`, `annotation_pools.json`
 
 ---
 

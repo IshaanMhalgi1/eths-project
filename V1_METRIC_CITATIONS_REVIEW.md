@@ -88,4 +88,4 @@ Valid pool, single-rater.
 - Temporal reranking finding (+0.0977 R@10, cluster CI) — **unaffected**
 - Corpus coverage findings (1800–1869) — **unaffected**
 - Annotation history audit (this session) — **new, valid**
-- v3 annotation guidelines and double-annotation prep — **new, ready**
+- v3 annotation guidelines, double-annotation prep, and audit — **new, complete (with documented deviations)**
