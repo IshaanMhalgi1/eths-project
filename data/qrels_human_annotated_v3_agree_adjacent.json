@@ -1,0 +1,471 @@
+{
+  "_schema_note": "Human-annotated qrels (adjacent agreement). Judgments where |a1-a2|<=1 are included (both agree OR adjacent disagreement). Score = max(a1,a2). Excludes only 0-vs-2 maximal disagreements.",
+  "resolution_method": "ADJACENT AGREEMENT (|a1-a2|<=1), score=max(a1,a2), threshold>=1",
+  "n_queries": 22,
+  "n_relevant_docs": 292,
+  "n_judgments_surviving": 392,
+  "n_judgments_total": 490,
+  "percent_agreement": 79.9,
+  "maximal_disagreements_excluded": 102,
+  "cohen_kappa": 0.257,
+  "queries": [
+    {
+      "query_id": "q1",
+      "query_text": "strayed horse reward advertisement",
+      "temporal_type": "none",
+      "corpus": "expanded",
+      "relevant_doc_ids": [
+        "train_103173",
+        "train_104621",
+        "train_120078",
+        "train_1586",
+        "train_27780",
+        "train_32288",
+        "train_33814",
+        "train_3849",
+        "train_4100",
+        "train_72634",
+        "train_81341",
+        "train_86158",
+        "train_91325"
+      ]
+    },
+    {
+      "query_id": "q11",
+      "query_text": "legal public notice sheriff 1800 1810",
+      "temporal_type": "range",
+      "corpus": "expanded",
+      "relevant_doc_ids": [
+        "train_131387",
+        "train_131404",
+        "train_131407",
+        "train_131411",
+        "train_13240",
+        "train_142650",
+        "train_162173",
+        "train_170428",
+        "train_27981",
+        "train_37931",
+        "train_38925",
+        "train_483",
+        "train_50518",
+        "train_51664",
+        "train_52024",
+        "train_6220",
+        "train_7695",
+        "train_8763",
+        "train_94487"
+      ]
+    },
+    {
+      "query_id": "q13",
+      "query_text": "news dispatches France Europe before 1808",
+      "temporal_type": "before_after",
+      "corpus": "expanded",
+      "relevant_doc_ids": [
+        "train_101170",
+        "train_124673",
+        "train_1329",
+        "train_133676",
+        "train_136673",
+        "train_1655",
+        "train_171465",
+        "train_21155",
+        "train_35203",
+        "train_35674",
+        "train_3733",
+        "train_5072",
+        "train_51594",
+        "train_6393",
+        "train_66628",
+        "train_6774",
+        "train_6910",
+        "train_72398",
+        "train_7882",
+        "train_908"
+      ]
+    },
+    {
+      "query_id": "q15",
+      "query_text": "medicines apothecary bitters since 1802",
+      "temporal_type": "before_after",
+      "corpus": "expanded",
+      "relevant_doc_ids": [
+        "train_100897",
+        "train_11390",
+        "train_114869",
+        "train_11844",
+        "train_124821",
+        "train_127373",
+        "train_135315",
+        "train_143665",
+        "train_157788",
+        "train_157791",
+        "train_2503",
+        "train_3601",
+        "train_40607",
+        "train_628",
+        "train_67767",
+        "train_74252",
+        "train_7461",
+        "train_74850",
+        "train_88848",
+        "train_9443"
+      ]
+    },
+    {
+      "query_id": "q17",
+      "query_text": "European war news Jeffersonian Era",
+      "temporal_type": "period",
+      "corpus": "expanded",
+      "relevant_doc_ids": [
+        "train_104781",
+        "train_125929",
+        "train_171407",
+        "train_2307",
+        "train_30072",
+        "train_34811",
+        "train_69646",
+        "train_8255",
+        "train_82710",
+        "train_85282",
+        "train_95103"
+      ]
+    },
+    {
+      "query_id": "q22",
+      "query_text": "British blockade American ports 1813",
+      "temporal_type": "explicit_year",
+      "corpus": "expanded",
+      "relevant_doc_ids": [
+        "train_10062",
+        "train_135345",
+        "train_1573",
+        "train_1859",
+        "train_40195",
+        "train_66543",
+        "train_7973"
+      ]
+    },
+    {
+      "query_id": "q25",
+      "query_text": "Era of Good Feelings Monroe presidency",
+      "temporal_type": "none",
+      "corpus": "expanded",
+      "relevant_doc_ids": [
+        "train_11441",
+        "train_144860",
+        "train_15690",
+        "train_1600",
+        "train_1932",
+        "train_38010",
+        "train_51983",
+        "train_6675",
+        "train_7844"
+      ]
+    },
+    {
+      "query_id": "q34",
+      "query_text": "railroad construction Baltimore Ohio 1828",
+      "temporal_type": "explicit_year",
+      "corpus": "expanded",
+      "relevant_doc_ids": [
+        "train_101141",
+        "train_108819",
+        "train_143621",
+        "train_42947",
+        "train_66470"
+      ]
+    },
+    {
+      "query_id": "q35",
+      "query_text": "tariff abominations nullification crisis 1828",
+      "temporal_type": "explicit_year",
+      "corpus": "expanded",
+      "relevant_doc_ids": [
+        "train_13050",
+        "train_15409",
+        "train_23574",
+        "train_27917",
+        "train_27922",
+        "train_30913",
+        "train_33915",
+        "train_33932",
+        "train_35864",
+        "train_35919",
+        "train_39419",
+        "train_39623",
+        "train_49852",
+        "train_51855",
+        "train_59305",
+        "train_66502",
+        "train_68604"
+      ]
+    },
+    {
+      "query_id": "q36",
+      "query_text": "temperance movement societies 1826",
+      "temporal_type": "explicit_year",
+      "corpus": "expanded",
+      "relevant_doc_ids": [
+        "train_10402",
+        "train_118457",
+        "train_13624",
+        "train_15544",
+        "train_26099",
+        "train_26268",
+        "train_37252",
+        "train_37314",
+        "train_37870",
+        "train_38188",
+        "train_38750",
+        "train_44869",
+        "train_45094",
+        "train_52458",
+        "train_53987",
+        "train_56396",
+        "train_59231",
+        "train_64454",
+        "train_67220",
+        "train_90906",
+        "train_91086",
+        "train_96349",
+        "train_96737"
+      ]
+    },
+    {
+      "query_id": "q43",
+      "query_text": "abolitionist movement Liberator Garrison 1831",
+      "temporal_type": "explicit_year",
+      "corpus": "expanded",
+      "relevant_doc_ids": [
+        "train_105901",
+        "train_108263",
+        "train_111324",
+        "train_25553",
+        "train_25976",
+        "train_26032",
+        "train_26119",
+        "train_36476",
+        "train_42609",
+        "train_42620",
+        "train_43998",
+        "train_46064",
+        "train_52486",
+        "train_54408",
+        "train_58424",
+        "train_63973",
+        "train_69180",
+        "train_69547",
+        "train_71194",
+        "train_71221",
+        "train_73101",
+        "train_73932",
+        "train_74700",
+        "train_81730",
+        "train_96326"
+      ]
+    },
+    {
+      "query_id": "q5",
+      "query_text": "obituaries deaths 1806",
+      "temporal_type": "explicit_year",
+      "corpus": "expanded",
+      "relevant_doc_ids": [
+        "train_101501",
+        "train_103895",
+        "train_15237",
+        "train_170422",
+        "train_22838",
+        "train_25763",
+        "train_34547",
+        "train_35970",
+        "train_37297",
+        "train_43206",
+        "train_44039",
+        "train_54576",
+        "train_94693"
+      ]
+    },
+    {
+      "query_id": "q56",
+      "query_text": "telegraph lines expansion 1844",
+      "temporal_type": "explicit_year",
+      "corpus": "expanded",
+      "relevant_doc_ids": [
+        "train_108529",
+        "train_112296",
+        "train_121924",
+        "train_133056",
+        "train_136972",
+        "train_170428",
+        "train_27711",
+        "train_53154",
+        "train_5438",
+        "train_87293"
+      ]
+    },
+    {
+      "query_id": "q57",
+      "query_text": "Manifest Destiny Polk expansion 1845",
+      "temporal_type": "explicit_year",
+      "corpus": "expanded",
+      "relevant_doc_ids": [
+        "train_156561",
+        "train_41773",
+        "train_44388",
+        "train_51567",
+        "train_52671",
+        "train_54374",
+        "train_55717",
+        "train_57566",
+        "train_57908",
+        "train_58951",
+        "train_59305",
+        "train_60004",
+        "train_60989",
+        "train_61000",
+        "train_65815",
+        "train_7638"
+      ]
+    },
+    {
+      "query_id": "q6",
+      "query_text": "real estate land for sale 1807",
+      "temporal_type": "explicit_year",
+      "corpus": "expanded",
+      "relevant_doc_ids": [
+        "train_103447",
+        "train_10687",
+        "train_107119",
+        "train_114756",
+        "train_120406",
+        "train_122698",
+        "train_143838",
+        "train_156374",
+        "train_160339",
+        "train_16720",
+        "train_36059",
+        "train_3759",
+        "train_37909",
+        "train_45058",
+        "train_5097",
+        "train_55684",
+        "train_66066",
+        "train_68821",
+        "train_73241",
+        "train_83497",
+        "train_93366"
+      ]
+    },
+    {
+      "query_id": "q63",
+      "query_text": "Dred Scott decision Supreme Court 1857",
+      "temporal_type": "explicit_year",
+      "corpus": "expanded",
+      "relevant_doc_ids": [
+        "train_100322",
+        "train_102622",
+        "train_124285",
+        "train_125622",
+        "train_154450",
+        "train_83387",
+        "train_85998",
+        "train_86018",
+        "train_91482"
+      ]
+    },
+    {
+      "query_id": "q67",
+      "query_text": "Know Nothing party nativism 1855",
+      "temporal_type": "explicit_year",
+      "corpus": "expanded",
+      "relevant_doc_ids": [
+        "train_102234",
+        "train_79613",
+        "train_89678"
+      ]
+    },
+    {
+      "query_id": "q73",
+      "query_text": "Gettysburg battle casualties 1863",
+      "temporal_type": "explicit_year",
+      "corpus": "expanded",
+      "relevant_doc_ids": [
+        "train_129391",
+        "train_146666",
+        "train_165002"
+      ]
+    },
+    {
+      "query_id": "q75",
+      "query_text": "Lincoln assassination 1865",
+      "temporal_type": "explicit_year",
+      "corpus": "expanded",
+      "relevant_doc_ids": [
+        "train_143314",
+        "train_145347",
+        "train_161647",
+        "train_164882",
+        "train_167314",
+        "train_171087"
+      ]
+    },
+    {
+      "query_id": "q76",
+      "query_text": "Reconstruction acts Congress 1867",
+      "temporal_type": "explicit_year",
+      "corpus": "expanded",
+      "relevant_doc_ids": [
+        "train_115952",
+        "train_136732",
+        "train_136736",
+        "train_136765",
+        "train_140216",
+        "train_150490",
+        "train_152265",
+        "train_154494",
+        "train_158407",
+        "train_164952",
+        "train_164966",
+        "train_166644",
+        "train_168372",
+        "train_30125"
+      ]
+    },
+    {
+      "query_id": "q79",
+      "query_text": "Morrill Land Grant colleges 1862",
+      "temporal_type": "explicit_year",
+      "corpus": "expanded",
+      "relevant_doc_ids": [
+        "train_142556",
+        "train_33461",
+        "train_70047",
+        "train_79424"
+      ]
+    },
+    {
+      "query_id": "q9",
+      "query_text": "political news congress 1800 to 1805",
+      "temporal_type": "range",
+      "corpus": "expanded",
+      "relevant_doc_ids": [
+        "train_106663",
+        "train_124285",
+        "train_22431",
+        "train_24242",
+        "train_346",
+        "train_34964",
+        "train_37395",
+        "train_39141",
+        "train_39933",
+        "train_41224",
+        "train_42915",
+        "train_617",
+        "train_70562",
+        "train_95103"
+      ]
+    }
+  ]
+}

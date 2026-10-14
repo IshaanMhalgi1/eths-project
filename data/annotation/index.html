@@ -107,6 +107,7 @@
         .relevance-btn.relevant.selected { background: #e8f5e9; color: #2e7d32; }
         .relevance-btn.partial.selected { background: #fff3e0; color: #e65100; }
         .relevance-btn.not-relevant.selected { background: #fce4ec; color: #c62828; }
+        .date-hidden { color: #999; font-style: italic; }
         .notes-input {
             flex: 1;
             min-width: 200px;
@@ -246,6 +247,13 @@
         </div>
     </div>
 
+    <div class="blind-mode-banner" id="dateModeBanner" style="background:#e8f5e9;border-color:#4CAF50;">
+        <strong>Date-display mode: <span id="dateModeLabel">HIDDEN (default)</span>.</strong>
+        <span style="margin-left:10px;font-size:0.85rem;color:#666;">
+            (Set via ?dates=visible|hidden URL parameter. Period conformance computed from metadata post-annotation; judge topical relevance only)
+        </span>
+    </div>
+
     <div id="saveStatus" class="save-status" style="display:none;"></div>
 
     <div class="blind-mode-banner">
@@ -279,6 +287,23 @@
         let currentAnnotator = 1;
         let queryButtons = [];
         let currentOrdered = [];   // shuffled candidate order for the visible query
+
+        // Date visibility mode: set by URL parameter ?dates=visible or ?dates=hidden
+        // Default: HIDDEN for labeling pass. Written into export for audit.
+        let showDates = false;
+        (function initDateMode() {
+            const params = new URLSearchParams(window.location.search);
+            const mode = params.get('dates');
+            if (mode === 'visible') showDates = true;
+            else if (mode === 'hidden') showDates = false;
+            // else default false
+            const banner = document.getElementById('dateModeBanner');
+            const label = document.getElementById('dateModeLabel');
+            label.textContent = showDates ? 'VISIBLE' : 'HIDDEN (default)';
+            banner.style.background = showDates ? '#fff3e0' : '#e8f5e9';
+            banner.style.borderColor = showDates ? '#FF9800' : '#4CAF50';
+            label.style.color = showDates ? '#e65100' : '#2e7d32';
+        })();
 
         // Load data on startup
         async function loadData() {
@@ -379,7 +404,7 @@
                     <div class="candidate-header">
                         <span class="candidate-id">Candidate ${i + 1} of ${ordered.length}</span>
                         <div class="candidate-meta">
-                            <span>Year: ${year || 'unknown'}</span>
+                            ${showDates ? `<span>Year: ${year || 'unknown'}</span>` : `<span class="date-hidden">Date hidden</span>`}
                         </div>
                     </div>
                     <div class="candidate-text">${escapeHtml(cand.text)}</div>
@@ -518,6 +543,7 @@
                 version: "1.0",
                 annotator: currentAnnotator,
                 export_date: new Date().toISOString(),
+                date_display_mode: showDates ? 'visible' : 'hidden',
                 queries: allData.queries.map(q => ({
                     query_id: q.query_id,
                     query_text: q.query_text,

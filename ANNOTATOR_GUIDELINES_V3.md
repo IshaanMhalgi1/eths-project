@@ -1,7 +1,7 @@
 # ETHS Annotation Guidelines — v3 (Double-Annotation Round)
 
 **Version**: 3.0 | **Date**: 2026-10-11 | **Status**: Ready for Annotator 1 & 2
-**Pool**: `data/annotation_pools.json` (10 queries, 183 candidates, union-of-top-20s, scores hidden)
+**Pool**: `data/annotation_pools_v3.json` (22 queries, 490 candidates, union-of-top-20s, scores hidden; q21 excluded as calibration-only)
 **Date-display mode**: HIDDEN by default (`?dates=hidden`); override with `?dates=visible` for context only
 
 ---
@@ -72,7 +72,7 @@ The UI displays **publication year HIDDEN by default** for the labeling pass.
 - **Work query by query.** Finish all candidates for one query before moving to the next.
 - **Use all three grades.** The v1 data showed straight-lining was not a problem, but using only 0/2 wastes the scale.
 - **No free-text notes required**, but you may jot private notes if they help you stay consistent.
-- **Pace**: ~20 minutes per annotator for the full set (183 candidates). Take breaks between queries if needed.
+- **Pace**: ~20 seconds per judgment at the 3-point scale. With 490 candidates across 22 queries, expect ~2.7 hours total per annotator. Split across 2–3 sessions if needed.
 - **Export**: When done, click "Export" in the UI. The file saves to your browser; move it to `data/annotation_v3_annotator{N}.json`.
 
 ---
