@@ -963,3 +963,9 @@ its own base that a content-blind date sort matches exactly, (5) the vocabulary-
 result as a disclosed negative finding, (6) limitations, (7) future work. **The temporal
 corpus-span finding should no longer be presented as the central result**; it does not
 reproduce.
+
+## Progress note 2026-11-06: corpus expansion preprocessing+indexing complete. chunks_expanded_1900.jsonl (49,997 chunks) indexed into OpenSearch index eths_chunks_1900 (49,997 docs). Embeddings present in JSONL (all-MiniLM-L6-v2, 384-dim). config.corpus_end_year reverted to 1870. Original chunks.jsonl/chunks_expanded.jsonl untouched. No qrels/eval. Embedding time embedded in preprocess run; indexing time 51.84s.
+
+## Progress note 2026-11-06 (safety check): Full _cat/indices listed. Only system indices (.opensearch-observability, .plugins-ml-config) plus new eths_chunks_1900 (49,997 docs) present. Backend queries index_name=ethsearch_chunks (configs/config.yaml), which does NOT exist in this OpenSearch instance. Therefore the live app has no searchable data in this environment — a serious separate issue unrelated to corpus expansion. Nothing was broken by this work (ethsearch_chunks absent before and after). Corpus-expansion safety check satisfied: no production index existed to touch.
+
+## Progress note 2026-11-06 (volume check): docker-compose.yml has no volumes; docker inspect shows no mounts. OpenSearch data is ephemeral — container restart wipes all indices. Missing ethsearch_chunks is routine (not rebuilt this session), not an unexpected deletion. No rebuild performed; deliberate decision pending.

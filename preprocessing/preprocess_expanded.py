@@ -232,19 +232,16 @@ def main():
         rec['embedding'] = emb.tolist()
     
     # Save to JSONL
-    out_path = os.path.join(os.path.dirname(__file__), '..', 'data', 'chunks_expanded.jsonl')
+    out_path = os.path.join(os.path.dirname(__file__), '..', 'data', 'chunks_expanded_1900.jsonl')
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
     with open(out_path, 'w', encoding='utf-8') as f:
         for rec in all_chunks:
             f.write(json.dumps(rec) + '\n')
     print(f"Generated {len(all_chunks)} chunks and saved to {out_path}")
     
-    # Also update the main chunks.jsonl for the indexer
-    main_path = os.path.join(os.path.dirname(__file__), '..', 'data', 'chunks.jsonl')
-    with open(main_path, 'w', encoding='utf-8') as f:
-        for rec in all_chunks:
-            f.write(json.dumps(rec) + '\n')
-    print(f"Also updated {main_path}")
+    # NOTE: chunks.jsonl (1800-1869) is intentionally NOT overwritten.
+    # The new corpus is written only to chunks_expanded_1900.jsonl.
+    print("Original chunks.jsonl (1800-1869) left untouched.")
 
 if __name__ == '__main__':
     main()
