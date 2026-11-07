@@ -969,3 +969,13 @@ reproduce.
 ## Progress note 2026-11-06 (safety check): Full _cat/indices listed. Only system indices (.opensearch-observability, .plugins-ml-config) plus new eths_chunks_1900 (49,997 docs) present. Backend queries index_name=ethsearch_chunks (configs/config.yaml), which does NOT exist in this OpenSearch instance. Therefore the live app has no searchable data in this environment — a serious separate issue unrelated to corpus expansion. Nothing was broken by this work (ethsearch_chunks absent before and after). Corpus-expansion safety check satisfied: no production index existed to touch.
 
 ## Progress note 2026-11-06 (volume check): docker-compose.yml has no volumes; docker inspect shows no mounts. OpenSearch data is ephemeral — container restart wipes all indices. Missing ethsearch_chunks is routine (not rebuilt this session), not an unexpected deletion. No rebuild performed; deliberate decision pending.
+
+## Progress note 2026-11-06 (overlap check): chunks_expanded.jsonl (50k) vs chunks_expanded_1900.jsonl (49,997): 30,136 shared chunk IDs (60.3% of old). Shared IDs have identical text. Old is NOT a subset of new. Conclusion: different sampling, mostly non-overlapping; qrels/rankings cannot fully carry forward.
+
+## Progress note 2026-11-06 (survival check): v3 strict-agree qrels (19 queries): 7 full survival, 12 partial survival, 0 zero survival (at parent_doc_id level). All judged-relevant documents have at least one surviving representative in eths_chunks_1900. Fix is cheap: filter judgments to surviving docs; no re-annotation required.
+
+## Progress note 2026-11-06 (human fix + qrels): Created data/qrels_human_annotated_v3_1900corpus.json (19 queries, filtered to surviving parent docs). Created data/qrels_expanded_1900.json (110 queries, term-overlap). Ranker re-run against eths_chunks_1900 pending (requires parameterizing index_name/qrels path in ablation scripts). TemporalOnly comparison not yet computed.
+
+## Progress note 2026-11-06 (ranker re-run): Expanded-1900 corpus (108 queries): TemporalOnly MRR=0.540 R@10=0.362 matches Hybrid+Temporal and BM25+Temporal (both 0.540/0.362). Central finding replicates on new corpus. Metrics saved to evaluation/ablation_expanded_1900_metrics.json.
+
+## Progress note 2026-11-06 (overlap): TemporalOnly produces identical top-10 to Hybrid+Temporal (and BM25+Temporal) on 88 of 108 evaluated queries (81.5%). Matches original finding's evidentiary bar.

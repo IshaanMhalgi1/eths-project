@@ -1,0 +1,1292 @@
+[
+  {
+    "query_id": "q1",
+    "query_text": "strayed horse reward advertisement",
+    "temporal_type": "none",
+    "relevant_doc_ids": [
+      "train_86158",
+      "train_3849",
+      "train_1586",
+      "train_3754",
+      "train_3848"
+    ]
+  },
+  {
+    "query_id": "q2",
+    "query_text": "flour and grain market prices",
+    "temporal_type": "none",
+    "relevant_doc_ids": [
+      "train_13759",
+      "train_8462",
+      "train_8463",
+      "train_13760",
+      "train_37375"
+    ]
+  },
+  {
+    "query_id": "q3",
+    "query_text": "runaway slave reward advertisement",
+    "temporal_type": "none",
+    "relevant_doc_ids": [
+      "train_917",
+      "train_916",
+      "train_918",
+      "train_38218",
+      "train_38217"
+    ]
+  },
+  {
+    "query_id": "q4",
+    "query_text": "military officer appointments",
+    "temporal_type": "none",
+    "relevant_doc_ids": [
+      "train_211744",
+      "train_3150",
+      "train_1896",
+      "train_1897",
+      "train_2996"
+    ]
+  },
+  {
+    "query_id": "q5",
+    "query_text": "obituaries deaths 1806",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_132",
+      "train_134",
+      "train_137",
+      "train_135",
+      "train_140"
+    ]
+  },
+  {
+    "query_id": "q6",
+    "query_text": "real estate land for sale 1807",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_1928",
+      "train_1929",
+      "train_1927",
+      "train_103",
+      "train_1685"
+    ]
+  },
+  {
+    "query_id": "q7",
+    "query_text": "ship arrivals cargo from Europe 1803",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_2322",
+      "train_1586",
+      "train_1583",
+      "train_2332",
+      "train_2314"
+    ]
+  },
+  {
+    "query_id": "q8",
+    "query_text": "new store goods for sale 1803",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_1583",
+      "train_2338",
+      "train_2339",
+      "train_1584",
+      "train_2346"
+    ]
+  },
+  {
+    "query_id": "q9",
+    "query_text": "political news congress 1800 to 1805",
+    "temporal_type": "range",
+    "relevant_doc_ids": [
+      "train_309",
+      "train_298",
+      "train_299",
+      "train_312",
+      "train_308"
+    ]
+  },
+  {
+    "query_id": "q10",
+    "query_text": "tax land assessment 1804 to 1808",
+    "temporal_type": "range",
+    "relevant_doc_ids": [
+      "train_178",
+      "train_188",
+      "train_539",
+      "train_509",
+      "train_163"
+    ]
+  },
+  {
+    "query_id": "q11",
+    "query_text": "legal public notice sheriff 1800 1810",
+    "temporal_type": "range",
+    "relevant_doc_ids": [
+      "train_483",
+      "train_2764",
+      "train_482",
+      "train_484",
+      "train_485"
+    ]
+  },
+  {
+    "query_id": "q12",
+    "query_text": "weather storm floods 1805 to 1810",
+    "temporal_type": "range",
+    "relevant_doc_ids": [
+      "train_103",
+      "train_1617",
+      "train_2253",
+      "train_2454",
+      "train_2457"
+    ]
+  },
+  {
+    "query_id": "q13",
+    "query_text": "news dispatches France Europe before 1808",
+    "temporal_type": "before_after",
+    "relevant_doc_ids": [
+      "train_1605",
+      "train_1664",
+      "train_277",
+      "train_908",
+      "train_279"
+    ]
+  },
+  {
+    "query_id": "q14",
+    "query_text": "shipping port arrivals after 1805",
+    "temporal_type": "before_after",
+    "relevant_doc_ids": [
+      "train_11751",
+      "train_11752",
+      "train_92710",
+      "train_2213",
+      "train_2214"
+    ]
+  },
+  {
+    "query_id": "q15",
+    "query_text": "medicines apothecary bitters since 1802",
+    "temporal_type": "before_after",
+    "relevant_doc_ids": [
+      "train_70102",
+      "train_70100",
+      "train_137143",
+      "train_628",
+      "train_3507"
+    ]
+  },
+  {
+    "query_id": "q16",
+    "query_text": "poetry verse published before 1810",
+    "temporal_type": "before_after",
+    "relevant_doc_ids": [
+      "train_2447"
+    ]
+  },
+  {
+    "query_id": "q17",
+    "query_text": "European war news Jeffersonian Era",
+    "temporal_type": "period",
+    "relevant_doc_ids": [
+      "train_2000",
+      "train_298",
+      "train_299",
+      "train_1964",
+      "train_1998"
+    ]
+  },
+  {
+    "query_id": "q18",
+    "query_text": "election campaign republican Early Republic",
+    "temporal_type": "period",
+    "relevant_doc_ids": [
+      "train_131",
+      "train_2730",
+      "train_2729",
+      "train_2307",
+      "train_2728"
+    ]
+  },
+  {
+    "query_id": "q19",
+    "query_text": "trade embargo Britain Jefferson administration",
+    "temporal_type": "period",
+    "relevant_doc_ids": [
+      "train_667",
+      "train_1770",
+      "train_640",
+      "train_669",
+      "train_2375"
+    ]
+  },
+  {
+    "query_id": "q20",
+    "query_text": "letters editor public opinion Early National Period",
+    "temporal_type": "period",
+    "relevant_doc_ids": [
+      "train_129",
+      "train_5883",
+      "train_5881",
+      "train_5880",
+      "train_5884"
+    ]
+  },
+  {
+    "query_id": "q21",
+    "query_text": "War of 1812 navy battles",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_6405",
+      "train_6406",
+      "train_6407",
+      "train_6393",
+      "train_4572"
+    ]
+  },
+  {
+    "query_id": "q22",
+    "query_text": "British blockade American ports 1813",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_6803",
+      "train_6800",
+      "train_6798",
+      "train_7733",
+      "train_6799"
+    ]
+  },
+  {
+    "query_id": "q23",
+    "query_text": "Treaty of Ghent peace negotiations 1814",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_4618",
+      "train_7883",
+      "train_4617",
+      "train_4405",
+      "train_7232"
+    ]
+  },
+  {
+    "query_id": "q24",
+    "query_text": "Battle of New Orleans Jackson 1815",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_5033",
+      "train_5034",
+      "train_6328",
+      "train_4695",
+      "train_7778"
+    ]
+  },
+  {
+    "query_id": "q25",
+    "query_text": "Era of Good Feelings Monroe presidency",
+    "temporal_type": "period",
+    "relevant_doc_ids": [
+      "train_11441",
+      "train_51983",
+      "train_144860",
+      "train_1605",
+      "train_1600"
+    ]
+  },
+  {
+    "query_id": "q26",
+    "query_text": "Missouri Compromise debates 1819 1820",
+    "temporal_type": "range",
+    "relevant_doc_ids": [
+      "train_8629",
+      "train_8677",
+      "train_8626",
+      "train_8673",
+      "train_8674"
+    ]
+  },
+  {
+    "query_id": "q27",
+    "query_text": "steamboat navigation Mississippi River 1817",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_6728",
+      "train_6726",
+      "train_6725",
+      "train_6164",
+      "train_6727"
+    ]
+  },
+  {
+    "query_id": "q28",
+    "query_text": "Panic of 1819 economic depression",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": []
+  },
+  {
+    "query_id": "q29",
+    "query_text": "Adams Onis Treaty Florida 1819",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_5237",
+      "train_5235",
+      "train_5236",
+      "train_5234",
+      "train_5233"
+    ]
+  },
+  {
+    "query_id": "q30",
+    "query_text": "coroner inquest sudden death 1815",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_4706",
+      "train_4708",
+      "train_4702",
+      "train_5361",
+      "train_4698"
+    ]
+  },
+  {
+    "query_id": "q31",
+    "query_text": "Monroe Doctrine foreign policy 1823",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_9203",
+      "train_11487",
+      "train_12165",
+      "train_12090",
+      "train_12144"
+    ]
+  },
+  {
+    "query_id": "q32",
+    "query_text": "corrupt bargain election 1824 Adams Jackson",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_10029",
+      "train_10028",
+      "train_10039",
+      "train_14699",
+      "train_10046"
+    ]
+  },
+  {
+    "query_id": "q33",
+    "query_text": "Erie Canal completion 1825",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_9837"
+    ]
+  },
+  {
+    "query_id": "q34",
+    "query_text": "railroad construction Baltimore Ohio 1828",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_13766",
+      "train_14936",
+      "train_15226",
+      "train_9306",
+      "train_14937"
+    ]
+  },
+  {
+    "query_id": "q35",
+    "query_text": "tariff abominations nullification crisis 1828",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_12279",
+      "train_13184",
+      "train_13178",
+      "train_13181",
+      "train_13185"
+    ]
+  },
+  {
+    "query_id": "q36",
+    "query_text": "temperance movement societies 1826",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": []
+  },
+  {
+    "query_id": "q37",
+    "query_text": "Lafayette tour United States 1824 1825",
+    "temporal_type": "range",
+    "relevant_doc_ids": [
+      "train_10995",
+      "train_10996",
+      "train_11637",
+      "train_14699",
+      "train_16145"
+    ]
+  },
+  {
+    "query_id": "q38",
+    "query_text": "Sunday mail controversy sabbath 1829",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_14773",
+      "train_14772",
+      "train_14775",
+      "train_13326",
+      "train_10382"
+    ]
+  },
+  {
+    "query_id": "q39",
+    "query_text": "Indian removal debates Georgia 1828 1830",
+    "temporal_type": "range",
+    "relevant_doc_ids": [
+      "train_15203",
+      "train_10382",
+      "train_15202",
+      "train_15206",
+      "train_10381"
+    ]
+  },
+  {
+    "query_id": "q40",
+    "query_text": "Masonic anti-Masonic party 1826",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_15082",
+      "train_12741",
+      "train_12652",
+      "train_12654",
+      "train_9643"
+    ]
+  },
+  {
+    "query_id": "q41",
+    "query_text": "Jackson Bank War veto 1832",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_35792",
+      "train_25870",
+      "train_35790",
+      "train_25868",
+      "train_25869"
+    ]
+  },
+  {
+    "query_id": "q42",
+    "query_text": "Trail of Tears Cherokee removal 1838",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_17792",
+      "train_31976",
+      "train_38444",
+      "train_38318",
+      "train_30162"
+    ]
+  },
+  {
+    "query_id": "q43",
+    "query_text": "abolitionist movement Liberator Garrison 1831",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_26032",
+      "train_25976",
+      "train_26031",
+      "train_29487",
+      "train_25553"
+    ]
+  },
+  {
+    "query_id": "q44",
+    "query_text": "Panic of 1837 financial crisis",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_20891",
+      "train_20892",
+      "train_38352",
+      "train_30332",
+      "train_32540"
+    ]
+  },
+  {
+    "query_id": "q45",
+    "query_text": "Texas independence revolution 1836",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_25144",
+      "train_19588",
+      "train_36619",
+      "train_19583",
+      "train_19581"
+    ]
+  },
+  {
+    "query_id": "q46",
+    "query_text": "Mormon settlement Missouri Illinois 1839",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_37443",
+      "train_27741",
+      "train_27740",
+      "train_28750",
+      "train_28604"
+    ]
+  },
+  {
+    "query_id": "q47",
+    "query_text": "patent office inventions agriculture 1836",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_35422",
+      "train_37808",
+      "train_36604",
+      "train_33308",
+      "train_29232"
+    ]
+  },
+  {
+    "query_id": "q48",
+    "query_text": "colera epidemic prevention 1832",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_25814",
+      "train_35784",
+      "train_25825",
+      "train_25664"
+    ]
+  },
+  {
+    "query_id": "q49",
+    "query_text": "Whig party formation opposition 1834",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_33742",
+      "train_33740",
+      "train_33717",
+      "train_31823",
+      "train_33637"
+    ]
+  },
+  {
+    "query_id": "q50",
+    "query_text": "Samuel Morse telegraph demonstration 1838",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_18976",
+      "train_26554",
+      "train_34413",
+      "train_24748",
+      "train_26716"
+    ]
+  },
+  {
+    "query_id": "q51",
+    "query_text": "Mexican American War 1846 1848",
+    "temporal_type": "range",
+    "relevant_doc_ids": [
+      "train_49220",
+      "train_67072",
+      "train_48900",
+      "train_65812",
+      "train_48714"
+    ]
+  },
+  {
+    "query_id": "q52",
+    "query_text": "Oregon Trail pioneers westward 1843",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_43601",
+      "train_43579",
+      "train_43581"
+    ]
+  },
+  {
+    "query_id": "q53",
+    "query_text": "gold rush California forty niners 1849",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_57488",
+      "train_57492",
+      "train_44538",
+      "train_57494",
+      "train_71455"
+    ]
+  },
+  {
+    "query_id": "q54",
+    "query_text": "Irish potato famine immigration 1847",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_56870",
+      "train_56871",
+      "train_56873",
+      "train_69165",
+      "train_53889"
+    ]
+  },
+  {
+    "query_id": "q55",
+    "query_text": "Seneca Falls women rights convention 1848",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_60487",
+      "train_43141",
+      "train_43140",
+      "train_43137",
+      "train_60486"
+    ]
+  },
+  {
+    "query_id": "q56",
+    "query_text": "telegraph lines expansion 1844",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_54327",
+      "train_59916",
+      "train_54403",
+      "train_54564",
+      "train_60100"
+    ]
+  },
+  {
+    "query_id": "q57",
+    "query_text": "Manifest Destiny Polk administration",
+    "temporal_type": "period",
+    "relevant_doc_ids": [
+      "train_35772",
+      "train_27203",
+      "train_30135",
+      "train_36776",
+      "train_36286"
+    ]
+  },
+  {
+    "query_id": "q58",
+    "query_text": "Wilmot Proviso slavery territories 1846",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_58305",
+      "train_53976",
+      "train_42661",
+      "train_42670",
+      "train_42677"
+    ]
+  },
+  {
+    "query_id": "q59",
+    "query_text": "railroad mania stock speculation 1847",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_53819",
+      "train_72329",
+      "train_69012",
+      "train_41489",
+      "train_57171"
+    ]
+  },
+  {
+    "query_id": "q60",
+    "query_text": "Cholera epidemic New York 1849",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_57451",
+      "train_47015",
+      "train_57450",
+      "train_54157",
+      "train_47019"
+    ]
+  },
+  {
+    "query_id": "q61",
+    "query_text": "Compromise of 1850 Fugitive Slave Act",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_42518",
+      "train_51486",
+      "train_55512",
+      "train_42517",
+      "train_73932"
+    ]
+  },
+  {
+    "query_id": "q62",
+    "query_text": "Kansas Nebraska Act popular sovereignty 1854",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_114397",
+      "train_110134",
+      "train_104848",
+      "train_104897",
+      "train_101168"
+    ]
+  },
+  {
+    "query_id": "q63",
+    "query_text": "Dred Scott decision Supreme Court 1857",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_83387"
+    ]
+  },
+  {
+    "query_id": "q64",
+    "query_text": "Lincoln Douglas debates Illinois 1858",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_86551",
+      "train_91468",
+      "train_91504",
+      "train_98430",
+      "train_91506"
+    ]
+  },
+  {
+    "query_id": "q65",
+    "query_text": "John Brown raid Harpers Ferry 1859",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_111288",
+      "train_81827",
+      "train_108967",
+      "train_89308",
+      "train_111324"
+    ]
+  },
+  {
+    "query_id": "q66",
+    "query_text": "Pony Express mail delivery 1860",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_120485",
+      "train_103459",
+      "train_98800",
+      "train_123989",
+      "train_124073"
+    ]
+  },
+  {
+    "query_id": "q67",
+    "query_text": "Know Nothing party nativism 1855",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_79841",
+      "train_102234",
+      "train_102235",
+      "train_89678",
+      "train_85064"
+    ]
+  },
+  {
+    "query_id": "q68",
+    "query_text": "transcontinental railroad surveys 1853",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_100044",
+      "train_118006",
+      "train_101060",
+      "train_112797",
+      "train_118018"
+    ]
+  },
+  {
+    "query_id": "q69",
+    "query_text": "crimean war European news 1854 1856",
+    "temporal_type": "range",
+    "relevant_doc_ids": [
+      "train_85893",
+      "train_107415",
+      "train_119016",
+      "train_110846",
+      "train_87599"
+    ]
+  },
+  {
+    "query_id": "q70",
+    "query_text": "cotton market prices Liverpool 1850",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_68506",
+      "train_41434",
+      "train_58555",
+      "train_51303",
+      "train_55575"
+    ]
+  },
+  {
+    "query_id": "q71",
+    "query_text": "Civil War Fort Sumter 1861",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_150136",
+      "train_169011",
+      "train_169014",
+      "train_150188",
+      "train_161222"
+    ]
+  },
+  {
+    "query_id": "q72",
+    "query_text": "Emancipation Proclamation 1863",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_133629",
+      "train_164493",
+      "train_164494",
+      "train_133631",
+      "train_139109"
+    ]
+  },
+  {
+    "query_id": "q73",
+    "query_text": "Gettysburg battle casualties 1863",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_146666",
+      "train_161209",
+      "train_160869",
+      "train_166285",
+      "train_170546"
+    ]
+  },
+  {
+    "query_id": "q74",
+    "query_text": "Sherman march to sea 1864",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_165523",
+      "train_163116",
+      "train_166098",
+      "train_165515",
+      "train_170621"
+    ]
+  },
+  {
+    "query_id": "q75",
+    "query_text": "Lincoln assassination 1865",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_171087",
+      "train_143314",
+      "train_152793",
+      "train_171094",
+      "train_131217"
+    ]
+  },
+  {
+    "query_id": "q76",
+    "query_text": "Reconstruction acts Congress 1867",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_156025",
+      "train_154494",
+      "train_150490",
+      "train_150488",
+      "train_154493"
+    ]
+  },
+  {
+    "query_id": "q77",
+    "query_text": "transcontinental railroad completed 1869",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_126761",
+      "train_126760",
+      "train_142752",
+      "train_126424",
+      "train_151063"
+    ]
+  },
+  {
+    "query_id": "q78",
+    "query_text": "Homestead Act western settlement 1862",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_170899",
+      "train_129269",
+      "train_147250",
+      "train_129763",
+      "train_170369"
+    ]
+  },
+  {
+    "query_id": "q79",
+    "query_text": "Morrill Land Grant colleges 1862",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_145317",
+      "train_142556",
+      "train_147462",
+      "train_132443",
+      "train_144225"
+    ]
+  },
+  {
+    "query_id": "q80",
+    "query_text": "freedmen bureau education 1866",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_135255",
+      "train_128520",
+      "train_141623",
+      "train_141619",
+      "train_135264"
+    ]
+  },
+  {
+    "query_id": "q81",
+    "query_text": "Grant administration corruption scandals 1872",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_221984",
+      "train_221982",
+      "train_205156",
+      "train_228114",
+      "train_221985"
+    ]
+  },
+  {
+    "query_id": "q82",
+    "query_text": "Panic of 1873 Long Depression",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_188893",
+      "train_231603",
+      "train_194717",
+      "train_217903",
+      "train_214601"
+    ]
+  },
+  {
+    "query_id": "q83",
+    "query_text": "Centennial Exhibition Philadelphia 1876",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_232381",
+      "train_231533",
+      "train_185833",
+      "train_210572",
+      "train_221792"
+    ]
+  },
+  {
+    "query_id": "q84",
+    "query_text": "Battle of Little Bighorn Custer 1876",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_209703",
+      "train_186801",
+      "train_214782",
+      "train_183720",
+      "train_225963"
+    ]
+  },
+  {
+    "query_id": "q85",
+    "query_text": "telephone invention Bell 1876",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_179877",
+      "train_191163",
+      "train_198724",
+      "train_191198",
+      "train_217205"
+    ]
+  },
+  {
+    "query_id": "q86",
+    "query_text": "electric light Edison 1879",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_197466",
+      "train_226079",
+      "train_226080",
+      "train_227871",
+      "train_196817"
+    ]
+  },
+  {
+    "query_id": "q87",
+    "query_text": "Chinese Exclusion Act 1882",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_259616",
+      "train_258607",
+      "train_293428",
+      "train_267561",
+      "train_279829"
+    ]
+  },
+  {
+    "query_id": "q88",
+    "query_text": "labor strikes railroad 1877",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_227409",
+      "train_197896",
+      "train_216005",
+      "train_227413",
+      "train_225011"
+    ]
+  },
+  {
+    "query_id": "q89",
+    "query_text": "women suffrage movement 1870s",
+    "temporal_type": "range",
+    "relevant_doc_ids": [
+      "train_164705",
+      "train_174218",
+      "train_328890",
+      "train_43032",
+      "train_59156"
+    ]
+  },
+  {
+    "query_id": "q90",
+    "query_text": "yellow fever epidemic Memphis 1878",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_207714",
+      "train_191633",
+      "train_184891",
+      "train_207721",
+      "train_184887"
+    ]
+  },
+  {
+    "query_id": "q91",
+    "query_text": "Brooklyn Bridge opening 1883",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_293994",
+      "train_285956",
+      "train_285954",
+      "train_270527",
+      "train_294172"
+    ]
+  },
+  {
+    "query_id": "q92",
+    "query_text": "Haymarket affair labor 1886",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_287966",
+      "train_268816",
+      "train_294590",
+      "train_239011",
+      "train_291959"
+    ]
+  },
+  {
+    "query_id": "q93",
+    "query_text": "Statue of Liberty dedication 1886",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_239028",
+      "train_256138",
+      "train_274707",
+      "train_274706",
+      "train_239686"
+    ]
+  },
+  {
+    "query_id": "q94",
+    "query_text": "Dawes Act Native American lands 1887",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_238596",
+      "train_281894",
+      "train_241973",
+      "train_274302",
+      "train_293669"
+    ]
+  },
+  {
+    "query_id": "q95",
+    "query_text": "Johnstown flood disaster 1889",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_256764",
+      "train_249555"
+    ]
+  },
+  {
+    "query_id": "q96",
+    "query_text": "interstate commerce act regulation 1887",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_250959",
+      "train_242344",
+      "train_295926",
+      "train_238596",
+      "train_241973"
+    ]
+  },
+  {
+    "query_id": "q97",
+    "query_text": "typewriter commercial production 1884",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_239098",
+      "train_277481",
+      "train_285302",
+      "train_277462",
+      "train_283167"
+    ]
+  },
+  {
+    "query_id": "q98",
+    "query_text": "bicycle craze transportation 1880s",
+    "temporal_type": "range",
+    "relevant_doc_ids": [
+      "train_306179",
+      "train_433",
+      "train_432",
+      "train_431",
+      "train_429"
+    ]
+  },
+  {
+    "query_id": "q99",
+    "query_text": "time zones standardization 1883",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_286003",
+      "train_294172",
+      "train_276015",
+      "train_240417",
+      "train_293987"
+    ]
+  },
+  {
+    "query_id": "q100",
+    "query_text": "weather bureau forecasts 1880",
+    "temporal_type": "explicit_year",
+    "relevant_doc_ids": [
+      "train_221036",
+      "train_222136",
+      "train_234546",
+      "train_235822",
+      "train_208872"
+    ]
+  },
+  {
+    "query_id": "q101",
+    "query_text": "agricultural fair prize livestock",
+    "temporal_type": "none",
+    "relevant_doc_ids": [
+      "train_100747",
+      "train_138635",
+      "train_224507",
+      "train_236788",
+      "train_7586"
+    ]
+  },
+  {
+    "query_id": "q102",
+    "query_text": "temperance pledge total abstinence",
+    "temporal_type": "none",
+    "relevant_doc_ids": [
+      "train_38188",
+      "train_34062",
+      "train_195512",
+      "train_299751",
+      "train_100907"
+    ]
+  },
+  {
+    "query_id": "q103",
+    "query_text": "marriage license ceremony announcement",
+    "temporal_type": "none",
+    "relevant_doc_ids": [
+      "train_106421",
+      "train_266706",
+      "train_244267",
+      "train_7292",
+      "train_7291"
+    ]
+  },
+  {
+    "query_id": "q104",
+    "query_text": "church revival camp meeting",
+    "temporal_type": "none",
+    "relevant_doc_ids": [
+      "train_38354",
+      "train_38355",
+      "train_38358",
+      "train_24608",
+      "train_24181"
+    ]
+  },
+  {
+    "query_id": "q105",
+    "query_text": "patent medicine cure all remedy",
+    "temporal_type": "none",
+    "relevant_doc_ids": [
+      "train_2987",
+      "train_19703",
+      "train_19704",
+      "train_20841",
+      "train_89775"
+    ]
+  },
+  {
+    "query_id": "q106",
+    "query_text": "fire engine company volunteer",
+    "temporal_type": "none",
+    "relevant_doc_ids": [
+      "train_39083",
+      "train_40099",
+      "train_50286",
+      "train_80461",
+      "train_80417"
+    ]
+  },
+  {
+    "query_id": "q107",
+    "query_text": "school examination commencement exercises",
+    "temporal_type": "none",
+    "relevant_doc_ids": [
+      "train_72011",
+      "train_160811",
+      "train_143794",
+      "train_207626",
+      "train_207623"
+    ]
+  },
+  {
+    "query_id": "q108",
+    "query_text": "theater performance benefit concert",
+    "temporal_type": "none",
+    "relevant_doc_ids": [
+      "train_248727",
+      "train_331849",
+      "train_331850",
+      "train_15359",
+      "train_11272"
+    ]
+  },
+  {
+    "query_id": "q109",
+    "query_text": "merchant tailor clothing advertisement",
+    "temporal_type": "none",
+    "relevant_doc_ids": [
+      "train_9681",
+      "train_9684",
+      "train_17646",
+      "train_26510",
+      "train_18351"
+    ]
+  },
+  {
+    "query_id": "q110",
+    "query_text": "lost found stray animals reward",
+    "temporal_type": "none",
+    "relevant_doc_ids": [
+      "train_20227",
+      "train_62386",
+      "train_45274",
+      "train_92072",
+      "train_211129"
+    ]
+  }
+]
