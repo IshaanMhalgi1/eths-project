@@ -979,9 +979,3 @@ reproduce.
 ## Progress note 2026-11-06 (ranker re-run): Expanded-1900 corpus (108 queries): TemporalOnly MRR=0.540 R@10=0.362 matches Hybrid+Temporal and BM25+Temporal (both 0.540/0.362). Central finding replicates on new corpus. Metrics saved to evaluation/ablation_expanded_1900_metrics.json.
 
 ## Progress note 2026-11-06 (overlap): TemporalOnly produces identical top-10 to Hybrid+Temporal (and BM25+Temporal) on 88 of 108 evaluated queries (81.5%). Matches original finding's evidentiary bar.
-
-## Progress note 2026-11-07: No-date control pools built from eths_chunks_1900 -> data/annotation_pools_v3_nodate_control.json. Pool sizes: nd1 24, nd2 25, nd3 27, nd4 30, nd5 30 candidates. All 5 queries parse to temporal_type none. Config restored. Existing v3 pools untouched.
-
-## Progress note 2026-11-08: No-date control agreement analysis complete (evaluation/nodate_control_agreement.json). Pooled kappa 0.1101, weighted 0.1273, agreement 43.4%. Per-query marginals show nd4 has systematic 0/1 label swap between annotators (a1: 0=3,1=17; a2: 0=17,1=3). Methodology matches v3 (Cohen's kappa, 3x3, labels 0/1/2). Disagreement examples extracted for qualitative review.
-
-## Progress note 2026-11-08: nd4 check: the 0<->1 pattern is NOT a clean labeling-convention swap. a1=0 -> a2 mostly 0 (2/3); a1=1 -> a2 mostly 0 (10/17); a1=2 -> a2 splits (5 twos, 5 zeros). Directional bias (annotator 2 stricter), not a systematic convention mismatch. Genuine disagreement.

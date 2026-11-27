@@ -35,7 +35,7 @@ npm-debug.log*
 opensearch_data/
 data/chunks.jsonl
 data/chunks_expanded.jsonl
-
+data/chunks_expanded_1900.jsonl
 data/annotation_pools_with_scores.json
 data/annotation_pools_v3_with_scores.json
 eths-task-spec-ui-enhancements.md
