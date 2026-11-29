@@ -1,0 +1,220 @@
+{
+  "corpus": "eths_chunks_1900",
+  "method": "identical top-10 ranked document list across TemporalOnly, Hybrid+Temporal, BM25+Temporal",
+  "n_queries_evaluated": 108,
+  "n_identical_top10": 88,
+  "percent_identical_top10": 81.5,
+  "matched_query_ids": [
+    "q1",
+    "q2",
+    "q3",
+    "q4",
+    "q5",
+    "q6",
+    "q7",
+    "q8",
+    "q9",
+    "q10",
+    "q11",
+    "q12",
+    "q13",
+    "q14",
+    "q15",
+    "q18",
+    "q19",
+    "q20",
+    "q21",
+    "q24",
+    "q25",
+    "q26",
+    "q29",
+    "q32",
+    "q34",
+    "q35",
+    "q37",
+    "q39",
+    "q41",
+    "q42",
+    "q43",
+    "q44",
+    "q45",
+    "q46",
+    "q47",
+    "q48",
+    "q50",
+    "q51",
+    "q52",
+    "q54",
+    "q57",
+    "q59",
+    "q61",
+    "q62",
+    "q63",
+    "q64",
+    "q65",
+    "q66",
+    "q67",
+    "q69",
+    "q71",
+    "q72",
+    "q73",
+    "q74",
+    "q75",
+    "q76",
+    "q77",
+    "q78",
+    "q80",
+    "q81",
+    "q82",
+    "q83",
+    "q84",
+    "q86",
+    "q87",
+    "q88",
+    "q89",
+    "q90",
+    "q91",
+    "q92",
+    "q93",
+    "q94",
+    "q95",
+    "q96",
+    "q97",
+    "q98",
+    "q99",
+    "q100",
+    "q101",
+    "q102",
+    "q103",
+    "q104",
+    "q105",
+    "q106",
+    "q107",
+    "q108",
+    "q109",
+    "q110"
+  ],
+  "unmatched_query_ids": [
+    {
+      "query_id": "q16",
+      "query_text": "poetry verse published before 1810",
+      "temporal_only_matches_hybrid_temporal": false,
+      "temporal_only_matches_bm25_temporal": false
+    },
+    {
+      "query_id": "q17",
+      "query_text": "European war news Jeffersonian Era",
+      "temporal_only_matches_hybrid_temporal": false,
+      "temporal_only_matches_bm25_temporal": false
+    },
+    {
+      "query_id": "q22",
+      "query_text": "British blockade American ports 1813",
+      "temporal_only_matches_hybrid_temporal": false,
+      "temporal_only_matches_bm25_temporal": false
+    },
+    {
+      "query_id": "q23",
+      "query_text": "Treaty of Ghent peace negotiations 1814",
+      "temporal_only_matches_hybrid_temporal": false,
+      "temporal_only_matches_bm25_temporal": false
+    },
+    {
+      "query_id": "q27",
+      "query_text": "steamboat navigation Mississippi River 1817",
+      "temporal_only_matches_hybrid_temporal": false,
+      "temporal_only_matches_bm25_temporal": false
+    },
+    {
+      "query_id": "q30",
+      "query_text": "coroner inquest sudden death 1815",
+      "temporal_only_matches_hybrid_temporal": false,
+      "temporal_only_matches_bm25_temporal": false
+    },
+    {
+      "query_id": "q31",
+      "query_text": "Monroe Doctrine foreign policy 1823",
+      "temporal_only_matches_hybrid_temporal": false,
+      "temporal_only_matches_bm25_temporal": false
+    },
+    {
+      "query_id": "q33",
+      "query_text": "Erie Canal completion 1825",
+      "temporal_only_matches_hybrid_temporal": false,
+      "temporal_only_matches_bm25_temporal": false
+    },
+    {
+      "query_id": "q38",
+      "query_text": "Sunday mail controversy sabbath 1829",
+      "temporal_only_matches_hybrid_temporal": false,
+      "temporal_only_matches_bm25_temporal": false
+    },
+    {
+      "query_id": "q40",
+      "query_text": "Masonic anti-Masonic party 1826",
+      "temporal_only_matches_hybrid_temporal": false,
+      "temporal_only_matches_bm25_temporal": false
+    },
+    {
+      "query_id": "q49",
+      "query_text": "Whig party formation opposition 1834",
+      "temporal_only_matches_hybrid_temporal": false,
+      "temporal_only_matches_bm25_temporal": false
+    },
+    {
+      "query_id": "q53",
+      "query_text": "gold rush California forty niners 1849",
+      "temporal_only_matches_hybrid_temporal": false,
+      "temporal_only_matches_bm25_temporal": false
+    },
+    {
+      "query_id": "q55",
+      "query_text": "Seneca Falls women rights convention 1848",
+      "temporal_only_matches_hybrid_temporal": false,
+      "temporal_only_matches_bm25_temporal": false
+    },
+    {
+      "query_id": "q56",
+      "query_text": "telegraph lines expansion 1844",
+      "temporal_only_matches_hybrid_temporal": false,
+      "temporal_only_matches_bm25_temporal": false
+    },
+    {
+      "query_id": "q58",
+      "query_text": "Wilmot Proviso slavery territories 1846",
+      "temporal_only_matches_hybrid_temporal": false,
+      "temporal_only_matches_bm25_temporal": false
+    },
+    {
+      "query_id": "q60",
+      "query_text": "Cholera epidemic New York 1849",
+      "temporal_only_matches_hybrid_temporal": false,
+      "temporal_only_matches_bm25_temporal": false
+    },
+    {
+      "query_id": "q68",
+      "query_text": "transcontinental railroad surveys 1853",
+      "temporal_only_matches_hybrid_temporal": false,
+      "temporal_only_matches_bm25_temporal": false
+    },
+    {
+      "query_id": "q70",
+      "query_text": "cotton market prices Liverpool 1850",
+      "temporal_only_matches_hybrid_temporal": false,
+      "temporal_only_matches_bm25_temporal": false
+    },
+    {
+      "query_id": "q79",
+      "query_text": "Morrill Land Grant colleges 1862",
+      "temporal_only_matches_hybrid_temporal": false,
+      "temporal_only_matches_bm25_temporal": false
+    },
+    {
+      "query_id": "q85",
+      "query_text": "telephone invention Bell 1876",
+      "temporal_only_matches_hybrid_temporal": false,
+      "temporal_only_matches_bm25_temporal": false
+    }
+  ],
+  "aggregate_mrr_temporal_only": 0.540160199882422
+}
