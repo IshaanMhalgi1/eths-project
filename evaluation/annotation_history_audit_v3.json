@@ -1,0 +1,363 @@
+{
+  "version": "v3",
+  "n_queries": 22,
+  "n_judgments": 490,
+  "seed": 20261014,
+  "n_bootstrap": 20000,
+  "confusion_matrix": {
+    "matrix": [
+      [
+        110,
+        22,
+        36
+      ],
+      [
+        38,
+        36,
+        38
+      ],
+      [
+        62,
+        40,
+        108
+      ]
+    ],
+    "rows_annotator1": "A1 labels 0,1,2",
+    "cols_annotator2": "A2 labels 0,1,2",
+    "row_sums": [
+      172,
+      121,
+      214
+    ],
+    "col_sums": [
+      221,
+      103,
+      183
+    ],
+    "row_marginals": [
+      168,
+      112,
+      210
+    ],
+    "col_marginals": [
+      210,
+      98,
+      182
+    ]
+  },
+  "unweighted_kappa": {
+    "point_estimate": 0.25692695214105793,
+    "method": "without q21 (calibration query excluded)"
+  },
+  "weighted_kappa_linear": {
+    "point_estimate": 0.2893617021276596,
+    "ci95_clustered": [
+      0.15093708361840108,
+      0.3977443570661392
+    ],
+    "n_bootstrap": 20000,
+    "seed": 20261014,
+    "per_query": {
+      "q1": {
+        "n": 18,
+        "weighted_kappa": -0.026315789473684327,
+        "unweighted_kappa": 0.05882352941176473
+      },
+      "q11": {
+        "n": 21,
+        "weighted_kappa": -0.04597701149425253,
+        "unweighted_kappa": -0.03278688524590171
+      },
+      "q13": {
+        "n": 24,
+        "weighted_kappa": 0.1372549019607841,
+        "unweighted_kappa": 0.09859154929577446
+      },
+      "q15": {
+        "n": 26,
+        "weighted_kappa": -0.04522613065326677,
+        "unweighted_kappa": -0.04838709677419349
+      },
+      "q17": {
+        "n": 27,
+        "weighted_kappa": 0.02941176470588222,
+        "unweighted_kappa": 0.10989010989010987
+      },
+      "q21": {
+        "n": 17,
+        "weighted_kappa": 0.02459016393442634,
+        "unweighted_kappa": 0.1326530612244898
+      },
+      "q22": {
+        "n": 17,
+        "weighted_kappa": -0.17610062893081702,
+        "unweighted_kappa": -0.1860465116279068
+      },
+      "q25": {
+        "n": 15,
+        "weighted_kappa": 0.18918918918918926,
+        "unweighted_kappa": 0.27710843373493976
+      },
+      "q34": {
+        "n": 23,
+        "weighted_kappa": -0.19377162629757763,
+        "unweighted_kappa": -0.17346938775510184
+      },
+      "q35": {
+        "n": 22,
+        "weighted_kappa": 0.0,
+        "unweighted_kappa": 0.040268456375838965
+      },
+      "q36": {
+        "n": 23,
+        "weighted_kappa": 0.09210526315789481,
+        "unweighted_kappa": 0.09210526315789481
+      },
+      "q43": {
+        "n": 29,
+        "weighted_kappa": 0.16863406408094417,
+        "unweighted_kappa": 0.16184971098265902
+      },
+      "q5": {
+        "n": 16,
+        "weighted_kappa": 0.2,
+        "unweighted_kappa": 0.21951219512195122
+      },
+      "q56": {
+        "n": 24,
+        "weighted_kappa": -0.14084507042253516,
+        "unweighted_kappa": -0.12941176470588237
+      },
+      "q57": {
+        "n": 28,
+        "weighted_kappa": -0.22093023255813937,
+        "unweighted_kappa": -0.13953488372093023
+      },
+      "q6": {
+        "n": 21,
+        "weighted_kappa": 0.14634146341463428,
+        "unweighted_kappa": 0.14634146341463392
+      },
+      "q63": {
+        "n": 20,
+        "weighted_kappa": -0.23655913978494605,
+        "unweighted_kappa": -0.20370370370370366
+      },
+      "q67": {
+        "n": 19,
+        "weighted_kappa": -0.07954545454545459,
+        "unweighted_kappa": -0.07954545454545459
+      },
+      "q73": {
+        "n": 26,
+        "weighted_kappa": 0.17894736842105236,
+        "unweighted_kappa": 0.277777777777778
+      },
+      "q75": {
+        "n": 24,
+        "weighted_kappa": 0.11409395973154461,
+        "unweighted_kappa": 0.05418719211822686
+      },
+      "q76": {
+        "n": 26,
+        "weighted_kappa": 0.04472843450479232,
+        "unweighted_kappa": -0.037558685446009404
+      },
+      "q79": {
+        "n": 23,
+        "weighted_kappa": -0.09523809523809547,
+        "unweighted_kappa": -0.09523809523809519
+      },
+      "q9": {
+        "n": 18,
+        "weighted_kappa": 0.05555555555555569,
+        "unweighted_kappa": -0.0632911392405063
+      }
+    }
+  },
+  "q21_exclusion_note": {
+    "excluded_query": "q21",
+    "reason": "q21 was designated calibration-only in DOUBLE_ANNOTATION_PREP.md Step 0 but was included in the annotation pool (build_annotation_pools_v3.py line 32). Excluded from all analysis per protocol.",
+    "n_judgments_excluded": 17
+  },
+  "with_q21_metrics": {
+    "n_judgments": 507,
+    "cohen_kappa": 0.2549996416027524,
+    "weighted_kappa_linear": 0.28331072133624713,
+    "pabak": 0.272189349112426,
+    "stuart_maxwell_chi2": 14.38692427987691,
+    "stuart_maxwell_df": 2,
+    "stuart_maxwell_p": 0.0007514828726330469,
+    "confusion_matrix": [
+      [
+        113,
+        23,
+        36
+      ],
+      [
+        42,
+        40,
+        39
+      ],
+      [
+        66,
+        40,
+        108
+      ]
+    ]
+  },
+  "without_q21_metrics": {
+    "n_judgment": 490,
+    "cohen_kappa": 0.25692695214105793,
+    "weighted_kappa_linear": 0.2893617021276596,
+    "pabak": 0.27755102040816326,
+    "stuart_maxwell_chi2": 11.197539002417052,
+    "stuart_maxwell_df": 2,
+    "stuart_maxwell_p": 0.00370241673398386,
+    "confusion_matrix": [
+      [
+        110,
+        22,
+        36
+      ],
+      [
+        38,
+        36,
+        38
+      ],
+      [
+        62,
+        40,
+        108
+      ]
+    ],
+    "confusion_matrix_row_marginals": [
+      168,
+      112,
+      210
+    ],
+    "confusion_matrix_col_marginals": [
+      210,
+      98,
+      182
+    ],
+    "per_query_stats": {
+      "q1": {
+        "n": 18,
+        "weighted_kappa": -0.026315789473684327,
+        "unweighted_kappa": 0.05882352941176473
+      },
+      "q11": {
+        "n": 21,
+        "weighted_kappa": -0.04597701149425253,
+        "unweighted_kappa": -0.03278688524590171
+      },
+      "q13": {
+        "n": 24,
+        "weighted_kappa": 0.1372549019607841,
+        "unweighted_kappa": 0.09859154929577446
+      },
+      "q15": {
+        "n": 26,
+        "weighted_kappa": -0.04522613065326677,
+        "unweighted_kappa": -0.04838709677419349
+      },
+      "q17": {
+        "n": 27,
+        "weighted_kappa": 0.02941176470588222,
+        "unweighted_kappa": 0.10989010989010987
+      },
+      "q22": {
+        "n": 17,
+        "weighted_kappa": -0.17610062893081702,
+        "unweighted_kappa": -0.1860465116279068
+      },
+      "q25": {
+        "n": 15,
+        "weighted_kappa": 0.18918918918918926,
+        "unweighted_kappa": 0.27710843373493976
+      },
+      "q34": {
+        "n": 23,
+        "weighted_kappa": -0.19377162629757763,
+        "unweighted_kappa": -0.17346938775510184
+      },
+      "q35": {
+        "n": 22,
+        "weighted_kappa": 0.0,
+        "unweighted_kappa": 0.040268456375838965
+      },
+      "q36": {
+        "n": 23,
+        "weighted_kappa": 0.09210526315789481,
+        "unweighted_kappa": 0.09210526315789481
+      },
+      "q43": {
+        "n": 29,
+        "weighted_kappa": 0.16863406408094417,
+        "unweighted_kappa": 0.16184971098265902
+      },
+      "q5": {
+        "n": 16,
+        "weighted_kappa": 0.2,
+        "unweighted_kappa": 0.21951219512195122
+      },
+      "q56": {
+        "n": 24,
+        "weighted_kappa": -0.14084507042253516,
+        "unweighted_kappa": -0.12941176470588237
+      },
+      "q57": {
+        "n": 28,
+        "weighted_kappa": -0.22093023255813937,
+        "unweighted_kappa": -0.13953488372093023
+      },
+      "q6": {
+        "n": 21,
+        "weighted_kappa": 0.14634146341463428,
+        "unweighted_kappa": 0.14634146341463392
+      },
+      "q63": {
+        "n": 20,
+        "weighted_kappa": -0.23655913978494605,
+        "unweighted_kappa": -0.20370370370370366
+      },
+      "q67": {
+        "n": 19,
+        "weighted_kappa": -0.07954545454545459,
+        "unweighted_kappa": -0.07954545454545459
+      },
+      "q73": {
+        "n": 26,
+        "weighted_kappa": 0.17894736842105236,
+        "unweighted_kappa": 0.277777777777778
+      },
+      "q75": {
+        "n": 24,
+        "weighted_kappa": 0.11409395973154461,
+        "unweighted_kappa": 0.05418719211822686
+      },
+      "q76": {
+        "n": 26,
+        "weighted_kappa": 0.04472843450479232,
+        "unweighted_kappa": -0.037558685446009404
+      },
+      "q79": {
+        "n": 23,
+        "weighted_kappa": -0.09523809523809547,
+        "unweighted_kappa": -0.09523809523809519
+      },
+      "q9": {
+        "n": 18,
+        "weighted_kappa": 0.05555555555555569,
+        "unweighted_kappa": -0.0632911392405063
+      }
+    }
+  },
+  "stuart_maxwell_test": {
+    "point_estimate": 11.197539002417052,
+    "df": 2,
+    "p_value": 0.00370241673398386
+  },
+  "pabak": 0.27755102040816326
+}

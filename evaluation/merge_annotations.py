@@ -27,17 +27,17 @@ from collections import defaultdict
 BASE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(BASE, '..', 'data')
 
-POOL_PATH = os.path.join(DATA, 'annotation', 'annotation_pools.json')
+POOL_PATH = os.path.join(DATA, 'annotation_pools_v3.json')
 
 
 def load(path):
-    with open(path) as f:
+    with open(path, encoding='utf-8') as f:
         return json.load(f)
 
 
 def pool_fingerprint(path):
     """Identify which annotation generation a file belongs to."""
-    with open(path) as f:
+    with open(path, encoding='utf-8') as f:
         d = json.load(f)
     return {q['query_id'] for q in d['queries']}, sum(
         len(q['candidates']) for q in d['queries'])
@@ -261,13 +261,13 @@ def main():
     }
 
     out_path = os.path.join(DATA, f'qrels_human_annotated_{suffix}.json')
-    with open(out_path, 'w') as f:
+    with open(out_path, 'w', encoding='utf-8') as f:
         json.dump(output, f, indent=2)
     print(f"\nSaved final qrels to {out_path}")
 
     # Audit file with per-judgment detail
     audit_path = os.path.join(DATA, f'qrels_human_annotated_{suffix}_audit.json')
-    with open(audit_path, 'w') as f:
+    with open(audit_path, 'w', encoding='utf-8') as f:
         json.dump({
             '_note': 'Per-judgment annotator labels preserved for agreement auditing.',
             'resolution_method': output['resolution_method'],

@@ -824,5 +824,6 @@
         "n_hits": 4
       }
     ]
-  }
+  },
+  "_WARNING": "INVALID \u2014 derived from v1 buggy pool (BM25-only top-20). Do not use for Dense/Hybrid/Temporal comparisons. See HUMAN_QRELS_VALIDATION.md \u00a74/\u00a75 invalidation notice."
 }

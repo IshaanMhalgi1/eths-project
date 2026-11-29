@@ -1,0 +1,145 @@
+{
+  "corpus": "eths_chunks_1900",
+  "n_queries": 108,
+  "n_boot": 50000,
+  "seed": 20260928,
+  "bonferroni_alpha": 0.0033333333333333335,
+  "contrasts": [
+    {
+      "a": "BM25",
+      "b": "Dense",
+      "delta_a_minus_b": 0.16296296296296295,
+      "ci95_lo": 0.11296296296296296,
+      "ci95_hi": 0.21574074074074076,
+      "p_query": 3.999920001599968e-05,
+      "survives_bonferroni": true
+    },
+    {
+      "a": "BM25",
+      "b": "Hybrid+Temporal",
+      "delta_a_minus_b": -0.10787037037037038,
+      "ci95_lo": 0.075,
+      "ci95_hi": 0.1425925925925926,
+      "p_query": 3.999920001599968e-05,
+      "survives_bonferroni": true
+    },
+    {
+      "a": "BM25",
+      "b": "Final",
+      "delta_a_minus_b": -0.07083333333333333,
+      "ci95_lo": 0.0449074074074074,
+      "ci95_hi": 0.09907407407407408,
+      "p_query": 3.999920001599968e-05,
+      "survives_bonferroni": true
+    },
+    {
+      "a": "BM25",
+      "b": "Dense+Temporal",
+      "delta_a_minus_b": 0.1425925925925926,
+      "ci95_lo": 0.09444444444444444,
+      "ci95_hi": 0.19351851851851853,
+      "p_query": 3.999920001599968e-05,
+      "survives_bonferroni": true
+    },
+    {
+      "a": "BM25",
+      "b": "TemporalOnly",
+      "delta_a_minus_b": -0.10787037037037038,
+      "ci95_lo": 0.075,
+      "ci95_hi": 0.1425925925925926,
+      "p_query": 3.999920001599968e-05,
+      "survives_bonferroni": true
+    },
+    {
+      "a": "Dense",
+      "b": "Hybrid+Temporal",
+      "delta_a_minus_b": -0.2708333333333333,
+      "ci95_lo": 0.21574074074074076,
+      "ci95_hi": 0.32778935185185265,
+      "p_query": 3.999920001599968e-05,
+      "survives_bonferroni": true
+    },
+    {
+      "a": "Dense",
+      "b": "Final",
+      "delta_a_minus_b": -0.2337962962962963,
+      "ci95_lo": 0.18055555555555558,
+      "ci95_hi": 0.28981481481481486,
+      "p_query": 3.999920001599968e-05,
+      "survives_bonferroni": true
+    },
+    {
+      "a": "Dense",
+      "b": "Dense+Temporal",
+      "delta_a_minus_b": -0.020370370370370372,
+      "ci95_lo": 0.0037037037037037043,
+      "ci95_hi": 0.044444444444444446,
+      "p_query": 0.004319913601727965,
+      "survives_bonferroni": false
+    },
+    {
+      "a": "Dense",
+      "b": "TemporalOnly",
+      "delta_a_minus_b": -0.2708333333333333,
+      "ci95_lo": 0.21574074074074076,
+      "ci95_hi": 0.32778935185185265,
+      "p_query": 3.999920001599968e-05,
+      "survives_bonferroni": true
+    },
+    {
+      "a": "Hybrid+Temporal",
+      "b": "Final",
+      "delta_a_minus_b": 0.037037037037037035,
+      "ci95_lo": 0.020370370370370372,
+      "ci95_hi": 0.05555555555555555,
+      "p_query": 3.999920001599968e-05,
+      "survives_bonferroni": true
+    },
+    {
+      "a": "Hybrid+Temporal",
+      "b": "Dense+Temporal",
+      "delta_a_minus_b": 0.25046296296296294,
+      "ci95_lo": 0.19768518518518519,
+      "ci95_hi": 0.3060185185185186,
+      "p_query": 3.999920001599968e-05,
+      "survives_bonferroni": true
+    },
+    {
+      "a": "Hybrid+Temporal",
+      "b": "TemporalOnly",
+      "delta_a_minus_b": 0.0,
+      "ci95_lo": 0.0,
+      "ci95_hi": 0.0,
+      "p_query": 1.0,
+      "survives_bonferroni": false
+    },
+    {
+      "a": "Final",
+      "b": "Dense+Temporal",
+      "delta_a_minus_b": 0.21342592592592594,
+      "ci95_lo": 0.16203703703703703,
+      "ci95_hi": 0.26805555555555555,
+      "p_query": 3.999920001599968e-05,
+      "survives_bonferroni": true
+    },
+    {
+      "a": "Final",
+      "b": "TemporalOnly",
+      "delta_a_minus_b": -0.037037037037037035,
+      "ci95_lo": 0.020370370370370372,
+      "ci95_hi": 0.05555555555555555,
+      "p_query": 3.999920001599968e-05,
+      "survives_bonferroni": true
+    },
+    {
+      "a": "Dense+Temporal",
+      "b": "TemporalOnly",
+      "delta_a_minus_b": -0.25046296296296294,
+      "ci95_lo": 0.19768518518518519,
+      "ci95_hi": 0.3060185185185186,
+      "p_query": 3.999920001599968e-05,
+      "survives_bonferroni": true
+    }
+  ],
+  "n_survive": 13
+}

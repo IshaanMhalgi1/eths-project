@@ -246,7 +246,7 @@ CORPUS_CONFIG = {
         'dense_temporal': {'alpha_dense': 0.7, 'beta_temporal': 0.3},
     },
     'expanded': {
-        'name': '1800-1900',
+        'name': '1800-1869',
         'index_name': DEFAULT_INDEX,
         'qrels_path': os.path.join(os.path.dirname(__file__), '..', 'data', 'qrels_expanded.json'),
         'hybrid': {'alpha': 1.0},
@@ -255,8 +255,44 @@ CORPUS_CONFIG = {
         'final': {'w_hybrid': 0.7, 'w_temp': 0.2, 'w_meta': 0.1, 'alpha_rrf': 1.0},
         'bm25_temporal': {'alpha_bm25': 0.7, 'beta_temporal': 0.5},
         'dense_temporal': {'alpha_dense': 0.7, 'beta_temporal': 0.5},
+    },
+    'expanded_1900': {
+        'name': '1800-1899',
+        'index_name': 'eths_chunks_1900',
+        'qrels_path': os.path.join(os.path.dirname(__file__), '..', 'data', 'qrels_expanded_1900.json'),
+        'hybrid': {'alpha': 1.0},
+        'hybrid_temporal': {'alpha_hybrid': 0.7, 'beta_temporal': 0.5, 'alpha_rrf': 1.0},
+        'hybrid_metadata': {'alpha_hybrid': 0.7, 'gamma_metadata': 0.1, 'alpha_rrf': 1.0},
+        'final': {'w_hybrid': 0.7, 'w_temp': 0.2, 'w_meta': 0.1, 'alpha_rrf': 1.0},
+        'bm25_temporal': {'alpha_bm25': 0.7, 'beta_temporal': 0.5},
+        'dense_temporal': {'alpha_dense': 0.7, 'beta_temporal': 0.5},
+    },
+    'expanded_1900': {
+        'name': '1800-1899',
+        'index_name': 'eths_chunks_1900',
+        'qrels_path': os.path.join(os.path.dirname(__file__), '..', 'data', 'qrels_expanded_1900.json'),
+        'hybrid': {'alpha': 1.0},
+        'hybrid_temporal': {'alpha_hybrid': 0.7, 'beta_temporal': 0.5, 'alpha_rrf': 1.0},
+        'hybrid_metadata': {'alpha_hybrid': 0.7, 'gamma_metadata': 0.1, 'alpha_rrf': 1.0},
+        'final': {'w_hybrid': 0.7, 'w_temp': 0.2, 'w_meta': 0.1, 'alpha_rrf': 1.0},
+        'bm25_temporal': {'alpha_bm25': 0.7, 'beta_temporal': 0.5},
+        'dense_temporal': {'alpha_dense': 0.7, 'beta_temporal': 0.5},
     }
 }
+
+
+RANKERS = [
+    'BM25',
+    'Dense',
+    'Hybrid',
+    'Hybrid+Temporal',
+    'Hybrid+Metadata',
+    'Final',
+    'BM25+Temporal',
+    'Dense+Temporal',
+    'TemporalOnly',
+    'MetadataOnly',
+]
 
 
 def get_ranker(name, corpus='expanded'):

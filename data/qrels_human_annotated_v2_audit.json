@@ -1,0 +1,6296 @@
+{
+  "_note": "Per-judgment annotator labels preserved for agreement auditing.",
+  "resolution_method": "MEAN of two annotators, binarized at >=1.0",
+  "percent_agreement": 51.5,
+  "cohen_kappa": 0.257,
+  "per_query_stats": {
+    "q1": {
+      "n": 18,
+      "agree": 10,
+      "pct": 55.55555555555556,
+      "kappa": 0.05882352941176473
+    },
+    "q5": {
+      "n": 16,
+      "agree": 8,
+      "pct": 50.0,
+      "kappa": 0.21951219512195122
+    },
+    "q6": {
+      "n": 21,
+      "agree": 16,
+      "pct": 76.19047619047619,
+      "kappa": 0.14634146341463392
+    },
+    "q9": {
+      "n": 18,
+      "agree": 4,
+      "pct": 22.22222222222222,
+      "kappa": -0.0632911392405063
+    },
+    "q11": {
+      "n": 21,
+      "agree": 9,
+      "pct": 42.857142857142854,
+      "kappa": -0.03278688524590171
+    },
+    "q13": {
+      "n": 24,
+      "agree": 16,
+      "pct": 66.66666666666667,
+      "kappa": 0.09859154929577446
+    },
+    "q15": {
+      "n": 26,
+      "agree": 16,
+      "pct": 61.53846153846154,
+      "kappa": -0.04838709677419349
+    },
+    "q17": {
+      "n": 27,
+      "agree": 12,
+      "pct": 44.44444444444444,
+      "kappa": 0.10989010989010987
+    },
+    "q21": {
+      "n": 17,
+      "agree": 7,
+      "pct": 41.1764705882353,
+      "kappa": 0.1326530612244898
+    },
+    "q22": {
+      "n": 17,
+      "agree": 8,
+      "pct": 47.05882352941177,
+      "kappa": -0.1860465116279068
+    },
+    "q25": {
+      "n": 15,
+      "agree": 7,
+      "pct": 46.666666666666664,
+      "kappa": 0.27710843373493976
+    },
+    "q57": {
+      "n": 28,
+      "agree": 7,
+      "pct": 25.0,
+      "kappa": -0.13953488372093023
+    },
+    "q34": {
+      "n": 23,
+      "agree": 13,
+      "pct": 56.52173913043478,
+      "kappa": -0.17346938775510184
+    },
+    "q35": {
+      "n": 22,
+      "agree": 9,
+      "pct": 40.90909090909091,
+      "kappa": 0.040268456375838965
+    },
+    "q36": {
+      "n": 23,
+      "agree": 17,
+      "pct": 73.91304347826087,
+      "kappa": 0.09210526315789481
+    },
+    "q43": {
+      "n": 29,
+      "agree": 14,
+      "pct": 48.275862068965516,
+      "kappa": 0.16184971098265902
+    },
+    "q56": {
+      "n": 24,
+      "agree": 8,
+      "pct": 33.333333333333336,
+      "kappa": -0.12941176470588237
+    },
+    "q63": {
+      "n": 20,
+      "agree": 7,
+      "pct": 35.0,
+      "kappa": -0.20370370370370366
+    },
+    "q67": {
+      "n": 19,
+      "agree": 9,
+      "pct": 47.36842105263158,
+      "kappa": -0.07954545454545459
+    },
+    "q73": {
+      "n": 26,
+      "agree": 22,
+      "pct": 84.61538461538461,
+      "kappa": 0.2777777777777777
+    },
+    "q75": {
+      "n": 24,
+      "agree": 16,
+      "pct": 66.66666666666667,
+      "kappa": 0.05418719211822656
+    },
+    "q76": {
+      "n": 26,
+      "agree": 9,
+      "pct": 34.61538461538461,
+      "kappa": -0.037558685446009404
+    },
+    "q79": {
+      "n": 23,
+      "agree": 17,
+      "pct": 73.91304347826087,
+      "kappa": -0.09523809523809519
+    }
+  },
+  "disagreements": [
+    {
+      "query_id": "q1",
+      "query_text": "strayed horse reward advertisement",
+      "doc_id": "train_114894",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "An agricultural show and animal competition notice, not a strayed-horse reward advertisement.",
+      "notes2": "Contains a specific advertisement offering a \"$10 Reward\" for a strayed light sorrel horse."
+    },
+    {
+      "query_id": "q1",
+      "query_text": "strayed horse reward advertisement",
+      "doc_id": "train_120078",
+      "a1": 0,
+      "a2": 1,
+      "notes1": "A livery stable advertisement offering horses for sale or hire; it is not about a missing horse or a recovery reward.",
+      "notes2": "A notice from someone who \"taken up\" (found) a stray horse. It is a stray horse notice, but asks for payment of charges rather than offering a reward."
+    },
+    {
+      "query_id": "q1",
+      "query_text": "strayed horse reward advertisement",
+      "doc_id": "train_156674",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Explicit \u201c$10 Reward\u201d advertisement for a strayed light sorrel horse, with identifying details and a return reward.",
+      "notes2": "Advertisement for a livery stable offering horses for hire and sale; no mention of strayed horses or rewards."
+    },
+    {
+      "query_id": "q1",
+      "query_text": "strayed horse reward advertisement",
+      "doc_id": "train_20244",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "The visible text concerns horse auctions and clothing advertisements, with no clear strayed-horse reward notice.",
+      "notes2": "Contains a specific advertisement stating a \"reward will be given for the recovery\" of a stolen or strayed sorrel horse."
+    },
+    {
+      "query_id": "q1",
+      "query_text": "strayed horse reward advertisement",
+      "doc_id": "train_33814",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Describes a horse taken into someone\u2019s possession and advertised so its rightful owner can reclaim it; relevant to lost-horse recovery, but no reward is clearly offered.",
+      "notes2": "Contains an advertisement offering a \"$10 REWARD FOR a dark gray HORSE\" that has been missing."
+    },
+    {
+      "query_id": "q1",
+      "query_text": "strayed horse reward advertisement",
+      "doc_id": "train_81341",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Mentions a \u201cStrayed or Stolen\u201d notice and a $10 reward, but the visible excerpt does not clearly establish that the reward concerns a strayed horse.",
+      "notes2": "Contains a specific advertisement offering a reward for a stolen bay horse."
+    },
+    {
+      "query_id": "q1",
+      "query_text": "strayed horse reward advertisement",
+      "doc_id": "train_87302",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Contains two notices about a dark bay horse that was stolen or strayed, offering rewards for return.",
+      "notes2": "Discusses agricultural show premiums (rewards) for animals like bulls; does not contain a strayed horse advertisement"
+    },
+    {
+      "query_id": "q1",
+      "query_text": "strayed horse reward advertisement",
+      "doc_id": "train_94745",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Contains a reward notice for a stolen horse and other property.",
+      "notes2": "Advertisements for an auction of horses and buying cast-off clothing; no strayed horse reward."
+    },
+    {
+      "query_id": "q5",
+      "query_text": "obituaries deaths 1806",
+      "doc_id": "train_101501",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Describes a publication that includes obituaries of eminent people, but does not contain actual obituary notices.",
+      "notes2": "Reports aggregate statistics on the cholera epidemic in England and Paris. No individual obituaries."
+    },
+    {
+      "query_id": "q5",
+      "query_text": "obituaries deaths 1806",
+      "doc_id": "train_116696",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Contains a dedicated \u201cDIED\u201d section listing multiple deceased people and their ages.",
+      "notes2": "Reports aggregate statistics on cholera cases and mass deaths in New York and Albany. Does not contain individual obituaries or death notices."
+    },
+    {
+      "query_id": "q5",
+      "query_text": "obituaries deaths 1806",
+      "doc_id": "train_15237",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Describes deaths and a coroner\u2019s inquest, but the passage is primarily an incident report rather than an obituary.",
+      "notes2": "Contains a direct local death notice under the heading \"DIED\" (Henry W. Hall). Highly relevant."
+    },
+    {
+      "query_id": "q5",
+      "query_text": "obituaries deaths 1806",
+      "doc_id": "train_170422",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Discusses obituaries and the death of Edward Dickinson Baker, including extracts from memorial tributes.",
+      "notes2": "Mostly aggregate cholera statistics, but briefly lists a few specific individuals who died at Sandusky (Rev. Thomas Cooper, Rev. Mr. Ward, Sylvester Page). Partially relevant."
+    },
+    {
+      "query_id": "q5",
+      "query_text": "obituaries deaths 1806",
+      "doc_id": "train_19068",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Contains a \u201cDIED\u201d section with named deceased individuals and details about their deaths.",
+      "notes2": "A physician's advertisement referencing the general death of the citizens of Canton. Off-topic."
+    },
+    {
+      "query_id": "q5",
+      "query_text": "obituaries deaths 1806",
+      "doc_id": "train_22838",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Discusses historical deaths and ages of exceptionally long-lived people, but is not an obituary or death-notice listing.",
+      "notes2": "Explicitly contains an Obituary - DIED section listing local infant deaths. Highly relevant."
+    },
+    {
+      "query_id": "q5",
+      "query_text": "obituaries deaths 1806",
+      "doc_id": "train_35970",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Reports cholera deaths in England and elsewhere, but does not provide individual obituaries.",
+      "notes2": "Contains a direct excerpt from the eulogies and obituaries of Senator Edward Dickinson Baker. Highly relevant."
+    },
+    {
+      "query_id": "q5",
+      "query_text": "obituaries deaths 1806",
+      "doc_id": "train_44039",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Reports deaths from cholera by locality and date, but focuses on mortality statistics rather than obituaries.",
+      "notes2": "Contains a coroner's report on a deceased individual (John E. Patten) followed directly by a formal DIED. section listing local death notices. Highly relevant."
+    },
+    {
+      "query_id": "q6",
+      "query_text": "real estate land for sale 1807",
+      "doc_id": "train_107119",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Mentions auctioneers and agencies dealing in real estate, but the excerpt is heavily corrupted and lacks a clearly readable property-sale listing.",
+      "notes2": "Multiple auction notices explicitly offering REAL ESTATE AT AUCTION, including house lots and a twelve-acre parcel of land. Highly relevant."
+    },
+    {
+      "query_id": "q6",
+      "query_text": "real estate land for sale 1807",
+      "doc_id": "train_122698",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Contains a trust sale of approximately 20 acres of land, with location and sale conditions.",
+      "notes2": "Attorney advertisements offering services for the investigation of land titles, and the purchase and sale of Real Estate. Provides related services but is not a specific property listing. Partially relevant."
+    },
+    {
+      "query_id": "q6",
+      "query_text": "real estate land for sale 1807",
+      "doc_id": "train_143838",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Primarily advertises legal services, though it explicitly mentions assistance with real estate purchases and sales.",
+      "notes2": "Details the terms of sale for a Valuable Tract of Land comprising over 200 acres fronting a river. Highly relevant."
+    },
+    {
+      "query_id": "q6",
+      "query_text": "real estate land for sale 1807",
+      "doc_id": "train_37909",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Contains a court-ordered auction of real estate and land to pay an estate\u2019s debts.",
+      "notes2": "Attorney advertisements offering agency services in the purchase and sale of real estate. Partially relevant."
+    },
+    {
+      "query_id": "q6",
+      "query_text": "real estate land for sale 1807",
+      "doc_id": "train_93366",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Primarily lists legal and medical services; real estate transactions are mentioned as part of an attorney\u2019s services.",
+      "notes2": "An administrator's notice detailing specific parcels and tracts of land (real estate) to be sold to cover estate debts. Highly relevant."
+    },
+    {
+      "query_id": "q9",
+      "query_text": "political news congress 1800 to 1805",
+      "doc_id": "train_106663",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Primarily reports European military and political news; its reference to Napoleon\u2019s 1800 victory is historical rather than news about the US Congress.",
+      "notes2": "Contains explicit political news from the House of Representatives, discussing a resolution by the Committee of Elections and a motion regarding a Treasury Note Bill. Highly relevant."
+    },
+    {
+      "query_id": "q9",
+      "query_text": "political news congress 1800 to 1805",
+      "doc_id": "train_19126",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Reports election outcomes and lists elected state senators and party representation.",
+      "notes2": "Discusses partisan politics and campaign conventions without reporting on congressional news or proceedings. Off-topic."
+    },
+    {
+      "query_id": "q9",
+      "query_text": "political news congress 1800 to 1805",
+      "doc_id": "train_22431",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Reports congressional proceedings, a Committee of Elections investigation, and a House resolution concerning a Treasury Note Bill.",
+      "notes2": "Reports state election returns and discusses the election of specific candidates to Congressional Districts. Covers political news regarding the election of members to Congress."
+    },
+    {
+      "query_id": "q9",
+      "query_text": "political news congress 1800 to 1805",
+      "doc_id": "train_24242",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Reports election returns, congressional district results, and the composition of state legislatures.",
+      "notes2": "Briefly mentions a project before Congress regarding mail steamers, followed by political news from Washington concerning a presidential transition. Partially relevant."
+    },
+    {
+      "query_id": "q9",
+      "query_text": "political news congress 1800 to 1805",
+      "doc_id": "train_32224",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Contains political commentary on the Jackson and Van Buren parties and the administration in Washington.",
+      "notes2": "Advertisement for books on political economy and federal government history. It does not contain actual political news regarding Congress."
+    },
+    {
+      "query_id": "q9",
+      "query_text": "political news congress 1800 to 1805",
+      "doc_id": "train_346",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Discusses congressional speeches, opposition politics, and a political dispute involving Mr. Giles\u2019 resolutions.",
+      "notes2": "An advertisement for a magazine featuring an article about Congress and its members. It advertises the existence of congressional news rather than reporting it directly."
+    },
+    {
+      "query_id": "q9",
+      "query_text": "political news congress 1800 to 1805",
+      "doc_id": "train_34964",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Advertises a political magazine that includes congressional proceedings and political commentary among its contents, but is mainly a publication advertisement.",
+      "notes2": "Discusses the Jackson party versus the Van Buren party and the administration at Washington. It is political commentary but lacks specific congressional news."
+    },
+    {
+      "query_id": "q9",
+      "query_text": "political news congress 1800 to 1805",
+      "doc_id": "train_37395",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Announces a political convention to nominate a state senator; relevant political activity, but not congressional news.",
+      "notes2": "Lists election returns for the State Senate. Does not discuss US Congress."
+    },
+    {
+      "query_id": "q9",
+      "query_text": "political news congress 1800 to 1805",
+      "doc_id": "train_39141",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Lists historical officeholders, including congressional speakers, but is a reference-style list rather than political news.",
+      "notes2": "An advertisement for a book compiling the debates of Congress and political history. It is a catalog listing rather than contemporary political news."
+    },
+    {
+      "query_id": "q9",
+      "query_text": "political news congress 1800 to 1805",
+      "doc_id": "train_39933",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Discusses party politics, election results, legislative representation, and political developments across states.",
+      "notes2": "An advertisement for a newspaper promising to publish summaries of congressional proceedings and domestic political movements. Provides partial relevance by describing its political news coverage."
+    },
+    {
+      "query_id": "q9",
+      "query_text": "political news congress 1800 to 1805",
+      "doc_id": "train_41224",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Advertises political and governmental books, including presidential messages and constitutional debates, but is primarily a book catalogue rather than political news.",
+      "notes2": "Real estate and business notices, with one merchant noting he relocated from Congress street. Off-topic."
+    },
+    {
+      "query_id": "q9",
+      "query_text": "political news congress 1800 to 1805",
+      "doc_id": "train_617",
+      "a1": 0,
+      "a2": 1,
+      "notes1": "Contains real estate advertisements and business notices, with no meaningful political or congressional content.",
+      "notes2": "Reports on state legislature election returns and compares a recent Whig gain to a previous Congressional vote. Tangential political news."
+    },
+    {
+      "query_id": "q9",
+      "query_text": "political news congress 1800 to 1805",
+      "doc_id": "train_93763",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Reports political developments in Washington, presidential transition activity, and cabinet speculation.",
+      "notes2": "A reference list of historical government officials including the Speakers of the House of Representatives for early Congresses. Serves as reference data rather than political news."
+    },
+    {
+      "query_id": "q9",
+      "query_text": "political news congress 1800 to 1805",
+      "doc_id": "train_95103",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Advertises a newspaper containing reports on the proceedings of Congress and political news, but the excerpt is primarily promotional.",
+      "notes2": "A synopsis of European news detailing battles between Austrian and French forces. Completely off-topic."
+    },
+    {
+      "query_id": "q11",
+      "query_text": "legal public notice sheriff 1800 1810",
+      "doc_id": "train_131387",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Contains official election notices explicitly listing the office of sheriff among the positions to be elected.",
+      "notes2": "A public notice from a municipality finance committee regarding property claims and assessments. Partially relevant as a public legal notice."
+    },
+    {
+      "query_id": "q11",
+      "query_text": "legal public notice sheriff 1800 1810",
+      "doc_id": "train_131404",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Official election and registration notices explicitly include the office of sheriff.",
+      "notes2": "An election registry and revision notice mentioning the forthcoming election of a Sheriff. Tangentially relevant."
+    },
+    {
+      "query_id": "q11",
+      "query_text": "legal public notice sheriff 1800 1810",
+      "doc_id": "train_131407",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Contains official election notices explicitly listing the sheriff as one of the offices to be filled.",
+      "notes2": "An election registry notice announcing the polling place for electing a Sheriff and other county officials. Tangentially relevant."
+    },
+    {
+      "query_id": "q11",
+      "query_text": "legal public notice sheriff 1800 1810",
+      "doc_id": "train_131411",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Contains official voter-registration and election notices that include the election of a sheriff.",
+      "notes2": "A probate court legal notice ordering a hearing for an insolvent estate and mandating public advertisement of the decree. Partially relevant."
+    },
+    {
+      "query_id": "q11",
+      "query_text": "legal public notice sheriff 1800 1810",
+      "doc_id": "train_13240",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Refers to a formal order of county commissioners and explicitly mentions the sheriff in the legal notice.",
+      "notes2": "A public legal notice from a register office scheduling a hearing for the administration and sale of estate lands. Partially relevant."
+    },
+    {
+      "query_id": "q11",
+      "query_text": "legal public notice sheriff 1800 1810",
+      "doc_id": "train_164766",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Primarily a business correspondence and debt-settlement notice, without a clear sheriff-related legal notice in the excerpt.",
+      "notes2": "A public legal notice regarding an opposition to an emancipation filed with the parish court, alongside a direct mention of W. Fowler, Sheriff. Highly relevant."
+    },
+    {
+      "query_id": "q11",
+      "query_text": "legal public notice sheriff 1800 1810",
+      "doc_id": "train_38925",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Contains an official probate and estate-administration order requiring public notice, but no sheriff-related content.",
+      "notes2": "A direct legal public notice regarding the collection of debts and claims for the estate of a former Sheriff, threatening legal proceedings. Highly relevant."
+    },
+    {
+      "query_id": "q11",
+      "query_text": "legal public notice sheriff 1800 1810",
+      "doc_id": "train_50518",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Includes a public notice from a municipal finance committee concerning legal claims and a proposed settlement.",
+      "notes2": "A public legal certification of a joint resolution regarding an amendment to the state constitution. Partially relevant as a formal public notice."
+    },
+    {
+      "query_id": "q11",
+      "query_text": "legal public notice sheriff 1800 1810",
+      "doc_id": "train_51664",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Contains a formal Louisiana public notice concerning the legal emancipation of a person and the deadline for filing objections.",
+      "notes2": "Contains miscellaneous public notices including a warning against trading a specific note and an announcement by a county surveyor. Partially relevant."
+    },
+    {
+      "query_id": "q11",
+      "query_text": "legal public notice sheriff 1800 1810",
+      "doc_id": "train_6220",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Contains a legal notice seeking payment of debts owed to the estate of a former sheriff and inviting claims against that estate.",
+      "notes2": "Surrogate court legal notices instructing creditors to present their claims and vouchers against deceased individuals. Partially relevant."
+    },
+    {
+      "query_id": "q11",
+      "query_text": "legal public notice sheriff 1800 1810",
+      "doc_id": "train_8763",
+      "a1": 0,
+      "a2": 1,
+      "notes1": "Primarily concerns a private promissory note, post office, surveyor duties, and a wagon sale.",
+      "notes2": "Legal public notices regarding letters of administration for an estate and a subsequent notice of sale for the personal property of the deceased. Partially relevant."
+    },
+    {
+      "query_id": "q11",
+      "query_text": "legal public notice sheriff 1800 1810",
+      "doc_id": "train_94487",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Contains court-ordered notices for claims against deceased estates, but no sheriff-related content.",
+      "notes2": "A public legal order from county commissioners regarding a petition, which mandates publication and explicitly orders the Sheriff to take action. Highly relevant."
+    },
+    {
+      "query_id": "q13",
+      "query_text": "news dispatches France Europe before 1808",
+      "doc_id": "train_124673",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Reports on French territorial policy and European diplomatic tensions, but the visible content appears to concern a later period.",
+      "notes2": "Features a personal account of the French nation abandoning Napoleon followed directly by a late news from Europe section citing French and London advices. Highly relevant."
+    },
+    {
+      "query_id": "q13",
+      "query_text": "news dispatches France Europe before 1808",
+      "doc_id": "train_136673",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Includes European cable dispatches from Paris and London, but the visible report is mainly from 1867 and does not fit the requested historical period.",
+      "notes2": "Features a section on later intelligence from Europe detailing Russian attacks on Silistria and general war progress. Highly relevant."
+    },
+    {
+      "query_id": "q13",
+      "query_text": "news dispatches France Europe before 1808",
+      "doc_id": "train_171465",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Reports on French naval preparations, diplomatic developments, and political news from France and Europe.",
+      "notes2": "Reports on British naval squadron movements in the channel, dispatches being sent, and a medical report from a Paris vaccine institution. Highly relevant."
+    },
+    {
+      "query_id": "q13",
+      "query_text": "news dispatches France Europe before 1808",
+      "doc_id": "train_29464",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Reports on French diplomacy and the proposed election of the Duke of Nemours as King of Belgium, alongside other European political news.",
+      "notes2": "Discusses US domestic news regarding the Civil War at Chattanooga and contains miscellaneous jokes. Off-topic."
+    },
+    {
+      "query_id": "q13",
+      "query_text": "news dispatches France Europe before 1808",
+      "doc_id": "train_35203",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Contains reports on France, Switzerland, and continental financial and political affairs, but is not clearly from the requested period.",
+      "notes2": "Contains dispatches and letters mentioning London news, a Russian ship, events in Cadiz, and the Princess of Wales eloping to France. Highly relevant."
+    },
+    {
+      "query_id": "q13",
+      "query_text": "news dispatches France Europe before 1808",
+      "doc_id": "train_5072",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Discusses Napoleon, France, and European peace treaties, but the excerpt is a political declaration rather than a news dispatch.",
+      "notes2": "Discusses British government reception of dispatches from France regarding the annexation of Savoy and general European political consequences. Highly relevant."
+    },
+    {
+      "query_id": "q13",
+      "query_text": "news dispatches France Europe before 1808",
+      "doc_id": "train_89299",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Primarily local news, population statistics, and miscellaneous commentary.",
+      "notes2": "Details European war news including French forces overpowering Spanish and English troops, and Charles IV arriving in Marseilles. Highly relevant."
+    },
+    {
+      "query_id": "q13",
+      "query_text": "news dispatches France Europe before 1808",
+      "doc_id": "train_985",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Reports on French military movements in Spain and political developments in Europe, with a reference to December 1808.",
+      "notes2": "Reports US domestic local news and briefly mentions the birthday of the German poet Schiller. Off-topic."
+    },
+    {
+      "query_id": "q15",
+      "query_text": "medicines apothecary bitters since 1802",
+      "doc_id": "train_109555",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Contains a testimonial and promotional material for German Bitters as a medicinal product.",
+      "notes2": "Advertisements for corns plasters and Vicars Remedy for the Piles sold at an Apothecary and Drug Store. Does not mention bitters. Off-topic."
+    },
+    {
+      "query_id": "q15",
+      "query_text": "medicines apothecary bitters since 1802",
+      "doc_id": "train_114488",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Advertises Sherry-Wine Bitters and describes their purported medicinal uses and availability.",
+      "notes2": "Medical notices for local physicians and an advertisement for Dr. Jaynes Medicines. Does not mention bitters. Off-topic."
+    },
+    {
+      "query_id": "q15",
+      "query_text": "medicines apothecary bitters since 1802",
+      "doc_id": "train_11844",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Advertises patent medicines, including Wheaton\u2019s Jaundice Bitters, sold through an apothecary and druggist.",
+      "notes2": "An advertisement for an Apothecary and Chemist stocking CHEMICALS, DRUGS, AND PATENT MEDICINES. Does not explicitly list bitters but is relevant to the apothecary/medicine concept. Partially relevant."
+    },
+    {
+      "query_id": "q15",
+      "query_text": "medicines apothecary bitters since 1802",
+      "doc_id": "train_137143",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Explicitly advertises an apothecary and chemist, medicinal drugs, patent medicines, and hepatic bitters.",
+      "notes2": "A notice that The above Medicine is for sale by SAMUEL W. VINSON, DRUGGIST AND APOTHECARY. Mentions apothecaries but lacks reference to bitters. Off-topic."
+    },
+    {
+      "query_id": "q15",
+      "query_text": "medicines apothecary bitters since 1802",
+      "doc_id": "train_153006",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Contains extensive testimonials and sales information for Hostetter\u2019s Stomach Bitters.",
+      "notes2": "A testimonial endorsing Life Pills and Medicines that merely mentions a bottle of Bitters in passing at the end. Off-topic."
+    },
+    {
+      "query_id": "q15",
+      "query_text": "medicines apothecary bitters since 1802",
+      "doc_id": "train_157788",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Advertises Hoofland\u2019s German Bitters and describes their claimed medicinal benefits.",
+      "notes2": "An advertisement for a FIRST CLASS APOTHECARY & DRUG STORE selling medicines and chemicals. Mentions apothecaries and medicines but lacks a bitters reference. Partially relevant."
+    },
+    {
+      "query_id": "q15",
+      "query_text": "medicines apothecary bitters since 1802",
+      "doc_id": "train_40558",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Describes testimonials for Life Pills and Medicines, including bitters used alongside pills.",
+      "notes2": "An advertisement for a Restorative Dentifrice sold by an apothecary. Mentions an apothecary but not bitters. Off-topic."
+    },
+    {
+      "query_id": "q15",
+      "query_text": "medicines apothecary bitters since 1802",
+      "doc_id": "train_628",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Contains an explicitly dated 1805 advertisement for family and patent medicines, including Dr. Rawson\u2019s Stomachic Bitters.",
+      "notes2": "An advertisement for a vendor selling FRESH AND GENUINE MEDICINES, specifically listing Phoenix Bitters and Dr. Spencers Pills and Bitters. Partially relevant as a general medicine list mentioning bitters."
+    },
+    {
+      "query_id": "q15",
+      "query_text": "medicines apothecary bitters since 1802",
+      "doc_id": "train_70102",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Contains medical notices and a drugstore stocking fresh drugs, medicines, and medical products.",
+      "notes2": "Testimonials endorsing Prices Potent Texas Tonic. Does not mention bitters or apothecaries. Off-topic."
+    },
+    {
+      "query_id": "q15",
+      "query_text": "medicines apothecary bitters since 1802",
+      "doc_id": "train_9443",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Appears to continue a medicine advertisement and identifies a druggist and apothecary selling medicines, but the visible excerpt has limited context.",
+      "notes2": "An advertisement detailing the symptoms cured by Dr. Robertsons PATENT STOMACHIC WINE BITTERS. Highly relevant."
+    },
+    {
+      "query_id": "q17",
+      "query_text": "European war news Jeffersonian Era",
+      "doc_id": "train_104781",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Discusses Thomas Jefferson\u2019s foreign-policy concerns and territorial disputes with Britain and Spain, but not European war news directly.",
+      "notes2": "Contains dispatches from Paris and reports on military engagements involving Morillo, Bolivar, and English troops. Highly relevant to era-appropriate international war news."
+    },
+    {
+      "query_id": "q17",
+      "query_text": "European war news Jeffersonian Era",
+      "doc_id": "train_13042",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Discusses the early US government's foreign relations and the effects of the French Revolution, relevant historical context for the Jeffersonian Era.",
+      "notes2": "Reports on murders in Texas and local registered voters. Off-topic."
+    },
+    {
+      "query_id": "q17",
+      "query_text": "European war news Jeffersonian Era",
+      "doc_id": "train_136673",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Contains telegraphic dispatches from Paris, London, Florence, and other European locations, including international political and military developments.",
+      "notes2": "Discusses the American Civil War (Vicksburg, Tullahoma, Confederacy). Off-topic."
+    },
+    {
+      "query_id": "q17",
+      "query_text": "European war news Jeffersonian Era",
+      "doc_id": "train_162626",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Discusses the American Civil War and Confederate military concerns.",
+      "notes2": "Details European/Near Eastern military and diplomatic movements involving the Russian ambassador, Ibrahim, and Turkish troops. Highly relevant."
+    },
+    {
+      "query_id": "q17",
+      "query_text": "European war news Jeffersonian Era",
+      "doc_id": "train_171407",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Contains a section titled \u201cEuropean Intelligence,\u201d but its primary focus is the American Civil War and the European reaction to it.",
+      "notes2": "Discusses cocoa production, missionaries in the Sandwich Islands, and a local bridge contract. Off-topic."
+    },
+    {
+      "query_id": "q17",
+      "query_text": "European war news Jeffersonian Era",
+      "doc_id": "train_2307",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Discusses the election of Jefferson and the political conflicts of the preceding years, but not European war news directly.",
+      "notes2": "Directly reports \"News from the Seat of War\" in Europe, mentioning a Vienna dispatch and a secret treaty with the Czar. Highly relevant."
+    },
+    {
+      "query_id": "q17",
+      "query_text": "European war news Jeffersonian Era",
+      "doc_id": "train_32224",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Focuses on American political history and an 1880 newspaper issue, not European war news from the requested era.",
+      "notes2": "Contains direct European telegraph dispatches (Paris, London, Florence) mentioning war vessels, treaties, and Garibaldi's insurrections. Highly relevant to European war news."
+    },
+    {
+      "query_id": "q17",
+      "query_text": "European war news Jeffersonian Era",
+      "doc_id": "train_34811",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Political commentary in the Jeffersonian Republican, but focuses on American domestic politics.",
+      "notes2": "Discusses the Johnson's Island Expedition and Confederate prisoners during the Civil War. Off-topic."
+    },
+    {
+      "query_id": "q17",
+      "query_text": "European war news Jeffersonian Era",
+      "doc_id": "train_35835",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Contains international dispatches about Russian, Turkish, and Egyptian military and diplomatic developments.",
+      "notes2": "Advertisement for a book on Revolutionary War heroes in the South. Off-topic."
+    },
+    {
+      "query_id": "q17",
+      "query_text": "European war news Jeffersonian Era",
+      "doc_id": "train_69646",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Discusses French and Spanish politics and Napoleon, but is primarily political commentary rather than war news.",
+      "notes2": "Analyzes the geopolitical and military situation in Europe, specifically referencing Spain, French influence, and Napoleon at Saragossa. Highly relevant."
+    },
+    {
+      "query_id": "q17",
+      "query_text": "European war news Jeffersonian Era",
+      "doc_id": "train_8255",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Contains international military reporting, but concerns conflicts in South America rather than European wars.",
+      "notes2": "Advertisements for Ague Balsam and parlor stoves. Off-topic."
+    },
+    {
+      "query_id": "q17",
+      "query_text": "European war news Jeffersonian Era",
+      "doc_id": "train_85282",
+      "a1": 0,
+      "a2": 1,
+      "notes1": "Reports on American political and domestic events, including slavery and cholera.",
+      "notes2": "A speech referencing the French Revolution blazing forth and its impact on US foreign relations and domestic peace. Provides partial context."
+    },
+    {
+      "query_id": "q17",
+      "query_text": "European war news Jeffersonian Era",
+      "doc_id": "train_85893",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Includes a section explicitly titled \u201cTelegraphic News\u201d and \u201cFour Days Later from Europe,\u201d with news from the seat of war.",
+      "notes2": "Contains domestic news about the Civil War and European reactions to the Emancipation Proclamation. Off-topic."
+    },
+    {
+      "query_id": "q17",
+      "query_text": "European war news Jeffersonian Era",
+      "doc_id": "train_908",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Reports on French influence in Spain and a claimed Austrian military defeat, making it a strong match for European war news.",
+      "notes2": "Discusses the Jackson vs. Van Buren political parties. Off-topic."
+    },
+    {
+      "query_id": "q17",
+      "query_text": "European war news Jeffersonian Era",
+      "doc_id": "train_95103",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Advertises a newspaper issue containing political news from Europe, but provides little direct evidence of specific war reporting.",
+      "notes2": "Directly reports European war news from the Napoleonic/Jeffersonian era, specifically noting that Bonaparte captured 30,000 Austrians and discussing French influence on Spain. Highly relevant."
+    },
+    {
+      "query_id": "q21",
+      "query_text": "War of 1812 navy battles",
+      "doc_id": "train_103102",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Explicitly discusses the War of 1812, but focuses on military service records and pension calculations rather than naval battles.",
+      "notes2": "Discusses the military promotion of William H. Harrison."
+    },
+    {
+      "query_id": "q21",
+      "query_text": "War of 1812 navy battles",
+      "doc_id": "train_109273",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Contains congressional reporting involving Commodore Stewart, the USS Constitution, and the recapture of the Levant in 1815.",
+      "notes2": "Lists Napoleon's campaigns (Russian campaign of 1812). Off-topic."
+    },
+    {
+      "query_id": "q21",
+      "query_text": "War of 1812 navy battles",
+      "doc_id": "train_35326",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Lists shipbuilding timber contracts for US Navy yards, providing naval context but no direct battle information.",
+      "notes2": "Discusses political debates over reducing the size of the US Navy."
+    },
+    {
+      "query_id": "q21",
+      "query_text": "War of 1812 navy battles",
+      "doc_id": "train_40236",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Contains dated War of 1812-era military and Senate records, but no clear naval battle account in the visible excerpt.",
+      "notes2": "Advertisement for securing bounty land for War of 1812 veterans."
+    },
+    {
+      "query_id": "q21",
+      "query_text": "War of 1812 navy battles",
+      "doc_id": "train_58988",
+      "a1": 0,
+      "a2": 1,
+      "notes1": "Concerns later legislation about naval exploration, ocean currents, and naval administration rather than the War of 1812.",
+      "notes2": "Mentions Gen. Brown's land campaigns near Niagara and briefly mentions a midshipman in the Chesapeake Bay."
+    },
+    {
+      "query_id": "q21",
+      "query_text": "War of 1812 navy battles",
+      "doc_id": "train_67141",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Celebrates the victories of Commodore Perry on Lake Erie and McDonough on Lake Champlain, both important naval engagements of the War of 1812.",
+      "notes2": "Discusses pension/ration bills for soldiers of the War of 1812; no naval battles mentioned."
+    },
+    {
+      "query_id": "q21",
+      "query_text": "War of 1812 navy battles",
+      "doc_id": "train_70705",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Mentions Napoleon's campaigns and the 1812 Russian campaign, but primarily advertises a military lecture rather than covering the War of 1812's naval battles.",
+      "notes2": "Discusses the Mexican Navy and the annexation of Texas."
+    },
+    {
+      "query_id": "q21",
+      "query_text": "War of 1812 navy battles",
+      "doc_id": "train_73598",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Mentions War of 1812 military pensions and a Navy-related congressional resolution, but not battles.",
+      "notes2": "Explicitly names Commodore Perry's victory on Lake Erie and McDonough's victory on Lake Champlain. Highly relevant."
+    },
+    {
+      "query_id": "q21",
+      "query_text": "War of 1812 navy battles",
+      "doc_id": "train_7931",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Gives a detailed military dispatch about fighting near the Niagara frontier and additional naval-related action in Chesapeake Bay.",
+      "notes2": "Advertisement for timber for Navy yards."
+    },
+    {
+      "query_id": "q21",
+      "query_text": "War of 1812 navy battles",
+      "doc_id": "train_7965",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Reports an attack by American gunboats on the Mainstone, casualties, British warship construction, and naval movements.",
+      "notes2": "Discusses naval routes, ocean currents, and the naval station of California."
+    },
+    {
+      "query_id": "q22",
+      "query_text": "British blockade American ports 1813",
+      "doc_id": "train_10062",
+      "a1": 0,
+      "a2": 1,
+      "notes1": "Describes a blockade in South America in 1826, outside the requested conflict and period.",
+      "notes2": "Mentions British cruisers in American harbors and taking seamen, providing partial context of naval harassment."
+    },
+    {
+      "query_id": "q22",
+      "query_text": "British blockade American ports 1813",
+      "doc_id": "train_135345",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Discusses the legality of blockading ports and imposing embargoes, but does not clearly identify the British blockade in 1813.",
+      "notes2": "Discusses the legality of blockades vs. embargoes generally; no specific facts on the 1813 British blockade."
+    },
+    {
+      "query_id": "q22",
+      "query_text": "British blockade American ports 1813",
+      "doc_id": "train_1573",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Reports European naval engagements and captures but does not clearly connect them to a British blockade of American ports in 1813.",
+      "notes2": "Refers to the blockade of the Chesapeake during the American Civil War."
+    },
+    {
+      "query_id": "q22",
+      "query_text": "British blockade American ports 1813",
+      "doc_id": "train_1859",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Discusses British and French trade restrictions and blockade-related decrees from the Napoleonic era, providing context but not a direct account of the specific blockade.",
+      "notes2": "Refers to the Miramon government's blockade at Vera Cruz."
+    },
+    {
+      "query_id": "q22",
+      "query_text": "British blockade American ports 1813",
+      "doc_id": "train_40195",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Discusses the War of 1812 and the defeat of British forces in 1813, but the passage focuses on a land campaign rather than a port blockade.",
+      "notes2": "Mentions the 1813 Battle of the Thames (land battle in Canada), not naval blockades."
+    },
+    {
+      "query_id": "q22",
+      "query_text": "British blockade American ports 1813",
+      "doc_id": "train_5179",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Gives a detailed description of the American frigate President and its armament in the context of the war with Britain, relevant to the naval conflict, though not a direct blockade report.",
+      "notes2": "Refers to the blockade of Southern ports during the American Civil War, not 1813."
+    },
+    {
+      "query_id": "q22",
+      "query_text": "British blockade American ports 1813",
+      "doc_id": "train_658",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Describes British cruisers capturing American seamen and threatening American harbors, directly relevant to British maritime aggression during the War of 1812.",
+      "notes2": "Discusses the Texan blockade of Mexican ports."
+    },
+    {
+      "query_id": "q22",
+      "query_text": "British blockade American ports 1813",
+      "doc_id": "train_66543",
+      "a1": 0,
+      "a2": 1,
+      "notes1": "Covers the US blockade of Mexican Pacific ports during a later conflict.",
+      "notes2": "Mentions the naval war with Americans and British/American frigates (President, Shannon), offering partial naval context but no specific port blockade facts."
+    },
+    {
+      "query_id": "q22",
+      "query_text": "British blockade American ports 1813",
+      "doc_id": "train_7973",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Mentions British warships, naval transport, and American prize captures, but does not directly establish the requested blockade.",
+      "notes2": "Refers to a French blockade of Mexican ports."
+    },
+    {
+      "query_id": "q25",
+      "query_text": "Era of Good Feelings Monroe presidency",
+      "doc_id": "train_10036",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Directly discusses Monroe\u2019s selection as president and the political calculations behind his administration.",
+      "notes2": "Mentions Mr. Madison sending a paper to Mr. Monroe regarding British searches of American ships. Relates to Monroe's earlier diplomatic career rather than his presidency. Off-topic."
+    },
+    {
+      "query_id": "q25",
+      "query_text": "Era of Good Feelings Monroe presidency",
+      "doc_id": "train_10054",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Discusses William H. Crawford\u2019s service as Secretary of the Treasury under Monroe and his political prospects during Monroe\u2019s presidency.",
+      "notes2": "Discusses Southern representation and Thomas Jefferson's presidency as an era which brought death. Does not mention Monroe or the Era of Good Feelings. Off-topic."
+    },
+    {
+      "query_id": "q25",
+      "query_text": "Era of Good Feelings Monroe presidency",
+      "doc_id": "train_11441",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Contains commentary about presidential candidates and contemporary politics, but the excerpt does not establish a clear connection to the Era of Good Feelings.",
+      "notes2": "Discusses the Charleston Convention, Douglas, and Lincoln. Off-topic."
+    },
+    {
+      "query_id": "q25",
+      "query_text": "Era of Good Feelings Monroe presidency",
+      "doc_id": "train_1600",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Reports on negotiations involving Monroe and the United States\u2019 relations with Britain, directly relevant to his presidential-era diplomacy.",
+      "notes2": "Criticizes the appointment of James Monroe to be President of the United States by a congressional caucus. Partially relevant to his presidency."
+    },
+    {
+      "query_id": "q25",
+      "query_text": "Era of Good Feelings Monroe presidency",
+      "doc_id": "train_51983",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Mentions Monroe alongside other presidents in a political and tariff speech, but does not focus on his administration or the historical era.",
+      "notes2": "A personal account of visiting Mr. Madison and praising him as a statesman. Does not mention Monroe. Off-topic."
+    },
+    {
+      "query_id": "q25",
+      "query_text": "Era of Good Feelings Monroe presidency",
+      "doc_id": "train_6666",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Criticizes the Monroe administration and references Monroe\u2019s appointment decisions and the political process that made him president.",
+      "notes2": "Discusses Boston merchants, the late war, and Jeffersons first election. Off-topic."
+    },
+    {
+      "query_id": "q25",
+      "query_text": "Era of Good Feelings Monroe presidency",
+      "doc_id": "train_7844",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Mentions Jefferson\u2019s election and its political significance, but focuses on criticism of constitutional representation rather than Monroe\u2019s presidency.",
+      "notes2": "Describes a political rally where a speaker quoted Washington, Jefferson, Monroe, and Adams on the tariff. Tangential and off-topic."
+    },
+    {
+      "query_id": "q25",
+      "query_text": "Era of Good Feelings Monroe presidency",
+      "doc_id": "train_9342",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Explicitly discusses General Jackson\u2019s letter to President Monroe and contemporary political disputes involving the Monroe administration.",
+      "notes2": "Mentions a false rumor of Mr. Monroes decease during diplomatic negotiations in London. Relates to his pre-presidency diplomatic work. Off-topic."
+    },
+    {
+      "query_id": "q57",
+      "query_text": "Manifest Destiny Polk expansion 1845",
+      "doc_id": "train_151509",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Advertises fortune-telling and medical services, unrelated to Polk or territorial expansion.",
+      "notes2": "Details correspondence and orders from the War Department to General Taylor regarding the annexation of Texas and defending the territory against Mexico. Highly relevant to the execution of Polks territorial expansion."
+    },
+    {
+      "query_id": "q57",
+      "query_text": "Manifest Destiny Polk expansion 1845",
+      "doc_id": "train_156561",
+      "a1": 0,
+      "a2": 1,
+      "notes1": "Discusses a Confederate-era political position and the Civil War, unrelated to Polk\u2019s presidency in 1845.",
+      "notes2": "A public land office proclamation in Iowa signed by James K. Polk. Tangentially relevant as it relates to westward land administration under Polk, but does not discuss expansionist policy."
+    },
+    {
+      "query_id": "q57",
+      "query_text": "Manifest Destiny Polk expansion 1845",
+      "doc_id": "train_41773",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Directly debates Polk\u2019s support for the annexation of Texas and the political consequences of his election.",
+      "notes2": "A proclamation by President James K. Polk regarding public land sales in Florida. Tangentially related to land administration under Polk."
+    },
+    {
+      "query_id": "q57",
+      "query_text": "Manifest Destiny Polk expansion 1845",
+      "doc_id": "train_44388",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Reports on Polk\u2019s inauguration and the transition of presidential power, without directly addressing expansionist policy.",
+      "notes2": "Reports that Mr. Polk and his Cabinet are getting over their war fever, noting they can bully Mexico but are afraid of England. Highly relevant to Polks aggressive foreign policy and territorial tensions."
+    },
+    {
+      "query_id": "q57",
+      "query_text": "Manifest Destiny Polk expansion 1845",
+      "doc_id": "train_46390",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Discusses Polk\u2019s administration, the Texas annexation question, and military preparations involving Texas and Mexico.",
+      "notes2": "Advertisements for hats, sheetings, writing paper, and glass ware. Off-topic."
+    },
+    {
+      "query_id": "q57",
+      "query_text": "Manifest Destiny Polk expansion 1845",
+      "doc_id": "train_51567",
+      "a1": 0,
+      "a2": 1,
+      "notes1": "Focuses on Louisiana constitutional and political affairs, without a clear connection to Polk\u2019s expansionist agenda.",
+      "notes2": "A proclamation by James K. Polk regarding a treaty with the King of the Belgians. Relates to Polks foreign policy but not territorial expansion. Partially relevant."
+    },
+    {
+      "query_id": "q57",
+      "query_text": "Manifest Destiny Polk expansion 1845",
+      "doc_id": "train_53110",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Examines Polk\u2019s Oregon policy, negotiations with Britain, and the territorial dispute over the Oregon region.",
+      "notes2": "An advertisement for a fortune teller claiming to reveal personal destiny. Uses the keyword destiny but is entirely off-topic from political Manifest Destiny."
+    },
+    {
+      "query_id": "q57",
+      "query_text": "Manifest Destiny Polk expansion 1845",
+      "doc_id": "train_54374",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Discusses James K. Polk\u2019s family history and political reputation, but not his expansionist policies.",
+      "notes2": "Mentions Mr. Polk as the candidate of the Democratic party and discusses resolutions relating to the annexation of Texas. Highly relevant to Polks expansionist platform."
+    },
+    {
+      "query_id": "q57",
+      "query_text": "Manifest Destiny Polk expansion 1845",
+      "doc_id": "train_55717",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Contains a treaty proclamation signed by Polk and commercial reports, but does not directly address the expansionist theme.",
+      "notes2": "Advertisements for groceries, alum, rosin, and patent medicines. Off-topic."
+    },
+    {
+      "query_id": "q57",
+      "query_text": "Manifest Destiny Polk expansion 1845",
+      "doc_id": "train_57065",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Consists mainly of advertisements for tools, iron, cheese, and other commercial goods.",
+      "notes2": "Discusses the unnecessary Mexican war which President Polk wrongfully and unconstitutionally commenced. Highly relevant to the conflicts driven by Polks expansionist goals."
+    },
+    {
+      "query_id": "q57",
+      "query_text": "Manifest Destiny Polk expansion 1845",
+      "doc_id": "train_57566",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Contains electoral calculations involving Polk and other candidates, but offers little direct evidence about territorial expansion.",
+      "notes2": "Discusses the political position of a Col. Polk regarding the permanent Constitution of the Confederate States. Relates to the Civil War era rather than James K. Polk. Off-topic."
+    },
+    {
+      "query_id": "q57",
+      "query_text": "Manifest Destiny Polk expansion 1845",
+      "doc_id": "train_57908",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Contains a presidential proclamation signed by James K. Polk concerning public lands in Iowa, but no direct discussion of expansionist ideology.",
+      "notes2": "A letter from J. Q. Adams praising a journal, followed by a furniture advertisement. Off-topic."
+    },
+    {
+      "query_id": "q57",
+      "query_text": "Manifest Destiny Polk expansion 1845",
+      "doc_id": "train_58951",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Contains legislation concerning soldiers who served in the Mexican War, but does not discuss Manifest Destiny or Polk\u2019s broader expansion policy.",
+      "notes2": "Advertisements for tea, honey, stationery, and lumber. Off-topic."
+    },
+    {
+      "query_id": "q57",
+      "query_text": "Manifest Destiny Polk expansion 1845",
+      "doc_id": "train_60004",
+      "a1": 0,
+      "a2": 1,
+      "notes1": "Focuses on state taxation and financial administration rather than territorial expansion.",
+      "notes2": "An act signed by James K. Polk granting honorable discharges to soldiers who served in the war with Mexico. Partially relevant as an administrative consequence of Polks expansionist war."
+    },
+    {
+      "query_id": "q57",
+      "query_text": "Manifest Destiny Polk expansion 1845",
+      "doc_id": "train_61000",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Contains Polk-era public land-sale notices in Florida, but does not directly discuss Manifest Destiny or territorial acquisition.",
+      "notes2": "Discusses taxation on state debt and the commissioner of loans. Off-topic."
+    },
+    {
+      "query_id": "q57",
+      "query_text": "Manifest Destiny Polk expansion 1845",
+      "doc_id": "train_65812",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Criticizes Polk\u2019s decision to initiate the Mexican War and discusses territorial expansion as a major political issue.",
+      "notes2": "Discusses a convention regarding the constitution of Louisiana. Off-topic."
+    },
+    {
+      "query_id": "q57",
+      "query_text": "Manifest Destiny Polk expansion 1845",
+      "doc_id": "train_65815",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Criticizes Polk\u2019s conduct during the Mexican War and discusses the political consequences of his administration\u2019s actions.",
+      "notes2": "Details the inauguration of President Polk and the crowds gathering in Washington. Mentions Polk but lacks discussion of expansion. Partially relevant."
+    },
+    {
+      "query_id": "q57",
+      "query_text": "Manifest Destiny Polk expansion 1845",
+      "doc_id": "train_66252",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Advertises a literary periodical and furniture, without a meaningful connection to the query.",
+      "notes2": "Argues that voting for Mr. Polk exposes voters to the hazard of promoting the annexation of Texas. Highly relevant to Polks expansionist agenda."
+    },
+    {
+      "query_id": "q57",
+      "query_text": "Manifest Destiny Polk expansion 1845",
+      "doc_id": "train_66851",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Discusses Polk\u2019s policies toward Oregon, Texas, California, and Mexico, explicitly connecting territorial acquisition with national political controversy.",
+      "notes2": "Business cards and advertisements for druggists and dry goods merchants. Off-topic."
+    },
+    {
+      "query_id": "q57",
+      "query_text": "Manifest Destiny Polk expansion 1845",
+      "doc_id": "train_70198",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Consists primarily of commercial advertisements and patent-medicine notices.",
+      "notes2": "Discusses President Polk entering a league with General Santa Anna and relates to the Mexican War and conquering a peace. Highly relevant to Polks territorial expansion via the Mexican-American War."
+    },
+    {
+      "query_id": "q57",
+      "query_text": "Manifest Destiny Polk expansion 1845",
+      "doc_id": "train_72213",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Consists primarily of commercial advertisements and local notices.",
+      "notes2": "Discusses the Oregon correspondence between Mr. Buchanan and Mr. McLane, detailing the views of Mr. Polk regarding the navigation of the Columbia river. Highly relevant to Polks expansionist negotiations with England."
+    },
+    {
+      "query_id": "q34",
+      "query_text": "railroad construction Baltimore Ohio 1828",
+      "doc_id": "train_101141",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Describes the B&O seeking compensation for land required for its purposes, which is relevant to railroad land acquisition but does not establish construction progress.",
+      "notes2": "Travel guide schedules for the Baltimore and Ohio Railroad and other lines. Off-topic."
+    },
+    {
+      "query_id": "q34",
+      "query_text": "railroad construction Baltimore Ohio 1828",
+      "doc_id": "train_108819",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Discusses efforts to complete the Susquehanna Railroad, making it relevant to railroad construction generally but not specifically to the B&O.",
+      "notes2": "Discusses passenger travel routes and connections involving the Central Ohio Railroad and the Baltimore and Ohio Railroad. Off-topic."
+    },
+    {
+      "query_id": "q34",
+      "query_text": "railroad construction Baltimore Ohio 1828",
+      "doc_id": "train_143621",
+      "a1": 0,
+      "a2": 1,
+      "notes1": "Combines a seminary advertisement with information about B&O routes and passenger services.",
+      "notes2": "A report to the Stockholders of the Baltimore and Ohio Railroad Company discussing the financial affairs and operations of the road. Tangentially related to the corporate entity that constructs the railroad."
+    },
+    {
+      "query_id": "q34",
+      "query_text": "railroad construction Baltimore Ohio 1828",
+      "doc_id": "train_161667",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Primarily contains legal hearing notices and a travel guide.",
+      "notes2": "Mentions the Ohio and Mississippi railroad and explicitly details the construction of a section of the Straight-line road which is under process of construction with a heavy loan. Highly relevant to railroad construction."
+    },
+    {
+      "query_id": "q34",
+      "query_text": "railroad construction Baltimore Ohio 1828",
+      "doc_id": "train_24449",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Directly reports on the B&O\u2019s annual report and progress of construction, including the expected completion of work toward Harper\u2019s Ferry and progress on the Washington branch.",
+      "notes2": "Mentions the Baltimore and Ohio Railroad in the context of passenger travel schedules and connections. Off-topic to construction."
+    },
+    {
+      "query_id": "q34",
+      "query_text": "railroad construction Baltimore Ohio 1828",
+      "doc_id": "train_42947",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Summarizes the B&O\u2019s annual report and operations, including financial performance, but provides little direct construction detail in the visible text.",
+      "notes2": "An advertisement for the Central Ohio AND Baltimore and Ohio RAILROADS focusing on running times and through tickets. Off-topic."
+    },
+    {
+      "query_id": "q34",
+      "query_text": "railroad construction Baltimore Ohio 1828",
+      "doc_id": "train_43020",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Discusses proposed funding for other railroads and unrelated political matters; it does not directly address B&O construction.",
+      "notes2": "Mentions the Annual Report of the President and Directors of the Baltimore and Ohio Rail Road Company and explicitly states that the progress of the work is favorably spoken of, and its completion as far as Harper's Ferry is expected. Highly relevant to railroad construction."
+    },
+    {
+      "query_id": "q34",
+      "query_text": "railroad construction Baltimore Ohio 1828",
+      "doc_id": "train_66470",
+      "a1": 0,
+      "a2": 1,
+      "notes1": "Discusses travel arrangements and connections between eastern and western destinations.",
+      "notes2": "Mentions a vote on subscribing funds to the Cincinnati and Belpre Railroad to secure its construction, followed immediately by a note on the capital of the Baltimore and Ohio Railroad. Partially relevant."
+    },
+    {
+      "query_id": "q34",
+      "query_text": "railroad construction Baltimore Ohio 1828",
+      "doc_id": "train_79729",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Advertises the Central Ohio and B&O railroads, emphasizing travel times, connections, and ticket prices.",
+      "notes2": "A legal notice from the Baltimore and Ohio Railroad Company stating they will apply to the county court to appoint Commissioners to ascertain a just compensation for such portion of your lands that said Railroad Company may require for its own purposes. Highly relevant to the land acquisition phase of railroad construction."
+    },
+    {
+      "query_id": "q34",
+      "query_text": "railroad construction Baltimore Ohio 1828",
+      "doc_id": "train_87866",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Advertises transatlantic ships and B&O-connected western travel routes, without construction details.",
+      "notes2": "Discusses the determination of citizens to ensure the speedy completion of the Railroad from Bridgeport to Sunbury and Williamsport. Highly relevant to railroad construction."
+    },
+    {
+      "query_id": "q35",
+      "query_text": "tariff abominations nullification crisis 1828",
+      "doc_id": "train_10825",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Contains resolutions opposing increased duties and criticizing the proposed tariff\u2019s economic consequences.",
+      "notes2": "Discusses the new tariff encountering hostility in manufacturing states and compares rates between 1842 and 1846. Off-topic to the nullification crisis."
+    },
+    {
+      "query_id": "q35",
+      "query_text": "tariff abominations nullification crisis 1828",
+      "doc_id": "train_15409",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Discusses Jackson\u2019s ambiguous tariff position, but the visible passage is mainly about political positioning rather than the Nullification Crisis itself.",
+      "notes2": "A politician states they are opposed to a protective tariff but would support a tariff for revenue. Off-topic."
+    },
+    {
+      "query_id": "q35",
+      "query_text": "tariff abominations nullification crisis 1828",
+      "doc_id": "train_27917",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Examines protective tariffs and Jackson\u2019s tariff position, with explicit historical context about tariff debates in the early 1820s.",
+      "notes2": "A politician discusses their voting record on the Tariff of 1828 and the subsequent compromise tariff of 1833, noting it was supposed to satisfy the Nullifiers of South Carolina. Highly relevant to the legislative resolution of the crisis."
+    },
+    {
+      "query_id": "q35",
+      "query_text": "tariff abominations nullification crisis 1828",
+      "doc_id": "train_30913",
+      "a1": 0,
+      "a2": 1,
+      "notes1": "Primarily concerns Treasury notes, revenue, and government finances; the tariff is only mentioned as one policy measure.",
+      "notes2": "A speech discussing South Carolina's support for the Tariff of 1816, which is now denounced as a usurpation alongside those of 1824 and 1828. Partially relevant context for the crisis."
+    },
+    {
+      "query_id": "q35",
+      "query_text": "tariff abominations nullification crisis 1828",
+      "doc_id": "train_33915",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Describes South Carolina\u2019s resistance to the tariff and the possibility of confrontation if tariff changes failed.",
+      "notes2": "Details resolutions from a meeting arguing that a proposed tariff law is injurious and mentioning opponents of the Tariff of 1824. Tangential to tariff opposition."
+    },
+    {
+      "query_id": "q35",
+      "query_text": "tariff abominations nullification crisis 1828",
+      "doc_id": "train_33932",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Discusses South Carolina\u2019s nullification proceedings and resistance to federal tariff policy, including support for the Union against nullification.",
+      "notes2": "Discusses Mr. Pickens addressing the Senate regarding the tariff and resolving that the tariff of 1842 is unjust, oppressive. Relevant to tariff opposition, though later than the main crisis."
+    },
+    {
+      "query_id": "q35",
+      "query_text": "tariff abominations nullification crisis 1828",
+      "doc_id": "train_35856",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Explicitly refers to the Tariff of 1833 compromise and the conflict that brought the Union close to dissolution.",
+      "notes2": "Discusses Treasury notes, revenue, and a declaratory act concerning the tariff regarding drawbacks. Off-topic."
+    },
+    {
+      "query_id": "q35",
+      "query_text": "tariff abominations nullification crisis 1828",
+      "doc_id": "train_39637",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Directly discusses Calhoun\u2019s alleged efforts to nullify federal revenue laws and the South Carolina controversy.",
+      "notes2": "A letter from Andrew Jackson arguing that a careful and judicious tariff is needed to pay the national debt and distribute labor. Off-topic to the nullification crisis."
+    },
+    {
+      "query_id": "q35",
+      "query_text": "tariff abominations nullification crisis 1828",
+      "doc_id": "train_49852",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Discusses nullification and state sovereignty, but the immediate subject is a different political controversy rather than the tariff crisis of 1828.",
+      "notes2": "Explicitly details Mr. Calhoun originating the doctrine of nullification, asserting the right to put a veto on acts of Congress, and proposing that merchants refuse to pay tariff duties. Highly relevant."
+    },
+    {
+      "query_id": "q35",
+      "query_text": "tariff abominations nullification crisis 1828",
+      "doc_id": "train_51855",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Discusses tariff reduction, the South Carolina Nullifiers, and the later compromise tariff of 1833.",
+      "notes2": "Discusses the new tariff being burdensome and odious to the East and hostile to southern productions. Tangential to tariff opposition."
+    },
+    {
+      "query_id": "q35",
+      "query_text": "tariff abominations nullification crisis 1828",
+      "doc_id": "train_53071",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Concerns the Tariff of 1846\u20131847 and its effects, not the 1828 tariff controversy.",
+      "notes2": "Mentions a resolution recommending avoiding conflict with the federal government while a tariff modification was discussed, and references the ex-governor of the Nullifiers and the chivalry of the South. Highly relevant."
+    },
+    {
+      "query_id": "q35",
+      "query_text": "tariff abominations nullification crisis 1828",
+      "doc_id": "train_66502",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Directly discusses the tariff controversy, its opponents, and arguments about its constitutionality and economic effects.",
+      "notes2": "A prospectus for a paper devoted to information on the tariff and domestic industry, noting opponents call the system odious, oppressive, unequal and unconstitutional. Tangentially relevant to the tariff debate."
+    },
+    {
+      "query_id": "q35",
+      "query_text": "tariff abominations nullification crisis 1828",
+      "doc_id": "train_9467",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Explains how the new tariff was designed and why its provisions were considered burdensome and objectionable, especially to Southern interests.",
+      "notes2": "Discusses the effects of the Tariff on the year's revenue and the arguments of Free Traders. Off-topic."
+    },
+    {
+      "query_id": "q36",
+      "query_text": "temperance movement societies 1826",
+      "doc_id": "train_118457",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Mentions plans for temperance hotels in a town-lot advertisement, but provides little information about the movement or its societies.",
+      "notes2": "Reports on local divisions of the Sons of Temperance and a temperance meeting. Highly relevant."
+    },
+    {
+      "query_id": "q36",
+      "query_text": "temperance movement societies 1826",
+      "doc_id": "train_15544",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Lists \u201cTemperance Societies\u201d as a topic in an almanac contents list, without substantive discussion in the visible passage.",
+      "notes2": "Contains an endorsement from the Vermont State Temperance Society for temperance lectures. Highly relevant."
+    },
+    {
+      "query_id": "q36",
+      "query_text": "temperance movement societies 1826",
+      "doc_id": "train_38750",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Discusses temperance lectures promoted by the Vermont State Temperance Society.",
+      "notes2": "Features a short story centered on temperance sentiments. Partially relevant."
+    },
+    {
+      "query_id": "q36",
+      "query_text": "temperance movement societies 1826",
+      "doc_id": "train_52458",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Discusses statistical returns from temperance societies and an upcoming Total Abstinence Society meeting.",
+      "notes2": "An advertisement offering land incentives for temperance hotels. Partially relevant."
+    },
+    {
+      "query_id": "q36",
+      "query_text": "temperance movement societies 1826",
+      "doc_id": "train_56396",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Records a society\u2019s deliberations about its affiliation with the State Temperance Society and its founding principles.",
+      "notes2": "Discusses legislators elected on temperance issues and proposed prohibitory liquor laws. Partially relevant."
+    },
+    {
+      "query_id": "q36",
+      "query_text": "temperance movement societies 1826",
+      "doc_id": "train_96349",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Contains a story about attitudes toward drinking and temperance, but no meaningful discussion of temperance societies.",
+      "notes2": "Reports on a lawsuit against the American Temperance Intelligencer and references a temperance hero. Highly relevant."
+    },
+    {
+      "query_id": "q43",
+      "query_text": "abolitionist movement Liberator Garrison 1831",
+      "doc_id": "train_120746",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Discusses abolitionists, petitions to abolish slavery, and political support for the abolition cause.",
+      "notes2": "Reports military movements by Commodore Perry and Major General Patterson regarding the occupation of Tampico. Off-topic."
+    },
+    {
+      "query_id": "q43",
+      "query_text": "abolitionist movement Liberator Garrison 1831",
+      "doc_id": "train_25553",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Explicitly includes a Liberator issue dated December 24, 1831, and discusses the newspaper\u2019s funding and opposition.",
+      "notes2": "Discusses the Cincinnati platform, popular sovereignty, and poses questions about what a political party will do with the Abolitionists. Partially relevant to political dynamics involving abolitionists."
+    },
+    {
+      "query_id": "q43",
+      "query_text": "abolitionist movement Liberator Garrison 1831",
+      "doc_id": "train_25976",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Gives The Liberator publication information, names William Lloyd Garrison as editor, and discusses anti-slavery movements.",
+      "notes2": "Compares the missionary work of Carey to the difficulties with which the abolitionists of this country have to contend, noting that an abolitionist is condemned and persecuted as a traitor. Partially relevant context on the social standing of abolitionists."
+    },
+    {
+      "query_id": "q43",
+      "query_text": "abolitionist movement Liberator Garrison 1831",
+      "doc_id": "train_25992",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Primarily concerns South American political developments; \u201cthe Liberator\u201d refers to a different historical context.",
+      "notes2": "Briefly mentions an Indian attack on fur traders but prominently features an announcement that Wm. L. Garrison and Isaac Knapp, have commenced the publication of a weekly paper, in Boston called the Liberator, an anti-slavery paper. Highly relevant."
+    },
+    {
+      "query_id": "q43",
+      "query_text": "abolitionist movement Liberator Garrison 1831",
+      "doc_id": "train_26032",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Explicitly mentions William Lloyd Garrison, Isaac Knapp, and the launch of The Liberator as an anti-slavery newspaper.",
+      "notes2": "Mentions Governor Everett's address on discussions of slavery and appeals to patriotism to stand still in the cause of emancipation. Partially relevant."
+    },
+    {
+      "query_id": "q43",
+      "query_text": "abolitionist movement Liberator Garrison 1831",
+      "doc_id": "train_26119",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Directly argues for emancipation and criticizes calls to suppress public discussion of slavery.",
+      "notes2": "Reports election results, noting the election of Charles Durkee, Abolitionist, and describing Penniman as a vile Abolitionist. Partially relevant."
+    },
+    {
+      "query_id": "q43",
+      "query_text": "abolitionist movement Liberator Garrison 1831",
+      "doc_id": "train_42620",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Directly discusses abolitionists\u2019 persecution and the struggle to advocate emancipation.",
+      "notes2": "Discusses the fanaticism of abolitionists as an evil that must be resisted by citizens of the free States. Partially relevant context on anti-abolitionist sentiment."
+    },
+    {
+      "query_id": "q43",
+      "query_text": "abolitionist movement Liberator Garrison 1831",
+      "doc_id": "train_52486",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Discusses abolitionist political organization and calls for coordinated action in towns, counties, and states.",
+      "notes2": "Features a speech by Mr. Douglas defending popular sovereignty against Northern Abolitionists and Southern Interventionists. Partially relevant."
+    },
+    {
+      "query_id": "q43",
+      "query_text": "abolitionist movement Liberator Garrison 1831",
+      "doc_id": "train_54408",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Discusses abolition of slavery and the international anti-slavery debate, including British efforts.",
+      "notes2": "Criticizes the Post Office Department being placed under the control of another abolitionist, Mr. Collamer. Partially relevant."
+    },
+    {
+      "query_id": "q43",
+      "query_text": "abolitionist movement Liberator Garrison 1831",
+      "doc_id": "train_63973",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Mentions Garrison and anti-slavery organizations, but in a hostile satirical procession rather than substantive movement coverage.",
+      "notes2": "A call to attend a convention regarding a high and holy movement, prominently listing Wm L Garrison and Helen E Garrison among other notable abolitionists. Highly relevant."
+    },
+    {
+      "query_id": "q43",
+      "query_text": "abolitionist movement Liberator Garrison 1831",
+      "doc_id": "train_69180",
+      "a1": 0,
+      "a2": 1,
+      "notes1": "Discusses military occupation of Tampico, unrelated to abolitionism.",
+      "notes2": "Briefly mentions Whiggery and free soilers gulping down the entire dish of abolitionism. Partially relevant."
+    },
+    {
+      "query_id": "q43",
+      "query_text": "abolitionist movement Liberator Garrison 1831",
+      "doc_id": "train_69547",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Discusses abolitionist newspapers and organized anti-slavery societies.",
+      "notes2": "Details a discourse by Rev. Henry Ward Beecher on the Harper's Ferry riot, strongly denouncing a class of Abolitionists who incite rebellion. Partially relevant."
+    },
+    {
+      "query_id": "q43",
+      "query_text": "abolitionist movement Liberator Garrison 1831",
+      "doc_id": "train_71221",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Criticizes abolitionist activism in a political discussion, without focusing on Garrison or The Liberator.",
+      "notes2": "Describes a satirical or hostile procession featuring the Executive Committee of the Anti-slavery Society and explicitly mentioning Garrison in the dress of Ananias-like. Highly relevant."
+    },
+    {
+      "query_id": "q43",
+      "query_text": "abolitionist movement Liberator Garrison 1831",
+      "doc_id": "train_73932",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Mentions an abolitionist elected to Congress, but primarily reports election results.",
+      "notes2": "Argues that abolitionists are bound to maintain a faithful testimony to their principles at the polls and should nominate candidates worthy of Anti-Slavery suffrages. Highly relevant to the abolitionist movement."
+    },
+    {
+      "query_id": "q43",
+      "query_text": "abolitionist movement Liberator Garrison 1831",
+      "doc_id": "train_74700",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Names Garrison and other prominent abolitionists in an appeal to support the movement.",
+      "notes2": "Discusses Mr. Pierce's actions and whether he showed sympathy for the Abolition cause, including a vote on a petition asking for the abolition of slavery in the District of Columbia. Partially relevant to the political impact of the abolitionist movement."
+    },
+    {
+      "query_id": "q56",
+      "query_text": "telegraph lines expansion 1844",
+      "doc_id": "train_108509",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Discusses the Atlantic Telegraph Company and efforts to establish a transatlantic cable connection.",
+      "notes2": "Lists freight rates and travel costs for various railroads. Off-topic."
+    },
+    {
+      "query_id": "q56",
+      "query_text": "telegraph lines expansion 1844",
+      "doc_id": "train_111637",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Explicitly discusses plans to extend telegraph lines across the Bering Strait and connect networks across continents.",
+      "notes2": "Contains commercial notices regarding hardware, cigars, and groceries. Off-topic."
+    },
+    {
+      "query_id": "q56",
+      "query_text": "telegraph lines expansion 1844",
+      "doc_id": "train_112296",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Discusses railway lines and freight routes, but not telegraph expansion.",
+      "notes2": "Announces reduced rates for the Magnetic Telegraph Company and mentions their network connections with Eastern, Canada, and Western Lines. Highly relevant."
+    },
+    {
+      "query_id": "q56",
+      "query_text": "telegraph lines expansion 1844",
+      "doc_id": "train_117339",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Concerns shipping routes and freight services.",
+      "notes2": "Details the efforts of Mr. Field in establishing the Atlantic Telegraph Company to connect the European and American continents via submarine cable. Highly relevant."
+    },
+    {
+      "query_id": "q56",
+      "query_text": "telegraph lines expansion 1844",
+      "doc_id": "train_119843",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Gives a detailed proposed telegraph route across Newfoundland, Prince Edward Island, New Brunswick, and toward New York.",
+      "notes2": "Advertises tracts of cotton plantation lands for sale in Mississippi. Off-topic."
+    },
+    {
+      "query_id": "q56",
+      "query_text": "telegraph lines expansion 1844",
+      "doc_id": "train_121924",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Discusses railroad construction, but not telegraph lines.",
+      "notes2": "Discusses experiments for establishing submarine telegraphic communication with the opposite coast to connect London and Paris. Highly relevant."
+    },
+    {
+      "query_id": "q56",
+      "query_text": "telegraph lines expansion 1844",
+      "doc_id": "train_134559",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Mentions a railway company\u2019s exclusive telegraph lines as part of its infrastructure.",
+      "notes2": "Contains an advertisement outlining subscription and advertising terms for the Washington Telegraph newspaper. Off-topic."
+    },
+    {
+      "query_id": "q56",
+      "query_text": "telegraph lines expansion 1844",
+      "doc_id": "train_136972",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Discusses railroad construction and a proposed transportation route, not telegraph expansion directly.",
+      "notes2": "An advertisement detailing advertising rates for The Kenosha Telegraph newspaper. Off-topic."
+    },
+    {
+      "query_id": "q56",
+      "query_text": "telegraph lines expansion 1844",
+      "doc_id": "train_170428",
+      "a1": 0,
+      "a2": 1,
+      "notes1": "Primarily concerns newspaper advertising rates and unrelated notices.",
+      "notes2": "Mentions exclusive Telegraph Lines as a feature of the Baltimore and Ohio Railroad to ensure passenger safety and comfort. Tangentially relevant."
+    },
+    {
+      "query_id": "q56",
+      "query_text": "telegraph lines expansion 1844",
+      "doc_id": "train_27711",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Describes the establishment of an electric telegraph system in Britain, but gives 1851 rather than 1844.",
+      "notes2": "Discusses the National Telegraph Company receiving a grant to construct and operate lines over every railroad and mail route in the United States. Highly relevant."
+    },
+    {
+      "query_id": "q56",
+      "query_text": "telegraph lines expansion 1844",
+      "doc_id": "train_53157",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Directly discusses the feasibility of extending electric telegraph communication over longer distances and potentially across the sea.",
+      "notes2": "Contains advertising rates for a newspaper and notices for a clock repairer and spectacles. Off-topic."
+    },
+    {
+      "query_id": "q56",
+      "query_text": "telegraph lines expansion 1844",
+      "doc_id": "train_54677",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Primarily concerns a political resignation and local newspaper disputes.",
+      "notes2": "Details a petition to grant a charter to the Jatrura Telegraph Company to erect poles and string wires along public roads to connect with other telegraph lines. Highly relevant."
+    },
+    {
+      "query_id": "q56",
+      "query_text": "telegraph lines expansion 1844",
+      "doc_id": "train_57015",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Mostly newspaper publication terms and unrelated advertisements.",
+      "notes2": "Announces rate reductions for the New York and Washington Printing Telegraph Company and their plans to construct a new Seaboard Line. Highly relevant."
+    },
+    {
+      "query_id": "q56",
+      "query_text": "telegraph lines expansion 1844",
+      "doc_id": "train_59809",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Explicitly reports an agreement to extend telegraph connections between eastern networks and cities in the Ohio Valley.",
+      "notes2": "A legislative act repealing and expunging a protest regarding the right of petition to Congress in Rhode Island. Off-topic."
+    },
+    {
+      "query_id": "q56",
+      "query_text": "telegraph lines expansion 1844",
+      "doc_id": "train_70098",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Mostly advertisements and publication information for the Washington Telegraph newspaper; no clear line expansion.",
+      "notes2": "Details the establishment of the London Electric Telegraph Company in 1851 and its expansion to connect London with coastal cities. Highly relevant."
+    },
+    {
+      "query_id": "q56",
+      "query_text": "telegraph lines expansion 1844",
+      "doc_id": "train_87288",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Describes the Magnetic Telegraph Company\u2019s network connections, offices, and reduced transmission rates.",
+      "notes2": "Contains shipping and freight notices for various packets and schooners. Off-topic."
+    },
+    {
+      "query_id": "q63",
+      "query_text": "Dred Scott decision Supreme Court 1857",
+      "doc_id": "train_100322",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Discusses the Kansas slavery controversy and related political developments, but not the decision directly in the visible excerpt.",
+      "notes2": "Explicitly discusses the ruling of the judges that the plaintiff, Dred Scott, is a slave and that the act was void. Highly relevant to the Supreme Court decision."
+    },
+    {
+      "query_id": "q63",
+      "query_text": "Dred Scott decision Supreme Court 1857",
+      "doc_id": "train_101729",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Describes a church controversy triggered by a clergyman's views on the Dred Scott decision.",
+      "notes2": "Discusses a Supreme Court decision regarding a military commission and reconstruction. Off-topic."
+    },
+    {
+      "query_id": "q63",
+      "query_text": "Dred Scott decision Supreme Court 1857",
+      "doc_id": "train_102622",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Discusses Stephen A. Douglas, territorial sovereignty, and political questions related to the period, but the visible excerpt does not directly discuss the decision.",
+      "notes2": "Reports on market news, weather, and a Kansas act abolishing slavery. Off-topic to the Dred Scott decision."
+    },
+    {
+      "query_id": "q63",
+      "query_text": "Dred Scott decision Supreme Court 1857",
+      "doc_id": "train_105093",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Concerns a separate Vermont Supreme Court case about the constitutionality of a liquor law.",
+      "notes2": "Details a political resolution affirming the equal right to settle with property in the Territories under the decision of the Supreme Court, in the Dred Scott case. Highly relevant."
+    },
+    {
+      "query_id": "q63",
+      "query_text": "Dred Scott decision Supreme Court 1857",
+      "doc_id": "train_12241",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Concerns a shop relocation and unrelated legal notices.",
+      "notes2": "Details a resolution by the Democratic State Convention of Pennsylvania endorsing the recent decision of the Supreme Court of the United States, in the case of Dred Scott vs. John F. A. Sandford. Highly relevant."
+    },
+    {
+      "query_id": "q63",
+      "query_text": "Dred Scott decision Supreme Court 1857",
+      "doc_id": "train_126039",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Discusses Stephen A. Douglas's position on the decision and its implications for slavery in the territories.",
+      "notes2": "Discusses Mr. Douglas's political actions regarding the territories of California, New Mexico, and Utah. Off-topic."
+    },
+    {
+      "query_id": "q63",
+      "query_text": "Dred Scott decision Supreme Court 1857",
+      "doc_id": "train_147586",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Concerns an unrelated Texas court case.",
+      "notes2": "An advertisement for a book providing a historical and legal examination of the decision of the Supreme Court of the United States in the Dred Scott case. Highly relevant."
+    },
+    {
+      "query_id": "q63",
+      "query_text": "Dred Scott decision Supreme Court 1857",
+      "doc_id": "train_154450",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Discusses a Supreme Court decision and its political consequences, but the excerpt does not clearly identify it as the Dred Scott case.",
+      "notes2": "Reports the resignation of Judge Curtis, noting he was one of the Judges who dissented from the decision of the Supreme Court in the famous Dred Scott case. Highly relevant."
+    },
+    {
+      "query_id": "q63",
+      "query_text": "Dred Scott decision Supreme Court 1857",
+      "doc_id": "train_79641",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Reports a political convention's endorsement of the principles of the Dred Scott decision.",
+      "notes2": "Details a decision by the Supreme Court of Vermont regarding the constitutionality of a liquor law. Off-topic."
+    },
+    {
+      "query_id": "q63",
+      "query_text": "Dred Scott decision Supreme Court 1857",
+      "doc_id": "train_85979",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Contains the Court's reasoning about citizenship and explicitly discusses Dred Scott's circumstances in 1844.",
+      "notes2": "Discusses a trial decision and a ruling by the Supreme Court at Tyler, Texas. Off-topic."
+    },
+    {
+      "query_id": "q63",
+      "query_text": "Dred Scott decision Supreme Court 1857",
+      "doc_id": "train_86580",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Reports a correction concerning a speech about the Dred Scott decision and the Supreme Court's ruling.",
+      "notes2": "Contains a shop relocation notice and a legal notice for the Court of Pleas and Quarter Sessions in North Carolina. Off-topic."
+    },
+    {
+      "query_id": "q63",
+      "query_text": "Dred Scott decision Supreme Court 1857",
+      "doc_id": "train_90192",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Concerns estate settlements in an orphan's court.",
+      "notes2": "Provides a summary of the Chief Justice's opinion that the African race was not intended to be included as citizens in the constitution, concluding that Dred Scott is not a citizen of Missouri and cannot sue in United States courts. Highly relevant."
+    },
+    {
+      "query_id": "q63",
+      "query_text": "Dred Scott decision Supreme Court 1857",
+      "doc_id": "train_93970",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Directly discusses a sermon criticizing the Supreme Court's judgment in the Dred Scott case.",
+      "notes2": "Contains legal notices for the settlement of estates in the Orphans Court. Off-topic."
+    },
+    {
+      "query_id": "q67",
+      "query_text": "Know Nothing party nativism 1855",
+      "doc_id": "train_126104",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Despite severe OCR corruption, the readable text explicitly refers to the Know-Nothing organization and political affiliation.",
+      "notes2": "Mentions a Republican State Convention resolution condemning sectionalism. Off-topic."
+    },
+    {
+      "query_id": "q67",
+      "query_text": "Know Nothing party nativism 1855",
+      "doc_id": "train_132253",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Directly compares the Know-Nothing Party with Republicans and discusses its relationship to foreign-born citizens.",
+      "notes2": "Discusses South Carolina secession and uses the phrase we know nothing in a literal sense rather than referring to the political party. Off-topic."
+    },
+    {
+      "query_id": "q67",
+      "query_text": "Know Nothing party nativism 1855",
+      "doc_id": "train_151998",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Discusses elections, Republicans, Democrats, and sectional tensions, but does not clearly address the Know Nothing Party or nativism.",
+      "notes2": "Features a section titled KNOW NOTHINGS EXPOSED, which reveals the secret oaths, grips, and passwords of the dark lantern party and details a first degree council ritual. Highly relevant."
+    },
+    {
+      "query_id": "q67",
+      "query_text": "Know Nothing party nativism 1855",
+      "doc_id": "train_16220",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Discusses older Republican and Federalist political arguments, with no clear connection to the query.",
+      "notes2": "Contrasts the Republican party with the Norths Know-Nothing party, explicitly noting its support for intelligent foreign elements like German and Irish citizens over nativist policies. Highly relevant."
+    },
+    {
+      "query_id": "q67",
+      "query_text": "Know Nothing party nativism 1855",
+      "doc_id": "train_17823",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Criticizes Whig arguments about government expenditure, unrelated to the query.",
+      "notes2": "Discusses Democratic triumphs in local Iowa elections against the secret oath-bound Know Nothing order. Highly relevant."
+    },
+    {
+      "query_id": "q67",
+      "query_text": "Know Nothing party nativism 1855",
+      "doc_id": "train_214",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Discusses Federalists and regional political tensions, without a clear connection to the Know Nothing Party.",
+      "notes2": "Criticizes the Know Nothings for employing the law to disarm citizens and mentions Know Nothing bullies and the Plug Uglies. Highly relevant to the party's political tactics."
+    },
+    {
+      "query_id": "q67",
+      "query_text": "Know Nothing party nativism 1855",
+      "doc_id": "train_44352",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Explicitly discusses nativism and the political opposition to it.",
+      "notes2": "Details election prospects for Republicans and Democrats and mentions the loss of slavery. Off-topic."
+    },
+    {
+      "query_id": "q67",
+      "query_text": "Know Nothing party nativism 1855",
+      "doc_id": "train_79835",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Explicitly exposes the Know Nothing organization, including its secret oaths, grips, passwords, and initiation ritual.",
+      "notes2": "Praises political leaders like Col. King and mentions the battle cry of Pierce, King, and Reid. Off-topic."
+    },
+    {
+      "query_id": "q67",
+      "query_text": "Know Nothing party nativism 1855",
+      "doc_id": "train_84097",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Explicitly mentions Know-Nothing ministers and editors defending a mob, illustrating the party's social and political role.",
+      "notes2": "Discusses legislative voting records of the Van Buren party. Off-topic."
+    },
+    {
+      "query_id": "q67",
+      "query_text": "Know Nothing party nativism 1855",
+      "doc_id": "train_95975",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Discusses a Whig convention and presidential nomination disputes, without a clear connection to the Know Nothing Party.",
+      "notes2": "Discusses politicians being misled by the New Know-Nothings and someone being indignant at being associated with the New-Know-Nothing party. Highly relevant."
+    },
+    {
+      "query_id": "q73",
+      "query_text": "Gettysburg battle casualties 1863",
+      "doc_id": "train_129391",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "The OCR is severely corrupted, but the passage appears to mention July 3, 1863 and military events. The visible text does not establish a clear connection to Gettysburg casualties.",
+      "notes2": "Heavily garbled text snippet mentioning July 3, 1863, and prisoner exchanges, but does not provide Gettysburg battle casualties."
+    },
+    {
+      "query_id": "q73",
+      "query_text": "Gettysburg battle casualties 1863",
+      "doc_id": "train_142882",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Describes a separate engagement near Monroe Station, Missouri.",
+      "notes2": "Directly addresses the aftermath of Gettysburg, specifically Henry Ward Beecher's stirring protest against the \"neglect of the Confederate dead at Gettysburg by the government,\" describing exposed remains and shallow graves of the Southern slain on the battlefield."
+    },
+    {
+      "query_id": "q73",
+      "query_text": "Gettysburg battle casualties 1863",
+      "doc_id": "train_146666",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Mentions Lincoln's actions after Gettysburg, but focuses on conscription and political unrest rather than the battle's casualties.",
+      "notes2": "Reports casualties for the Thirty-Sixth Regiment at Jackson, Mississippi."
+    },
+    {
+      "query_id": "q73",
+      "query_text": "Gettysburg battle casualties 1863",
+      "doc_id": "train_158728",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Explicitly discusses the neglect and exposed remains of Confederate dead at Gettysburg, directly addressing the aftermath and treatment of battle casualties.",
+      "notes2": "Local court and legal notices from Allegany County."
+    },
+    {
+      "query_id": "q75",
+      "query_text": "Lincoln assassination 1865",
+      "doc_id": "train_139017",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Reports testimony in the assassination trial, including evidence concerning John Wilkes Booth and Ford\u2019s Theatre.",
+      "notes2": "Describes the funeral procession and aftermath following the assassination of a French royal (His Royal Highness / Mr. Perceval context), not Lincoln."
+    },
+    {
+      "query_id": "q75",
+      "query_text": "Lincoln assassination 1865",
+      "doc_id": "train_143314",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Describes a political group\u2019s actions following Lincoln\u2019s assassination, but focuses on loyalty demonstrations rather than the assassination itself.",
+      "notes2": "A speech by Mr. Brown analyzing northern voting majorities and political sentiment prior to Lincoln's inauguration."
+    },
+    {
+      "query_id": "q75",
+      "query_text": "Lincoln assassination 1865",
+      "doc_id": "train_144860",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Discusses alleged plans to assassinate Confederate President Jefferson Davis, not Lincoln.",
+      "notes2": "Reports on the fallout following the assassination of President Lincoln, specifically detailing how a group of Roxbury men confronted citizens suspected of disloyalty to force them to display the American flag and pledge loyalty."
+    },
+    {
+      "query_id": "q75",
+      "query_text": "Lincoln assassination 1865",
+      "doc_id": "train_145347",
+      "a1": 0,
+      "a2": 1,
+      "notes1": "Discusses Confederate currency, smuggling, and Texas news.",
+      "notes2": "Briefly lists reasons why Mr. Lincoln was nominated for re-election, offering political background but no details about his assassination."
+    },
+    {
+      "query_id": "q75",
+      "query_text": "Lincoln assassination 1865",
+      "doc_id": "train_161647",
+      "a1": 0,
+      "a2": 1,
+      "notes1": "Lists insolvency proceedings and court dates.",
+      "notes2": "Mentions that in 1862 Andrew Johnson was appointed Military Governor of Tennessee by President Lincoln and notes a passing newspaper reference attempting to pin the President's assassination on the Democratic party, but lacks specific details on the event itself."
+    },
+    {
+      "query_id": "q75",
+      "query_text": "Lincoln assassination 1865",
+      "doc_id": "train_164882",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Reports a man falsely claiming to have assassinated Lincoln; relevant to the aftermath, but not the actual assassination or its investigation.",
+      "notes2": "Continuation of insolvency notices and traveler's railway guides out of Baltimore."
+    },
+    {
+      "query_id": "q75",
+      "query_text": "Lincoln assassination 1865",
+      "doc_id": "train_167314",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Includes the heading \u201cWhy Mr. Lincoln was Assassinated,\u201d but the visible passage primarily discusses his re-election rather than the assassination itself.",
+      "notes2": "Reports on the Dred Scott Supreme Court decision, deaths of various politicians, and a local hotel fire."
+    },
+    {
+      "query_id": "q75",
+      "query_text": "Lincoln assassination 1865",
+      "doc_id": "train_88066",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Discusses political and constitutional disputes without a clear connection to the assassination.",
+      "notes2": "Directly covers the trial of conspirators, providing specific testimony from a witness about a boarding house in Washington and an employee at Ford's Theatre stating that Booth occupied box No. 7 where the President was shot."
+    },
+    {
+      "query_id": "q76",
+      "query_text": "Reconstruction acts Congress 1867",
+      "doc_id": "train_115952",
+      "a1": 0,
+      "a2": 1,
+      "notes1": "Concerns state legislative resolutions from an earlier period.",
+      "notes2": "Discusses the executive versus congressional powers over the readmission of rebel states into Congress, providing political context related to reconstruction."
+    },
+    {
+      "query_id": "q76",
+      "query_text": "Reconstruction acts Congress 1867",
+      "doc_id": "train_128810",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Concerns the early secession crisis and recognition of the Confederacy, not Reconstruction legislation.",
+      "notes2": "Explores the political situation in Mississippi following Governor Sharkey's organization and the subsequent passage of the military reconstruction bill."
+    },
+    {
+      "query_id": "q76",
+      "query_text": "Reconstruction acts Congress 1867",
+      "doc_id": "train_136732",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Directly cites the March 2, 1867 Act and its supplementary acts in voter-registration instructions.",
+      "notes2": "Discusses President Lincoln's and President Johnson's plans for reconstruction and congressional power over the readmission of southern states."
+    },
+    {
+      "query_id": "q76",
+      "query_text": "Reconstruction acts Congress 1867",
+      "doc_id": "train_136736",
+      "a1": 2,
+      "a2": 1,
+      "notes1": "Directly describes voter registration under the March 2, 1867 Reconstruction Act and supplementary legislation.",
+      "notes2": "Mentions an act passed on March 2, 1867, establishing the Department of Education, providing background on legislation from that exact date but not the Reconstruction Acts specifically."
+    },
+    {
+      "query_id": "q76",
+      "query_text": "Reconstruction acts Congress 1867",
+      "doc_id": "train_147818",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Discusses the Military Reconstruction Bill, supplementary legislation, suffrage provisions, and congressional proceedings.",
+      "notes2": "Discusses federal debt payments and an 1836 act regarding the District of Columbia."
+    },
+    {
+      "query_id": "q76",
+      "query_text": "Reconstruction acts Congress 1867",
+      "doc_id": "train_148740",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Directly discusses a Supreme Court challenge to the constitutionality of the Reconstruction Bill.",
+      "notes2": "Details joint resolutions regarding military property losses and transportation of provisions, approved in March 1867."
+    },
+    {
+      "query_id": "q76",
+      "query_text": "Reconstruction acts Congress 1867",
+      "doc_id": "train_150490",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Discusses proposed congressional measures to reconstruct Southern governments, but not clearly the specific 1867 Acts.",
+      "notes2": "Relates to an 1863 act continuing the charter of Washington city and public resolution land provisions."
+    },
+    {
+      "query_id": "q76",
+      "query_text": "Reconstruction acts Congress 1867",
+      "doc_id": "train_154494",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Reports congressional proposals concerning Reconstruction and voting rights, but does not clearly discuss the enacted 1867 Acts.",
+      "notes2": "Discusses Senate proceedings referencing the application of the Military Reconstruction bill and suffrage rules under Senator Wilson."
+    },
+    {
+      "query_id": "q76",
+      "query_text": "Reconstruction acts Congress 1867",
+      "doc_id": "train_156025",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Explicitly discusses Reconstruction Acts and the conditions imposed on Southern states for congressional representation.",
+      "notes2": "Discusses an 1836 land distribution bill and the Compromise Act."
+    },
+    {
+      "query_id": "q76",
+      "query_text": "Reconstruction acts Congress 1867",
+      "doc_id": "train_158407",
+      "a1": 1,
+      "a2": 2,
+      "notes1": "Discusses congressional Reconstruction Committee proceedings on restoring Southern states, but does not directly identify the 1867 Acts.",
+      "notes2": "Details voter registration instructions for Charleston wards under the Act of Congress passed March 2, 1867, providing efficient government for the rebel states."
+    },
+    {
+      "query_id": "q76",
+      "query_text": "Reconstruction acts Congress 1867",
+      "doc_id": "train_164952",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Discusses congressional authority over readmission of Southern states and conflict with President Johnson, but not specifically the 1867 Acts.",
+      "notes2": "Details 19th-century House resolutions and rules concerning slavery petitions and the abolition of slavery in the District of Columbia."
+    },
+    {
+      "query_id": "q76",
+      "query_text": "Reconstruction acts Congress 1867",
+      "doc_id": "train_164966",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Discusses congressional versus presidential authority over Reconstruction without clearly addressing the 1867 legislation itself.",
+      "notes2": "Authorizes surveys for a ship canal around the falls of the Ohio river, referencing acts from June 1866 and March 1867."
+    },
+    {
+      "query_id": "q76",
+      "query_text": "Reconstruction acts Congress 1867",
+      "doc_id": "train_166644",
+      "a1": 0,
+      "a2": 1,
+      "notes1": "Contains unrelated congressional resolutions and administrative legislation.",
+      "notes2": "Mentions a legal challenge testing the constitutionality of the Reconstruction Bill in the U.S. Supreme Court by the State of Mississippi."
+    },
+    {
+      "query_id": "q76",
+      "query_text": "Reconstruction acts Congress 1867",
+      "doc_id": "train_168372",
+      "a1": 0,
+      "a2": 1,
+      "notes1": "Contains congressional legislation from 1867, but the visible acts concern education and other matters, not Reconstruction.",
+      "notes2": "Discusses the Republican party's plan of reconstruction and the readmission of southern territories."
+    },
+    {
+      "query_id": "q76",
+      "query_text": "Reconstruction acts Congress 1867",
+      "doc_id": "train_30125",
+      "a1": 0,
+      "a2": 1,
+      "notes1": "Discusses unrelated congressional measures concerning currency and public lands.",
+      "notes2": "Reports on congressional resolutions calling for the impeachment of the President, provision of a government administration, and means for reconstructing rebellious states."
+    },
+    {
+      "query_id": "q76",
+      "query_text": "Reconstruction acts Congress 1867",
+      "doc_id": "train_30912",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Discusses federal debt and an 1836 congressional act, unrelated to Reconstruction.",
+      "notes2": "Discusses the conditions placed on states like Virginia, Mississippi, and Texas to gain representation in Congress under the late reconstruction acts."
+    },
+    {
+      "query_id": "q76",
+      "query_text": "Reconstruction acts Congress 1867",
+      "doc_id": "train_98711",
+      "a1": 0,
+      "a2": 2,
+      "notes1": "Concerns earlier Democratic Party positions on slavery and state admission.",
+      "notes2": "Details a meeting of the Reconstruction Committee discussing the restoration of South Carolina and Arkansas and the uniformity of future state constitutions on education and suffrage."
+    },
+    {
+      "query_id": "q79",
+      "query_text": "Morrill Land Grant colleges 1862",
+      "doc_id": "train_106449",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Explicitly describes a newly established agricultural college with 700\u2013800 acres attached and its role in educating farmers. This is strongly relevant to the query\u2019s subject, although the excerpt does not establish a direct link to the Morrill Act.",
+      "notes2": "Financial market reports from New York and Baltimore in January 1863."
+    },
+    {
+      "query_id": "q79",
+      "query_text": "Morrill Land Grant colleges 1862",
+      "doc_id": "train_142556",
+      "a1": 0,
+      "a2": 1,
+      "notes1": "Reports on General Grant and the Battle of Fort Donelson, unrelated to the query.",
+      "notes2": "Details legislative land reservations for colleges, academies, and schools across various states and territories, offering relevant context on educational land allocations."
+    },
+    {
+      "query_id": "q79",
+      "query_text": "Morrill Land Grant colleges 1862",
+      "doc_id": "train_33461",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Discusses the sale of seminary lands under earlier state legislation. This is related to educational land policy but not specifically the 1862 Morrill Act.",
+      "notes2": "Chancery court land sales notices in Obion County, Tennessee."
+    },
+    {
+      "query_id": "q79",
+      "query_text": "Morrill Land Grant colleges 1862",
+      "doc_id": "train_70047",
+      "a1": 1,
+      "a2": 0,
+      "notes1": "Describes a Western Military Institute and its college-like organization, but does not establish a connection to the Morrill Act.",
+      "notes2": "School opening announcements and public sales of school lands in Illinois from 1833."
+    },
+    {
+      "query_id": "q79",
+      "query_text": "Morrill Land Grant colleges 1862",
+      "doc_id": "train_79424",
+      "a1": 0,
+      "a2": 1,
+      "notes1": "Contains a house-sale notice and a private-school announcement, unrelated to land-grant colleges.",
+      "notes2": "Describes the organization of state learning institutions, specifically mentioning the establishment of an agricultural college located near the capital with several hundred acres of land, providing relevant background context on early agricultural colleges."
+    },
+    {
+      "query_id": "q79",
+      "query_text": "Morrill Land Grant colleges 1862",
+      "doc_id": "train_8169",
+      "a1": 2,
+      "a2": 0,
+      "notes1": "Directly discusses land reservations for colleges and academies, quantifies the acreage reserved for education, and explains their value.",
+      "notes2": "A commercial college announcement and land listing in Memphis, unrelated to the 1862 Morrill Act."
+    }
+  ],
+  "judgments": [
+    {
+      "query_id": "q1",
+      "doc_id": "train_103173",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q1",
+      "doc_id": "train_104621",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q1",
+      "doc_id": "train_114894",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q1",
+      "doc_id": "train_120078",
+      "a1": 0,
+      "a2": 1,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q1",
+      "doc_id": "train_156674",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q1",
+      "doc_id": "train_1586",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q1",
+      "doc_id": "train_20244",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q1",
+      "doc_id": "train_27780",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q1",
+      "doc_id": "train_32288",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q1",
+      "doc_id": "train_33814",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q1",
+      "doc_id": "train_3849",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q1",
+      "doc_id": "train_4100",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q1",
+      "doc_id": "train_72634",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q1",
+      "doc_id": "train_81341",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q1",
+      "doc_id": "train_86158",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q1",
+      "doc_id": "train_87302",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q1",
+      "doc_id": "train_91325",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q1",
+      "doc_id": "train_94745",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q5",
+      "doc_id": "train_101501",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q5",
+      "doc_id": "train_103895",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q5",
+      "doc_id": "train_116696",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q5",
+      "doc_id": "train_15237",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q5",
+      "doc_id": "train_170422",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q5",
+      "doc_id": "train_19068",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q5",
+      "doc_id": "train_22838",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q5",
+      "doc_id": "train_25763",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q5",
+      "doc_id": "train_30321",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q5",
+      "doc_id": "train_34547",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q5",
+      "doc_id": "train_35970",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q5",
+      "doc_id": "train_37297",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q5",
+      "doc_id": "train_43206",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q5",
+      "doc_id": "train_44039",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q5",
+      "doc_id": "train_54576",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q5",
+      "doc_id": "train_94693",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q6",
+      "doc_id": "train_103447",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q6",
+      "doc_id": "train_10687",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q6",
+      "doc_id": "train_107119",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q6",
+      "doc_id": "train_114756",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q6",
+      "doc_id": "train_120406",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q6",
+      "doc_id": "train_122698",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q6",
+      "doc_id": "train_143838",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q6",
+      "doc_id": "train_156374",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q6",
+      "doc_id": "train_160339",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q6",
+      "doc_id": "train_16720",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q6",
+      "doc_id": "train_36059",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q6",
+      "doc_id": "train_3759",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q6",
+      "doc_id": "train_37909",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q6",
+      "doc_id": "train_45058",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q6",
+      "doc_id": "train_5097",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q6",
+      "doc_id": "train_55684",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q6",
+      "doc_id": "train_66066",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q6",
+      "doc_id": "train_68821",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q6",
+      "doc_id": "train_73241",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q6",
+      "doc_id": "train_83497",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q6",
+      "doc_id": "train_93366",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q9",
+      "doc_id": "train_105428",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q9",
+      "doc_id": "train_106663",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q9",
+      "doc_id": "train_124285",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q9",
+      "doc_id": "train_19126",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q9",
+      "doc_id": "train_22431",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q9",
+      "doc_id": "train_24242",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q9",
+      "doc_id": "train_32224",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q9",
+      "doc_id": "train_346",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q9",
+      "doc_id": "train_34964",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q9",
+      "doc_id": "train_37395",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q9",
+      "doc_id": "train_39141",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q9",
+      "doc_id": "train_39933",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q9",
+      "doc_id": "train_41224",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q9",
+      "doc_id": "train_42915",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q9",
+      "doc_id": "train_617",
+      "a1": 0,
+      "a2": 1,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q9",
+      "doc_id": "train_70562",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q9",
+      "doc_id": "train_93763",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q9",
+      "doc_id": "train_95103",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q11",
+      "doc_id": "train_131387",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q11",
+      "doc_id": "train_131404",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q11",
+      "doc_id": "train_131407",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q11",
+      "doc_id": "train_131411",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q11",
+      "doc_id": "train_13240",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q11",
+      "doc_id": "train_142650",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q11",
+      "doc_id": "train_162173",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q11",
+      "doc_id": "train_164766",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q11",
+      "doc_id": "train_170428",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q11",
+      "doc_id": "train_27981",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q11",
+      "doc_id": "train_37931",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q11",
+      "doc_id": "train_38925",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q11",
+      "doc_id": "train_483",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q11",
+      "doc_id": "train_50518",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q11",
+      "doc_id": "train_51664",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q11",
+      "doc_id": "train_52024",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q11",
+      "doc_id": "train_6220",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q11",
+      "doc_id": "train_7695",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q11",
+      "doc_id": "train_87374",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q11",
+      "doc_id": "train_8763",
+      "a1": 0,
+      "a2": 1,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q11",
+      "doc_id": "train_94487",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "train_101170",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "train_124673",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "train_1329",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "train_133676",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "train_136673",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "train_147844",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "train_1655",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "train_171465",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "train_21155",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "train_29464",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "train_35203",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "train_35674",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "train_3733",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "train_5072",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "train_51594",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "train_6393",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "train_66628",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "train_6774",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "train_6910",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "train_72398",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "train_7882",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "train_89299",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "train_908",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "train_985",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "train_100897",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "train_109555",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "train_11390",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "train_114488",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "train_114869",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "train_11844",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "train_124821",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "train_127373",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "train_135315",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "train_137143",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "train_143665",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "train_153006",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "train_157788",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "train_157791",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "train_2503",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "train_3601",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "train_40558",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "train_40607",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "train_628",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "train_67767",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "train_70102",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "train_74252",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "train_7461",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "train_74850",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "train_88848",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "train_9443",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "train_104781",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "train_125929",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "train_13042",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "train_136673",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "train_144860",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "train_148168",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "train_155877",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "train_15690",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "train_162626",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "train_164998",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "train_171407",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "train_2307",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "train_30072",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "train_32224",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "train_34811",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "train_35835",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "train_56851",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "train_69646",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "train_77477",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "train_82097",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "train_8255",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "train_82710",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "train_85282",
+      "a1": 0,
+      "a2": 1,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "train_85893",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "train_908",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "train_95103",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "train_98747",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q22",
+      "doc_id": "train_10062",
+      "a1": 0,
+      "a2": 1,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q22",
+      "doc_id": "train_124753",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q22",
+      "doc_id": "train_135345",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q22",
+      "doc_id": "train_142902",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q22",
+      "doc_id": "train_1573",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q22",
+      "doc_id": "train_158067",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q22",
+      "doc_id": "train_160721",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q22",
+      "doc_id": "train_1859",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q22",
+      "doc_id": "train_19580",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q22",
+      "doc_id": "train_19588",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q22",
+      "doc_id": "train_32049",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q22",
+      "doc_id": "train_40195",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q22",
+      "doc_id": "train_5179",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q22",
+      "doc_id": "train_58586",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q22",
+      "doc_id": "train_658",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q22",
+      "doc_id": "train_66543",
+      "a1": 0,
+      "a2": 1,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q22",
+      "doc_id": "train_7973",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q25",
+      "doc_id": "train_10036",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q25",
+      "doc_id": "train_10054",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q25",
+      "doc_id": "train_11441",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q25",
+      "doc_id": "train_122796",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q25",
+      "doc_id": "train_144860",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q25",
+      "doc_id": "train_15690",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q25",
+      "doc_id": "train_1600",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q25",
+      "doc_id": "train_1932",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q25",
+      "doc_id": "train_38010",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q25",
+      "doc_id": "train_51983",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q25",
+      "doc_id": "train_65773",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q25",
+      "doc_id": "train_6666",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q25",
+      "doc_id": "train_6675",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q25",
+      "doc_id": "train_7844",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q25",
+      "doc_id": "train_9342",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q57",
+      "doc_id": "train_151509",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q57",
+      "doc_id": "train_156561",
+      "a1": 0,
+      "a2": 1,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q57",
+      "doc_id": "train_41773",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q57",
+      "doc_id": "train_44388",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q57",
+      "doc_id": "train_46390",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q57",
+      "doc_id": "train_51567",
+      "a1": 0,
+      "a2": 1,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q57",
+      "doc_id": "train_52671",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q57",
+      "doc_id": "train_53110",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q57",
+      "doc_id": "train_54374",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q57",
+      "doc_id": "train_55717",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q57",
+      "doc_id": "train_57065",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q57",
+      "doc_id": "train_57566",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q57",
+      "doc_id": "train_57908",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q57",
+      "doc_id": "train_58951",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q57",
+      "doc_id": "train_59305",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q57",
+      "doc_id": "train_60004",
+      "a1": 0,
+      "a2": 1,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q57",
+      "doc_id": "train_60989",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q57",
+      "doc_id": "train_61000",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q57",
+      "doc_id": "train_65812",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q57",
+      "doc_id": "train_65815",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q57",
+      "doc_id": "train_66252",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q57",
+      "doc_id": "train_66851",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q57",
+      "doc_id": "train_70181",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q57",
+      "doc_id": "train_70198",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q57",
+      "doc_id": "train_70202",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q57",
+      "doc_id": "train_72111",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q57",
+      "doc_id": "train_72213",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q57",
+      "doc_id": "train_7638",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q34",
+      "doc_id": "train_101141",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q34",
+      "doc_id": "train_104005",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q34",
+      "doc_id": "train_108819",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q34",
+      "doc_id": "train_109618",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q34",
+      "doc_id": "train_117180",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q34",
+      "doc_id": "train_117358",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q34",
+      "doc_id": "train_117509",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q34",
+      "doc_id": "train_120998",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q34",
+      "doc_id": "train_121011",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q34",
+      "doc_id": "train_143621",
+      "a1": 0,
+      "a2": 1,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q34",
+      "doc_id": "train_161667",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q34",
+      "doc_id": "train_161685",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q34",
+      "doc_id": "train_24449",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q34",
+      "doc_id": "train_42947",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q34",
+      "doc_id": "train_43020",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q34",
+      "doc_id": "train_66468",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q34",
+      "doc_id": "train_66470",
+      "a1": 0,
+      "a2": 1,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q34",
+      "doc_id": "train_79570",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q34",
+      "doc_id": "train_79729",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q34",
+      "doc_id": "train_80931",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q34",
+      "doc_id": "train_87791",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q34",
+      "doc_id": "train_87866",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q34",
+      "doc_id": "train_99971",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q35",
+      "doc_id": "train_10825",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q35",
+      "doc_id": "train_13050",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q35",
+      "doc_id": "train_15409",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q35",
+      "doc_id": "train_23574",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q35",
+      "doc_id": "train_27917",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q35",
+      "doc_id": "train_27922",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q35",
+      "doc_id": "train_30913",
+      "a1": 0,
+      "a2": 1,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q35",
+      "doc_id": "train_33915",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q35",
+      "doc_id": "train_33932",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q35",
+      "doc_id": "train_35856",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q35",
+      "doc_id": "train_35864",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q35",
+      "doc_id": "train_35919",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q35",
+      "doc_id": "train_39419",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q35",
+      "doc_id": "train_39623",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q35",
+      "doc_id": "train_39637",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q35",
+      "doc_id": "train_49852",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q35",
+      "doc_id": "train_51855",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q35",
+      "doc_id": "train_53071",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q35",
+      "doc_id": "train_59305",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q35",
+      "doc_id": "train_66502",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q35",
+      "doc_id": "train_68604",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q35",
+      "doc_id": "train_9467",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "train_10402",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "train_118457",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "train_13624",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "train_15544",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "train_26099",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "train_26268",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "train_37252",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "train_37314",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "train_37870",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "train_38188",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "train_38750",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "train_44869",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "train_45094",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "train_52458",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "train_53987",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "train_56396",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "train_59231",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "train_64454",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "train_67220",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "train_90906",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "train_91086",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "train_96349",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "train_96737",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "train_105901",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "train_108263",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "train_111324",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "train_120746",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "train_25553",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "train_25976",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "train_25992",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "train_26032",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "train_26119",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "train_34102",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "train_36476",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "train_42609",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "train_42620",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "train_42971",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "train_43998",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "train_46064",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "train_52486",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "train_54408",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "train_58424",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "train_63973",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "train_69180",
+      "a1": 0,
+      "a2": 1,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "train_69547",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "train_71194",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "train_71221",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "train_73101",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "train_73932",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "train_74700",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "train_81730",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "train_96326",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q56",
+      "doc_id": "train_108509",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q56",
+      "doc_id": "train_108529",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q56",
+      "doc_id": "train_111637",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q56",
+      "doc_id": "train_112296",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q56",
+      "doc_id": "train_115952",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q56",
+      "doc_id": "train_117339",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q56",
+      "doc_id": "train_119843",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q56",
+      "doc_id": "train_121924",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q56",
+      "doc_id": "train_133056",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q56",
+      "doc_id": "train_134559",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q56",
+      "doc_id": "train_136972",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q56",
+      "doc_id": "train_170428",
+      "a1": 0,
+      "a2": 1,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q56",
+      "doc_id": "train_27711",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q56",
+      "doc_id": "train_53154",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q56",
+      "doc_id": "train_53157",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q56",
+      "doc_id": "train_5438",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q56",
+      "doc_id": "train_54677",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q56",
+      "doc_id": "train_57015",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q56",
+      "doc_id": "train_59809",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q56",
+      "doc_id": "train_67496",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q56",
+      "doc_id": "train_70098",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q56",
+      "doc_id": "train_70374",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q56",
+      "doc_id": "train_87288",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q56",
+      "doc_id": "train_87293",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q63",
+      "doc_id": "train_100322",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q63",
+      "doc_id": "train_101729",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q63",
+      "doc_id": "train_102622",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q63",
+      "doc_id": "train_105093",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q63",
+      "doc_id": "train_12241",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q63",
+      "doc_id": "train_124285",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q63",
+      "doc_id": "train_125622",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q63",
+      "doc_id": "train_126039",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q63",
+      "doc_id": "train_147586",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q63",
+      "doc_id": "train_154450",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q63",
+      "doc_id": "train_161647",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q63",
+      "doc_id": "train_79641",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q63",
+      "doc_id": "train_83387",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q63",
+      "doc_id": "train_85979",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q63",
+      "doc_id": "train_85998",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q63",
+      "doc_id": "train_86018",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q63",
+      "doc_id": "train_86580",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q63",
+      "doc_id": "train_90192",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q63",
+      "doc_id": "train_91482",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q63",
+      "doc_id": "train_93970",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q67",
+      "doc_id": "train_102234",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q67",
+      "doc_id": "train_105955",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q67",
+      "doc_id": "train_126104",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q67",
+      "doc_id": "train_132253",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q67",
+      "doc_id": "train_151998",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q67",
+      "doc_id": "train_16220",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q67",
+      "doc_id": "train_172292",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q67",
+      "doc_id": "train_17823",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q67",
+      "doc_id": "train_214",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q67",
+      "doc_id": "train_31997",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q67",
+      "doc_id": "train_44352",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q67",
+      "doc_id": "train_56413",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q67",
+      "doc_id": "train_58295",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q67",
+      "doc_id": "train_79613",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q67",
+      "doc_id": "train_79835",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q67",
+      "doc_id": "train_84097",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q67",
+      "doc_id": "train_89678",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q67",
+      "doc_id": "train_95975",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q67",
+      "doc_id": "train_96055",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q73",
+      "doc_id": "train_111367",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q73",
+      "doc_id": "train_111384",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q73",
+      "doc_id": "train_129391",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q73",
+      "doc_id": "train_132441",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q73",
+      "doc_id": "train_142882",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q73",
+      "doc_id": "train_145230",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q73",
+      "doc_id": "train_146666",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q73",
+      "doc_id": "train_147163",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q73",
+      "doc_id": "train_148256",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q73",
+      "doc_id": "train_156640",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q73",
+      "doc_id": "train_156872",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q73",
+      "doc_id": "train_158534",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q73",
+      "doc_id": "train_158728",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q73",
+      "doc_id": "train_160869",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q73",
+      "doc_id": "train_161209",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q73",
+      "doc_id": "train_161435",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q73",
+      "doc_id": "train_161476",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q73",
+      "doc_id": "train_161679",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q73",
+      "doc_id": "train_165002",
+      "a1": 1,
+      "a2": 1,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q73",
+      "doc_id": "train_166285",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q73",
+      "doc_id": "train_26579",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q73",
+      "doc_id": "train_2899",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q73",
+      "doc_id": "train_58680",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q73",
+      "doc_id": "train_7000",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q73",
+      "doc_id": "train_70132",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q73",
+      "doc_id": "train_7917",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q75",
+      "doc_id": "train_107725",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q75",
+      "doc_id": "train_129676",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q75",
+      "doc_id": "train_134318",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q75",
+      "doc_id": "train_139017",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q75",
+      "doc_id": "train_143314",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q75",
+      "doc_id": "train_144860",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q75",
+      "doc_id": "train_145347",
+      "a1": 0,
+      "a2": 1,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q75",
+      "doc_id": "train_152830",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q75",
+      "doc_id": "train_158197",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q75",
+      "doc_id": "train_158534",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q75",
+      "doc_id": "train_161647",
+      "a1": 0,
+      "a2": 1,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q75",
+      "doc_id": "train_161667",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q75",
+      "doc_id": "train_164882",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q75",
+      "doc_id": "train_165547",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q75",
+      "doc_id": "train_167314",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q75",
+      "doc_id": "train_167491",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q75",
+      "doc_id": "train_171087",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q75",
+      "doc_id": "train_18694",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q75",
+      "doc_id": "train_6959",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q75",
+      "doc_id": "train_8308",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q75",
+      "doc_id": "train_86018",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q75",
+      "doc_id": "train_86137",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q75",
+      "doc_id": "train_88066",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q75",
+      "doc_id": "train_96086",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q76",
+      "doc_id": "train_115952",
+      "a1": 0,
+      "a2": 1,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q76",
+      "doc_id": "train_128810",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q76",
+      "doc_id": "train_136732",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q76",
+      "doc_id": "train_136736",
+      "a1": 2,
+      "a2": 1,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q76",
+      "doc_id": "train_136765",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q76",
+      "doc_id": "train_140216",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q76",
+      "doc_id": "train_142077",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q76",
+      "doc_id": "train_142091",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q76",
+      "doc_id": "train_147818",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q76",
+      "doc_id": "train_148740",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q76",
+      "doc_id": "train_150490",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q76",
+      "doc_id": "train_152265",
+      "a1": 2,
+      "a2": 2,
+      "mean": 2.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q76",
+      "doc_id": "train_154494",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q76",
+      "doc_id": "train_156025",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q76",
+      "doc_id": "train_158407",
+      "a1": 1,
+      "a2": 2,
+      "mean": 1.5,
+      "binarized": true
+    },
+    {
+      "query_id": "q76",
+      "doc_id": "train_164952",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q76",
+      "doc_id": "train_164966",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q76",
+      "doc_id": "train_166644",
+      "a1": 0,
+      "a2": 1,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q76",
+      "doc_id": "train_168372",
+      "a1": 0,
+      "a2": 1,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q76",
+      "doc_id": "train_22909",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q76",
+      "doc_id": "train_24322",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q76",
+      "doc_id": "train_30125",
+      "a1": 0,
+      "a2": 1,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q76",
+      "doc_id": "train_30912",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q76",
+      "doc_id": "train_84214",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q76",
+      "doc_id": "train_88033",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q76",
+      "doc_id": "train_98711",
+      "a1": 0,
+      "a2": 2,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q79",
+      "doc_id": "train_101675",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q79",
+      "doc_id": "train_104362",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q79",
+      "doc_id": "train_106449",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q79",
+      "doc_id": "train_122977",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q79",
+      "doc_id": "train_142556",
+      "a1": 0,
+      "a2": 1,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q79",
+      "doc_id": "train_143638",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q79",
+      "doc_id": "train_143648",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q79",
+      "doc_id": "train_148168",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q79",
+      "doc_id": "train_158652",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q79",
+      "doc_id": "train_161143",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q79",
+      "doc_id": "train_162763",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q79",
+      "doc_id": "train_170873",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q79",
+      "doc_id": "train_22956",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q79",
+      "doc_id": "train_33461",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q79",
+      "doc_id": "train_34015",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q79",
+      "doc_id": "train_45422",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q79",
+      "doc_id": "train_57987",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q79",
+      "doc_id": "train_70047",
+      "a1": 1,
+      "a2": 0,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q79",
+      "doc_id": "train_79186",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q79",
+      "doc_id": "train_79424",
+      "a1": 0,
+      "a2": 1,
+      "mean": 0.5,
+      "binarized": false
+    },
+    {
+      "query_id": "q79",
+      "doc_id": "train_8169",
+      "a1": 2,
+      "a2": 0,
+      "mean": 1.0,
+      "binarized": true
+    },
+    {
+      "query_id": "q79",
+      "doc_id": "train_82746",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    },
+    {
+      "query_id": "q79",
+      "doc_id": "train_96857",
+      "a1": 0,
+      "a2": 0,
+      "mean": 0.0,
+      "binarized": false
+    }
+  ],
+  "exclusion_note": {
+    "excluded_query": "q21",
+    "reason": "Calibration-only per DOUBLE_ANNOTATION_PREP.md Step 0; was erroneously included in annotation pool.",
+    "n_judgments_excluded": 17
+  },
+  "n_queries": 22,
+  "n_judgments": 490,
+  "weighted_kappa_linear": {
+    "point_estimate": 0.289,
+    "method": "linear-weighted, without q21"
+  },
+  "pabak": 0.278
+}

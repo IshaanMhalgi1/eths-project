@@ -1,0 +1,224 @@
+{
+  "v1": {
+    "n_judgments": 158,
+    "n_queries": 10,
+    "queries_judged_by_annotator1": [
+      "q1",
+      "q101",
+      "q14",
+      "q21",
+      "q3",
+      "q31",
+      "q42",
+      "q5",
+      "q71",
+      "q9"
+    ],
+    "queries_judged_by_annotator2": [
+      "q1",
+      "q101",
+      "q14",
+      "q21",
+      "q3",
+      "q31",
+      "q42",
+      "q5",
+      "q71",
+      "q9"
+    ],
+    "queries_judged_by_both": [
+      "q1",
+      "q101",
+      "q14",
+      "q21",
+      "q3",
+      "q31",
+      "q42",
+      "q5",
+      "q71",
+      "q9"
+    ],
+    "queries_only_annotator1": [],
+    "queries_only_annotator2": [],
+    "a2_labels_missing": 0,
+    "stored_kappa": 0.452,
+    "stored_percent_agreement": 63.9,
+    "recomputed_kappa": 0.4520564614261377,
+    "recomputed_observed_agreement": 0.6392405063291139,
+    "recomputed_expected_agreement": 0.3416119211664797,
+    "kappa_reproduces_stored": true,
+    "per_query": {
+      "q1": {
+        "n": 18,
+        "stored_kappa": 0.33333333333333326,
+        "recomputed_kappa": 0.33333333333333326,
+        "observed_agreement": 0.7222222222222222
+      },
+      "q101": {
+        "n": 20,
+        "stored_kappa": 0.3846153846153846,
+        "recomputed_kappa": 0.3846153846153846,
+        "observed_agreement": 0.6
+      },
+      "q14": {
+        "n": 9,
+        "stored_kappa": 0.4130434782608695,
+        "recomputed_kappa": 0.4130434782608695,
+        "observed_agreement": 0.6666666666666666
+      },
+      "q21": {
+        "n": 17,
+        "stored_kappa": -0.01190476190476199,
+        "recomputed_kappa": -0.01190476190476199,
+        "observed_agreement": 0.4117647058823529
+      },
+      "q3": {
+        "n": 20,
+        "stored_kappa": 0.5121951219512195,
+        "recomputed_kappa": 0.5121951219512195,
+        "observed_agreement": 0.7
+      },
+      "q31": {
+        "n": 17,
+        "stored_kappa": 0.3567567567567567,
+        "recomputed_kappa": 0.3567567567567567,
+        "observed_agreement": 0.5882352941176471
+      },
+      "q42": {
+        "n": 20,
+        "stored_kappa": 0.5726495726495726,
+        "recomputed_kappa": 0.5726495726495726,
+        "observed_agreement": 0.75
+      },
+      "q5": {
+        "n": 7,
+        "stored_kappa": 0.3,
+        "recomputed_kappa": 0.3,
+        "observed_agreement": 0.5714285714285714
+      },
+      "q71": {
+        "n": 20,
+        "stored_kappa": 0.38931297709923657,
+        "recomputed_kappa": 0.38931297709923657,
+        "observed_agreement": 0.6
+      },
+      "q9": {
+        "n": 10,
+        "stored_kappa": 0.5121951219512196,
+        "recomputed_kappa": 0.5121951219512196,
+        "observed_agreement": 0.8
+      }
+    },
+    "confusion_matrix": {
+      "matrix": [
+        [
+          41,
+          17,
+          5
+        ],
+        [
+          10,
+          15,
+          17
+        ],
+        [
+          4,
+          4,
+          45
+        ]
+      ],
+      "rows_annotator1": "A1 labels 0,1,2",
+      "cols_annotator2": "A2 labels 0,1,2",
+      "row_sums": [
+        63,
+        42,
+        53
+      ],
+      "col_sums": [
+        55,
+        36,
+        67
+      ]
+    },
+    "weighted_kappa_linear": {
+      "point_estimate": 0.5576107245884948,
+      "ci95_clustered": [
+        0.4535514633558714,
+        0.6374298827129016
+      ],
+      "n_bootstrap": 20000,
+      "seed": 20261011,
+      "per_query": {
+        "q1": {
+          "n": 18,
+          "weighted_kappa": 0.5312500000000001,
+          "unweighted_kappa": 0.33333333333333326
+        },
+        "q101": {
+          "n": 20,
+          "weighted_kappa": 0.4210526315789473,
+          "unweighted_kappa": 0.3846153846153846
+        },
+        "q14": {
+          "n": 9,
+          "weighted_kappa": 0.49056603773584917,
+          "unweighted_kappa": 0.4130434782608695
+        },
+        "q21": {
+          "n": 17,
+          "weighted_kappa": 0.18269230769230774,
+          "unweighted_kappa": -0.01190476190476199
+        },
+        "q3": {
+          "n": 20,
+          "weighted_kappa": 0.6428571428571428,
+          "unweighted_kappa": 0.5121951219512195
+        },
+        "q31": {
+          "n": 17,
+          "weighted_kappa": 0.4925373134328357,
+          "unweighted_kappa": 0.3567567567567567
+        },
+        "q42": {
+          "n": 20,
+          "weighted_kappa": 0.6323529411764706,
+          "unweighted_kappa": 0.5726495726495726
+        },
+        "q5": {
+          "n": 7,
+          "weighted_kappa": 0.26315789473684215,
+          "unweighted_kappa": 0.2999999999999999
+        },
+        "q71": {
+          "n": 20,
+          "weighted_kappa": 0.4554455445544554,
+          "unweighted_kappa": 0.38931297709923657
+        },
+        "q9": {
+          "n": 10,
+          "weighted_kappa": 0.5833333333333334,
+          "unweighted_kappa": 0.5121951219512196
+        }
+      }
+    },
+    "unweighted_kappa": {
+      "point_estimate": 0.45205646142613765,
+      "ci95_clustered": [
+        0.33487444181290327,
+        0.5429464238638357
+      ],
+      "n_bootstrap": 20000,
+      "seed": 20261011
+    }
+  },
+  "v2": {
+    "file": "data/qrels_human_annotated_v2_singlerater_audit.json",
+    "n_raters": 1,
+    "cohen_kappa": null,
+    "percent_agreement": null,
+    "n_judgments": 183,
+    "rows_with_second_rater_label": 0,
+    "second_rater_comparison_computable": false
+  },
+  "attribution_correction": "0.452 is a v1 TWO-annotator kappa over 158 paired judgments, not an \"Annotator 1 v2\" value. The v2 single-rater file stores null."
+}
