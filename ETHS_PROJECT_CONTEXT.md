@@ -36,7 +36,7 @@ without needing the original conversation history.
 >
 > **Full analysis: `CORPUS_COVERAGE_FINDINGS.md`.**
 >
-> ### ⚠️ READ THIS BEFORE CITING ANY METRIC IN THIS PROJECT
+> ### ⚠︝ READ THIS BEFORE CITING ANY METRIC IN THIS PROJECT
 >
 > **Recall@10/MRR throughout this project is a floor, since qrels cannot credit
 > a document beyond rank 5 for any method.** The ground truth returns exactly 5
@@ -198,24 +198,19 @@ limitation**: the term-overlap reference is a top-5 cut, not a complete judgment
 metrics regenerated. The v3 double-annotation round is complete; see the
 "Completed (with protocol deviations)" block above for results and caveats.
 
-**Not yet started**: the corpus rebuild to full 1800–1900 coverage, the paper
-writeup itself, and the larger deferred items (LTR, provenance scoring, external user study).
+**Completed**: the corpus rebuild to full 1800-1899 coverage (49,997 chunks, 10 decades, each >=5%), re-indexed as `eths_chunks_1900`, with all ranker evaluations, K-sweeps, significance tests, and central-finding overlap analysis regenerated. **Not yet started**: the paper writeup itself, and the larger deferred items (LTR, provenance scoring, external user study).
 
 **Recommended next steps, in order**:
-1. **Rebuild the corpus to cover 1870–1900.** The build is already fixed and the source has
-   273,000 omitted documents. At the existing `max_chunks: 50000` the corrected allocation
-   covers all ten decades at the same artifact size; a fuller rebuild gives unthinned coverage
-   at ~3.3 GB. Until this happens, no cross-century temporal claim is testable, and the
-   "70-year" framing stands.
-2. **Fix the temporal score scaling.** Re-derive per-base constants and re-run the β sweep, so
+1. **~~Rebuild the corpus to cover 1870-1900.~~ DONE** -- corpus rebuilt to 1800-1899 (49,997 chunks, 10 decades), re-indexed as `eths_chunks_1900`, all evaluations regenerated.
+2. **Fix the temporal score scaling.** Re-derive per-base constants and re-run the beta sweep, so
    the base retriever participates instead of being a tiebreaker. Recall is currently *flat*
-   from β = 0.5 through β = 1.0 — the signature of a swamped base.
+   from beta = 0.5 through beta = 1.0 -- the signature of a swamped base.
 3. **Investigate dense retrieval.** Verified functional, yet Recall@10 is 0.070 against BM25's
-   0.275, and at α = 0.5 it degrades the hybrid base by 0.121 MRR. Cause unestablished.
-4. **Begin the paper writeup in parallel** — it doesn't need to wait, and it can be structured
-   around what's already validated (Sections 1–4) with the qrels-bias and date-alignment
-   caveats stated as limitations. The human qrels round is complete (κ=0.257, weak agreement;
-   see §0 above for the full audit and protocol-deviation record).
+   0.275, and at alpha = 0.5 it degrades the hybrid base by 0.121 MRR. Cause unestablished.
+4. **Begin the paper writeup in parallel** -- it doesn't need to wait, and it can be structured
+   around what's already validated (Sections 1-4) with the qrels-bias and date-alignment
+   caveats stated as limitations. The human qrels round is complete (kappa=0.257, weak agreement;
+   see section 0 above for the full audit and protocol-deviation record).
 
 ---
 
@@ -722,7 +717,7 @@ single most important thing in this file.
 
 ## 4. Known Limitations / Caveats (Must Be Disclosed in Paper)
 
-- **⚠️ HEADLINE — Qrels are truncated at rank 5, so Recall@10/MRR throughout this
+- **⚠︝ HEADLINE — Qrels are truncated at rank 5, so Recall@10/MRR throughout this
   project is a floor, since qrels cannot credit a document beyond rank 5 for any
   method.** This is the single most important caveat in the project and it is
   distinct from the lexical-bias caveat below.
